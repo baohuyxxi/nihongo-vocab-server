@@ -17,7 +17,7 @@ import KaiwaPracticeSession from "../src/models/KaiwaPracticeSession.js";
 const runFile = promisify(execFile);
 const enabled = process.env.KAIWA_TEST_LOCAL_MONGO === "1";
 
-test("Kaiwa V1 HTTP and admin integration", { skip: !enabled }, async (t) => {
+test("Kaiwa V1 and V2 HTTP and admin integration", { skip: !enabled }, async (t) => {
   const uri = "mongodb://127.0.0.1:27017/kaiwa_test_" + randomUUID().replaceAll("-", "");
   await mongoose.connect(uri, { serverSelectionTimeoutMS: 5000 });
   t.after(async () => {
@@ -324,6 +324,163 @@ test("Kaiwa V1 HTTP and admin integration", { skip: !enabled }, async (t) => {
     } finally {
       if (originalKey === undefined) delete process.env.ADMIN_API_KEY;
       else process.env.ADMIN_API_KEY = originalKey;
+    }
+  });
+
+  await t.test("V2 filters, stats, session options, retry snapshots and bulk inserts", async () => {
+    const stats = async () => request("/questions/stats?textbook=minna_1", 200);
+    assert.deepEqual(await stats(), { textbook: "minna_1", totalQuestions: 0, lessons: [] });
+    for (const query of ["", "?textbook=bad", "?textbook=minna_1&source=all"]) {
+      await request("/questions/stats" + query, 400);
+    }
+    for (const query of ["lessons=", "lessons=1,,2", "lessons=2&lessons=1", "lesson=1&lessons=2",
+      "difficulty=invalid", "other=x", "limit=all"]) {
+      await request("/questions?" + query, 400);
+    }
+
+    const adminKey = randomUUID();
+    const previousKey = process.env.ADMIN_API_KEY;
+    process.env.ADMIN_API_KEY = adminKey;
+    try {
+      const bulkPath = "/admin/questions/bulk";
+      const custom = {
+        textbook: "minna_1", lesson: 1, source: "custom", order: 1,
+        question: { jp: "学生ですか。", vi: "Bạn là học sinh phải không?" },
+      };
+      const body = { questions: [custom] };
+      const postBulk = (status, body, key = adminKey) =>
+        request(bulkPath, status, { method: "POST", body, adminKey: key });
+      await request(bulkPath, 403, { method: "POST", body });
+      await postBulk(403, body, "wrong");
+      await postBulk(400, { questions: [] });
+      await postBulk(400, { questions: Array(51).fill(custom) });
+      const invalid = await fetch(base + "/api/kaiwa" + bulkPath, {
+        method: "POST", headers: { "Content-Type": "application/json", "x-admin-key": adminKey },
+        body: JSON.stringify({ questions: [custom, { ...custom, question: { jp: "学生ですか。" } }] }),
+      });
+      assert.equal(invalid.status, 400);
+      assert.match((await invalid.json()).message, /questions\[1\].*question.vi/);
+      assert.equal((await stats()).totalQuestions, 0);
+
+      const index = await KaiwaQuestion.collection.createIndex(
+        { textbook: 1, lesson: 1, order: 1 },
+        { unique: true, partialFilterExpression: { lesson: 71 } },
+      );
+      try {
+        const duplicate = { ...custom, lesson: 71 };
+        const partial = await fetch(base + "/api/kaiwa" + bulkPath, {
+          method: "POST", headers: { "Content-Type": "application/json", "x-admin-key": adminKey },
+          body: JSON.stringify({ questions: [duplicate, duplicate, { ...duplicate, order: 2 }] }),
+        });
+        assert.equal(partial.status, 409);
+        const { details } = await partial.json();
+        assert.equal(details.failedIndex, 1);
+        assert.equal(details.insertedCount, 1);
+        assert.equal(details.questionIds.length, 3);
+        assert.equal(await KaiwaQuestion.countDocuments({ lesson: 71 }), 1);
+      } finally {
+        await KaiwaQuestion.deleteMany({ lesson: 71 });
+        await KaiwaQuestion.collection.dropIndex(index);
+      }
+
+      const textbookDialogue = await KaiwaDialogue.create({
+        ...dialogue, textbook: "minna_1", lesson: 2, source: "textbook",
+      });
+      const bulk = await postBulk(201, {
+        questions: [
+          ...Array.from({ length: 30 }, (_, index) => ({ ...custom, order: Math.floor(index / 2) + 1 })),
+          { ...custom, lesson: 2, source: "textbook", dialogueId: String(textbookDialogue._id),
+            sourceLineId: "line_1", difficulty: "hard" },
+          { ...custom, lesson: 3, isActive: false },
+        ],
+      });
+      assert.equal(bulk.insertedCount, 32);
+      assert.equal(bulk.questions.length, 32);
+      assert.equal(bulk.questions[0].dialogueId, null);
+      assert.ok(bulk.questions[0].createdAt);
+      await postBulk(201, { questions: Array(24).fill({ ...custom, lesson: 4 }) });
+
+      assert.deepEqual(await stats(), {
+        textbook: "minna_1", totalQuestions: 55, lessons: [
+          { lesson: 1, total: 30, textbookCount: 0, customCount: 30 },
+          { lesson: 2, total: 1, textbookCount: 1, customCount: 0 },
+          { lesson: 4, total: 24, textbookCount: 0, customCount: 24 },
+        ],
+      });
+      const ids = (questions) => questions.map(({ _id }) => _id);
+      const single = await request("/questions?textbook=minna_1&lesson=1&source=custom", 200);
+      const multi = await request("/questions?textbook=minna_1&lessons=2,1,2&source=all", 200);
+      assert.equal(single.length, 30);
+      assert.deepEqual(ids(multi), [...ids(single), bulk.questions[30]._id]);
+      assert.deepEqual(ids(await request(
+        "/questions?textbook=minna_1&lessons=1,2&source=textbook&difficulty=hard&limit=1", 200,
+      )), [bulk.questions[30]._id]);
+
+      const makeSession = (body, status = 201) =>
+        request("/practice-sessions", status, { method: "POST", body: { textbook: "minna_1", ...body } });
+      await makeSession({ lessons: [], shuffle: true }, 400);
+      await makeSession({ lessons: "ALL" }, 400);
+      await makeSession({ lessons: "all", shuffle: "true" }, 400);
+      await makeSession({ lessons: "all", limit: 51 }, 400);
+      await makeSession({ lessons: [3], limit: "all" }, 404);
+      const all = await makeSession({ lessons: "all", limit: "all", shuffle: false });
+      assert.deepEqual(all.lessons, [1, 2, 4]);
+      assert.equal(all.questionIds.length, 55);
+      assert.deepEqual(all.questions, [...all.questions].sort(
+        (a, b) => a.lesson - b.lesson || a.order - b.order || a._id.localeCompare(b._id),
+      ));
+      assert.deepEqual(all.config, { source: "all", limit: "all", shuffle: false, lessonSelection: "all" });
+      const defaultLimit = await makeSession({ lessons: "all" });
+      assert.deepEqual(defaultLimit.questionIds, all.questionIds.slice(0, 50));
+      for (const limit of [10, 20, 30, 50]) {
+        const limited = await makeSession({ lessons: [2, 1], limit });
+        assert.deepEqual(limited.questionIds, ids(multi).slice(0, limit));
+      }
+      const randomized = await makeSession({ lessons: "all", limit: "all", shuffle: true });
+      assert.deepEqual([...randomized.questionIds].sort(), [...all.questionIds].sort());
+      assert.notDeepEqual(randomized.questionIds, all.questionIds);
+      const sampled = await makeSession({ lessons: "all", limit: 10, shuffle: true });
+      assert.equal(new Set(sampled.questionIds).size, 10);
+      assert.ok(sampled.questionIds.every((id) => all.questionIds.includes(id)));
+      assert.notDeepEqual(sampled.questionIds, all.questionIds.slice(0, 10));
+      const sampledPath = "/practice-sessions/" + sampled.sessionId;
+      const sampledResume = await request(sampledPath, 200, { token: sampled.accessToken });
+      assert.deepEqual(sampledResume.questions, sampled.questions);
+      assert.deepEqual(sampledResume.config, sampled.config);
+
+      const { accessToken } = all;
+      const originalPath = "/practice-sessions/" + all.sessionId;
+      const retryPath = originalPath + "/retry";
+      await request(retryPath, 401, { method: "POST" });
+      await request(retryPath, 404, { method: "POST", token: sampled.accessToken });
+      await request(retryPath, 404, { method: "POST", token: accessToken });
+      await request(retryPath, 400, { method: "POST", token: accessToken, body: { shuffle: true } });
+      for (const [index, selfAssessment] of [[54, "retry"], [0, "known"], [1, "retry"]]) {
+        await request(originalPath, 200, {
+          method: "PATCH", token: accessToken, body: { questionId: all.questionIds[index], selfAssessment },
+        });
+      }
+      const original = await request(originalPath, 200, { token: accessToken });
+      assert.ok(original.answers.every(({ userAnswer }) => userAnswer === ""));
+      await KaiwaQuestion.deleteOne({ _id: all.questionIds[1] });
+      const retried = await request(retryPath, 201, { method: "POST", token: accessToken });
+      assert.notEqual(retried.sessionId, all.sessionId);
+      assert.notEqual(retried.accessToken, accessToken);
+      assert.deepEqual(retried.config, { parentSessionId: all.sessionId });
+      assert.deepEqual(retried.questions, [all.questions[1], all.questions[54]]);
+      assert.deepEqual(retried.lessons, [1, 4]);
+      assert.deepEqual(retried.answers, []);
+      assert.equal(retried.currentIndex, 0);
+      await request("/practice-sessions/" + retried.sessionId, 404, { token: accessToken });
+      assert.deepEqual(await request(originalPath, 200, { token: accessToken }), original);
+      await request(expiredPath + "/retry", 404, { method: "POST", token: other.accessToken });
+      await KaiwaPracticeSession.collection.updateOne({ sessionId: all.sessionId }, { $unset: { config: "" } });
+      const legacy = await request(originalPath, 200, { token: accessToken });
+      assert.equal(legacy.config, undefined);
+      assert.deepEqual(legacy.questions, all.questions);
+    } finally {
+      if (previousKey === undefined) delete process.env.ADMIN_API_KEY;
+      else process.env.ADMIN_API_KEY = previousKey;
     }
   });
 
