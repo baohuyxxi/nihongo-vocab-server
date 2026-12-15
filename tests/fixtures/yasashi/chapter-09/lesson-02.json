@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 9,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "雪景色",
+    "hiragana": "ゆきげしき",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "yukigeshiki",
+    "phoneticVi": "",
+    "meaning": "Phong cảnh tuyết phủ",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "朝の雪景色を弟に見せました。",
+      "vi": "Tôi đã cho em trai xem cảnh tuyết phủ buổi sáng."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 7,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "クッション",
+    "defaultScript": "katakana",
+    "romaji": "kusshon",
+    "phoneticVi": "",
+    "meaning": "Gối tựa",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "犬が黄色いクッションを運んできました。",
+      "vi": "Chú chó đã mang chiếc gối tựa màu vàng tới."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

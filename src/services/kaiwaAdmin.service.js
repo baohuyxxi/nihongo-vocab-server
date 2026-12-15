@@ -1,4 +1,5 @@
-import KaiwaDialogue from "../models/KaiwaDialogue.js";
+import { randomUUID } from "node:crypto";
+﻿import KaiwaDialogue from "../models/KaiwaDialogue.js";
 import KaiwaQuestion from "../models/KaiwaQuestion.js";
 import { fail, objectId } from "./kaiwa.service.js";
 
@@ -31,7 +32,53 @@ export function validateKaiwaContent(model, data) {
 export async function createKaiwaContent(model, data) {
   const validated = validateKaiwaContent(model, data);
   await model.init();
-  return model.create(validated);
+  const content = model === KaiwaQuestion && validated.source === "custom" && validated.order === undefined
+    ? { ...validated, order: Number.MAX_SAFE_INTEGER }
+    : validated;
+  return model.create(content);
+}
+
+const answerFields = { jp: 1000, reading: 1000, vi: 1500 };
+
+export async function appendSuggestedAnswer(questionId, input, requestId) {
+  const _id = objectId(questionId);
+  if (!input || typeof input !== "object" || Array.isArray(input) ||
+      Object.keys(input).some((field) => !Object.hasOwn(answerFields, field))) {
+    fail(400, "Invalid suggested answer fields");
+  }
+  if (requestId !== undefined && !/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(requestId)) {
+    fail(400, "Invalid idempotency key");
+  }
+  const answer = { id: requestId ?? randomUUID() };
+  for (const [field, limit] of Object.entries(answerFields)) {
+    const raw = input[field];
+    const value = typeof raw === "string" ? raw.trim() : "";
+    if ((raw !== undefined && typeof raw !== "string") || value.length > limit || (!value && field !== "vi")) {
+      fail(400, "Invalid " + field);
+    }
+    if (value) answer[field] = value;
+  }
+  if (!/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(answer.jp)) fail(400, "Invalid Japanese text");
+  const reading = answer.reading.normalize("NFC");
+  if (!/\p{Script=Hiragana}/u.test(reading) || /[^\p{Script=Hiragana}\p{P}\p{White_Space}\u30fc]/u.test(reading)) {
+    fail(400, "Invalid Hiragana reading");
+  }
+
+  const scope = { _id, isActive: true };
+  const updated = await KaiwaQuestion.findOneAndUpdate({
+    ...scope, "suggestedAnswers.11": { $exists: false }, "suggestedAnswers.id": { $ne: answer.id },
+  }, { $push: { suggestedAnswers: answer } }, { new: true, runValidators: true })
+    .select("suggestedAnswers").lean();
+  if (updated) return { questionId: String(updated._id), answer, suggestedAnswers: updated.suggestedAnswers };
+
+  const existing = await KaiwaQuestion.findOne(scope).select("suggestedAnswers").lean();
+  if (!existing) fail(404, "Question not found");
+  const previous = existing.suggestedAnswers.find(({ id }) => id === answer.id);
+  if (!previous) fail(409, "Question already has 12 suggested answers");
+  if (Object.keys(answerFields).some((field) => previous[field] !== answer[field])) {
+    fail(409, "Idempotency key already used for a different answer");
+  }
+  return { questionId: String(existing._id), answer: previous, suggestedAnswers: existing.suggestedAnswers };
 }
 
 export async function bulkCreateKaiwaQuestions(input) {

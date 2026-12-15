@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 3,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "風鈴",
+    "hiragana": "ふうりん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "fūrin",
+    "phoneticVi": "",
+    "meaning": "Chuông gió",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "窓辺の風鈴が一度だけ鳴りました。",
+      "vi": "Chiếc chuông gió bên cửa sổ chỉ reo một lần."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

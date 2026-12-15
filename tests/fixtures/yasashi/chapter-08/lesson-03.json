@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 8,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "日記",
+    "hiragana": "にっき",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "nikki",
+    "phoneticVi": "",
+    "meaning": "Nhật ký",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "旅の最後の日に日記を二ページ書きました。",
+      "vi": "Ngày cuối chuyến đi, tôi đã viết hai trang nhật ký."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

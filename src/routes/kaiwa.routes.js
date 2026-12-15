@@ -1,11 +1,11 @@
 import { Router } from "express";
 import KaiwaDialogue from "../models/KaiwaDialogue.js";
 import KaiwaQuestion from "../models/KaiwaQuestion.js";
-import { bulkCreateKaiwaQuestions, createKaiwaContent } from "../services/kaiwaAdmin.service.js";
+import { appendSuggestedAnswer, createKaiwaContent } from "../services/kaiwaAdmin.service.js";
 import { ensureAdminAccess } from "../services/kanjiCurriculum.service.js";
 import { errorResponse, successResponse } from "../utils/response.js";
 import {
-  completeSession, createSession, getDialogue, getSession, listDialogues, listQuestions, questionStats, retrySession, saveAnswer,
+  completeSession, createSession, getDialogue, getQuestion, getQuestionStats, getSession, listDialogues, listQuestions, saveAnswer,
 } from "../services/kaiwa.service.js";
 
 const router = Router();
@@ -32,7 +32,13 @@ const handle = (run, createdMessage) => async (req, res) => {
 router.get("/dialogues", handle((req) => listDialogues(req.query)));
 router.get("/dialogues/:id", handle((req) => getDialogue(req.params.id)));
 router.get("/questions", handle((req) => listQuestions(req.query)));
-router.get("/questions/stats", handle((req) => questionStats(req.query)));
+router.get("/questions/stats", handle((req) => getQuestionStats(req.query)));
+
+router.get("/questions/:id", handle((req) => getQuestion(req.params.id)));
+router.post("/questions/:id/suggested-answers", handle((req) => {
+  ensureAdminAccess(req);
+  return appendSuggestedAnswer(req.params.id, req.body, req.get("Idempotency-Key"));
+}, "Suggested answer added"));
 
 const createAdminRecord = (model, message) => handle((req) => {
   ensureAdminAccess(req);

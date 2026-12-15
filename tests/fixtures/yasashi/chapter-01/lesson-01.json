@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 1,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "栞",
+    "hiragana": "しおり",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shiori",
+    "phoneticVi": "",
+    "meaning": "Dấu trang",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "青い栞を小説に挟みました。",
+      "vi": "Tôi đã kẹp dấu trang màu xanh vào cuốn tiểu thuyết."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

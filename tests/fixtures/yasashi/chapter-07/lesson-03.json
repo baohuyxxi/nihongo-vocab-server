@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 7,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "台所",
+    "hiragana": "だいどころ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "daidokoro",
+    "phoneticVi": "",
+    "meaning": "Nhà bếp",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "台所から甘い香りがします。",
+      "vi": "Từ nhà bếp tỏa ra một mùi thơm ngọt ngào."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

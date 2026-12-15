@@ -1,14 +1,14 @@
+import { SOURCES } from "../services/vocab/scope.js";
 import mongoose from "mongoose";
 
 const vocabSchema = new mongoose.Schema(
     {
-        // Bài Minna
-        lesson: { type: Number }, // optional
-
+        source: { type: String, enum: SOURCES },
+        chapter: { type: Number, min: 1, validate: Number.isSafeInteger },
+        lesson: { type: Number, min: 1, validate: Number.isSafeInteger },
+        order: { type: Number, min: 1, validate: Number.isSafeInteger },
+        section: { type: String },
         topic: { type: String },
-        unit: { type: Number },
-        n3Topic: { type: String },
-        n3Order: { type: Number },
 
         // Chữ viết
         kanji: { type: String },

@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 3,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "リボン",
+    "defaultScript": "katakana",
+    "romaji": "ribon",
+    "phoneticVi": "",
+    "meaning": "Ruy băng",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "白い箱に緑のリボンを結びました。",
+      "vi": "Tôi đã buộc ruy băng xanh lá lên chiếc hộp trắng."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 9,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "ベランダ",
+    "defaultScript": "katakana",
+    "romaji": "beranda",
+    "phoneticVi": "",
+    "meaning": "Ban công",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "ベランダで小さなトマトを育てています。",
+      "vi": "Tôi đang trồng cà chua nhỏ ngoài ban công."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

@@ -1,5 +1,7 @@
 import express from "express"
 import {
+  getCurriculum,
+  getCurriculumStats,
   getAllVocab,
   getVocabByLesson,
   getVocabByLessons,
@@ -20,6 +22,8 @@ import {
 const router = express.Router()
 
 /* BASIC */
+router.get("/curriculum", getCurriculum)
+router.get("/curriculum/stats", getCurriculumStats)
 router.get("/", getAllVocab)
 router.get("/lesson/:lesson", getVocabByLesson)
 router.get("/lessons", getVocabByLessons)
@@ -27,6 +31,7 @@ router.get("/unit", getVocabByUnit);
 
 /* REVIEW */
 router.get("/review-session", reviewSession)
+router.post("/review-session", reviewSession)
 
 /* ===== EDIT VOCAB (EXCEL MODE) ===== */
 router.post("/", createVocab)

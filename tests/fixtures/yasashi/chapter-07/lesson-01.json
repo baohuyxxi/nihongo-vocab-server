@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 7,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "花瓶",
+    "hiragana": "かびん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kabin",
+    "phoneticVi": "",
+    "meaning": "Bình hoa",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "丸い花瓶に白い花を三本飾りました。",
+      "vi": "Tôi đã cắm ba bông hoa trắng vào bình tròn."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

@@ -163,7 +163,10 @@ test("Kaiwa V1 and V2 HTTP and admin integration", { skip: !enabled }, async (t)
   await assert.rejects(new KaiwaQuestion({ ...question, source: "textbook" }).validate(), { name: "ValidationError" });
   await assert.rejects(new KaiwaQuestion({ ...question, sourceLineId: "missing" }).validate(), { name: "ValidationError" });
   await assert.rejects(new KaiwaQuestion({ ...question, lesson: 28 }).validate(), { name: "ValidationError" });
-  await assert.rejects(new KaiwaQuestion({ ...question, question: { jp: "休みですか。" } }).validate(), { name: "ValidationError" });
+  const untranslated = { ...question, question: { jp: question.question.jp } };
+  await new KaiwaQuestion(untranslated).validate();
+  await assert.rejects(new KaiwaQuestion({ ...untranslated, source: "textbook" }).validate(),
+    (error) => error.errors?.["question.vi"]?.message === "Translation is required");
   const first = await KaiwaQuestion.create({ ...question, order: 1 });
   const second = await KaiwaQuestion.create(question);
   const outside = await KaiwaQuestion.create({ ...question, lesson: 28, dialogueId: null, sourceLineId: null });
@@ -321,6 +324,62 @@ test("Kaiwa V1 and V2 HTTP and admin integration", { skip: !enabled }, async (t)
       assert.equal(createdQuestion.dialogueId, createdDialogue._id);
       assert.equal(await KaiwaDialogue.countDocuments({ lesson: 34 }), 1);
       assert.equal(await KaiwaQuestion.countDocuments({ lesson: 34 }), 1);
+      const reading = "\u306f\u3044";
+      const custom = await post(questionPath, 201, {
+        textbook: "minna_2", lesson: 38, source: "custom",
+        question: { jp: question.question.jp, reading },
+        suggestedAnswers: [{ id: "answer-1", jp: reading, reading }],
+      }, { adminKey });
+      const stored = await KaiwaQuestion.findById(custom._id).lean();
+      assert.equal(stored.question.reading, reading);
+      assert.equal(stored.question.vi, undefined);
+      assert.equal(stored.suggestedAnswers[0].reading, reading);
+      assert.equal((await request("/questions?lesson=38", 200))[0]._id, custom._id);
+      const stats = await request("/questions/stats?textbook=minna_2", 200);
+      assert.ok(stats.lessons.some(({ lesson, total }) => lesson === 38 && total === 1));
+      const practice = await request("/practice-sessions", 201, {
+        method: "POST", body: { textbook: "minna_2", lessons: [38], source: "all", shuffle: true, limit: "all" },
+      });
+      assert.deepEqual(practice.questionIds, [custom._id]);
+      assert.equal(practice.questions[0].question.reading, reading);
+      const questionId = String(second._id);
+      const answerPath = "/questions/" + questionId + "/suggested-answers";
+      const before = await KaiwaQuestion.findById(questionId).lean();
+      const questionCount = await KaiwaQuestion.countDocuments();
+      const answerBody = { jp: " \u306f\u3044\u3002 ", reading: " \u306f\u3044\u3002 ", vi: " V\u00e2ng. " };
+      await post(answerPath, 403, answerBody);
+      await post(answerPath, 403, answerBody, { adminKey: "wrong" });
+      await post("/questions/invalid/suggested-answers", 400, answerBody, { adminKey });
+      await post("/questions/000000000000000000000000/suggested-answers", 404, answerBody, { adminKey });
+      await post(answerPath, 400, { ...answerBody, reading: "\u30cf\u30a4" }, { adminKey });
+      const requestId = randomUUID();
+      async function append() {
+        const response = await fetch(base + "/api/kaiwa" + answerPath, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-admin-key": adminKey, "Idempotency-Key": requestId },
+          body: JSON.stringify(answerBody),
+        });
+        assert.match(response.headers.get("content-type") ?? "", /charset=utf-8/i);
+        const payload = await response.json();
+        assert.equal(response.status, 201, JSON.stringify(payload));
+        return payload.data;
+      }
+      const results = await Promise.all([append(), append()]);
+      const after = await KaiwaQuestion.findById(questionId).lean();
+      assert.equal(await KaiwaQuestion.countDocuments(), questionCount);
+      assert.equal(String(after._id), questionId);
+      assert.deepEqual(after.question, before.question);
+      assert.equal(after.suggestedAnswers.length, before.suggestedAnswers.length + 1);
+      assert.deepEqual(after.suggestedAnswers.slice(0, -1), before.suggestedAnswers);
+      assert.deepEqual(after.suggestedAnswers.at(-1), { id: requestId, jp: answerBody.jp.trim(),
+        reading: answerBody.reading.trim(), vi: answerBody.vi.trim() });
+      assert.deepEqual(results.map(({ questionId, answer }) => [questionId, answer.id]), [[questionId, requestId], [questionId, requestId]]);
+      assert.deepEqual((await request("/questions/" + questionId, 200)).suggestedAnswers, after.suggestedAnswers);
+      assert.deepEqual((await request("/questions?lesson=27", 200)).find(({ _id }) => _id === questionId)
+        .suggestedAnswers, after.suggestedAnswers);
+      console.log("MongoDB append verified: question " + questionId + ", suggestions " +
+        before.suggestedAnswers.length + " -> " + after.suggestedAnswers.length + ", question count " +
+        questionCount + " -> " + await KaiwaQuestion.countDocuments());
     } finally {
       if (originalKey === undefined) delete process.env.ADMIN_API_KEY;
       else process.env.ADMIN_API_KEY = originalKey;

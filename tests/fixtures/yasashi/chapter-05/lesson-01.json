@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 5,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "ポケット",
+    "defaultScript": "katakana",
+    "romaji": "poketto",
+    "phoneticVi": "",
+    "meaning": "Túi áo hoặc quần",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "ポケットから古い切符が出てきました。",
+      "vi": "Tôi tìm thấy một tấm vé cũ trong túi áo."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

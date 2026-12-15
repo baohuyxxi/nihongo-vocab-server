@@ -5,14 +5,14 @@ import { isAmbiguousAnswer, selectDistractorRecords } from './quiz.distractors.j
 import { generateKanaDistractors } from './quiz.generated.js';
 import { normalizeKey } from './review.helpers.js';
 const VERSION=3, MAX=10;
-const FIELDS='_id kanji hiragana katakana defaultScript romaji meaning partOfSpeech topic n3Topic image';
-const signature=(v,d)=>JSON.stringify([d,v.kanji,v.hiragana,v.katakana,v.defaultScript,v.romaji,v.meaning,v.partOfSpeech,v.topic,v.n3Topic,v.image]);
-export const loadQuizCache=async(vocabs,directions)=>{
+const FIELDS='_id kanji hiragana katakana defaultScript romaji meaning partOfSpeech topic section image';
+const signature=(v,d)=>JSON.stringify([d,v.kanji,v.hiragana,v.katakana,v.defaultScript,v.romaji,v.meaning,v.partOfSpeech,v.topic,v.section,v.image]);
+export const loadQuizCache=async(vocabs,directions,allowed)=>{
   const docs=await QuizDistractorCache.find({vocabId:{$in:vocabs.map(v=>v._id)},direction:{$in:directions}}).lean();
   const cache=new Map(docs.map(d=>[`${d.vocabId}:${d.direction}`,d]));
-  const ids=[...new Set(docs.flatMap(d=>(d.candidates||[]).filter(c=>c.source==='database'&&c.vocabId).map(c=>String(c.vocabId))))];
+  const ids=[...new Set(docs.flatMap(d=>(d.candidates||[]).filter(c=>c.source==='database'&&c.vocabId&&allowed.has(String(c.vocabId))).map(c=>String(c.vocabId))))];
   const items=ids.length?await Vocabulary.find({_id:{$in:ids}}).select(FIELDS).lean():[];
-  return {cache,candidateMap:new Map(items.map(v=>[String(v._id),v]))};
+  return {cache,allowed,candidateMap:new Map(items.map(v=>[String(v._id),v]))};
 };
 const check=(v,d,records,context)=>{
   const seen=new Set([normalizeKey(getQuizAnswer(v,d))]);
@@ -20,6 +20,7 @@ const check=(v,d,records,context)=>{
   for(const item of records){
     let answer=item.answer;
     if(item.source==='database'){
+      if(!context.allowed.has(String(item.vocabId)))continue;
       const candidate=context.candidateMap.get(String(item.vocabId));
       if(!candidate||String(candidate._id)===String(v._id)||isAmbiguousAnswer(v,candidate,d))continue;
       answer=getQuizAnswer(candidate,d);
@@ -39,7 +40,7 @@ export const getCachedDistractors=(v,d,context)=>{
   const valid=check(v,d,doc.candidates||[],context);
   return valid.length>=3?valid:null;
 };
-export const buildAndCacheDistractors=async(v,d,getPool)=>{
+export const buildAndCacheDistractors=async(v,d,getPool,context)=>{
   const pool=await getPool();
   const records=selectDistractorRecords(v,pool,d,MAX);
   const selected=[];

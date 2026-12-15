@@ -36,7 +36,7 @@ const quickScore = (correct,candidate,direction) => {
   score += commonCharacters(a,b)*9 + commonPrefix(a,b)*7 + commonSuffix(a,b)*15;
   if(correct.partOfSpeech && correct.partOfSpeech===candidate.partOfSpeech)score+=30;
   if(correct.topic && correct.topic===candidate.topic)score+=12;
-  if(correct.n3Topic && correct.n3Topic===candidate.n3Topic)score+=8;
+  if(correct.section && correct.section===candidate.section)score+=8;
   if(direction==='jp_vi' && correct.partOfSpeech && candidate.partOfSpeech!==correct.partOfSpeech)score-=35;
   return score;
 };

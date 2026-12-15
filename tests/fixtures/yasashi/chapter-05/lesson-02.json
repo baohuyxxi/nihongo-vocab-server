@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 5,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "雨音",
+    "hiragana": "あまおと",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "amaoto",
+    "phoneticVi": "",
+    "meaning": "Tiếng mưa",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "屋根の雨音を録音しました。",
+      "vi": "Tôi đã ghi âm tiếng mưa trên mái nhà."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

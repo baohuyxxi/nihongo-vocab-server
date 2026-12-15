@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 8,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "灯台",
+    "hiragana": "とうだい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "tōdai",
+    "phoneticVi": "",
+    "meaning": "Hải đăng",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "船の上から白い灯台が見えました。",
+      "vi": "Từ trên thuyền tôi đã nhìn thấy ngọn hải đăng trắng."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

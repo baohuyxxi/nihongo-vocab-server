@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "木陰",
+    "hiragana": "こかげ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kokage",
+    "phoneticVi": "",
+    "meaning": "Bóng cây",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "木陰で猫が三匹眠っています。",
+      "vi": "Ba con mèo đang ngủ dưới bóng cây."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

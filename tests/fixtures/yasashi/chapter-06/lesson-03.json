@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 6,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "小道",
+    "hiragana": "こみち",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "komichi",
+    "phoneticVi": "",
+    "meaning": "Lối đi nhỏ",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "この小道は古い橋に続いています。",
+      "vi": "Lối đi nhỏ này dẫn đến cây cầu cũ."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

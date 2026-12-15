@@ -4,14 +4,15 @@ import { normalize, getJP } from "./review.helpers.js";
 import { getQuizQuestion, getQuizAnswer } from "./quiz.helpers.js";
 import { loadQuizCache, getCachedDistractors, buildAndCacheDistractors } from "./quiz.cache.service.js";
 
-export const loadQuizDistractorPool = () => Vocabulary.find({})
-  .select("_id kanji hiragana katakana defaultScript romaji meaning partOfSpeech topic n3Topic image").lean().exec();
+export const loadQuizDistractorPool = (ids = []) => Vocabulary.find({ _id: { $in: ids } })
+  .select("_id kanji hiragana katakana defaultScript romaji meaning partOfSpeech topic section image").lean().exec();
 
-export const buildQuizChoice = async (vocabs, directions) => {
+export const buildQuizChoice = async (vocabs, directions, allowedIds) => {
   const questions = [];
-  const context = await loadQuizCache(vocabs, directions);
+  const allowed = new Set((allowedIds ?? []).map(String));
+  const context = await loadQuizCache(vocabs, directions, allowed);
   let poolPromise;
-  const getPool = () => (poolPromise ||= loadQuizDistractorPool());
+  const getPool = () => (poolPromise ||= loadQuizDistractorPool([...allowed]));
 
   for (const v of vocabs) {
     for (const direction of directions) {
@@ -22,7 +23,7 @@ export const buildQuizChoice = async (vocabs, directions) => {
 
       let candidates = getCachedDistractors(v, direction, context);
       if (!candidates) {
-        candidates = await buildAndCacheDistractors(v, direction, getPool);
+        candidates = await buildAndCacheDistractors(v, direction, getPool, context);
       }
       if (candidates.length < 3) continue;
       const wrongAnswers = shuffle([...candidates].slice(0, 10)).slice(0, 3).map(item => item.answer);

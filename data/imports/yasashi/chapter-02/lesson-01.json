@@ -1,0 +1,1484 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "汗",
+    "hiragana": "あせ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ase",
+    "meaning": "mồ hôi",
+    "hanViet": "HÃN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "走ったら、汗をたくさんかいた。",
+      "vi": "Chạy xong tôi đổ rất nhiều mồ hôi."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 2,
+    "section": "Danh từ",
+    "kanji": "週刊誌",
+    "hiragana": "しゅうかんし",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shuukanshi",
+    "meaning": "tạp chí ra hàng tuần",
+    "hanViet": "CHU SAN CHÍ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "駅の売店で週刊誌を買った。",
+      "vi": "Tôi mua tạp chí tuần ở quầy hàng trong ga."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 3,
+    "section": "Danh từ",
+    "kanji": "朝刊",
+    "hiragana": "ちょうかん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "choukan",
+    "meaning": "báo buổi sáng",
+    "hanViet": "TRIỀU SAN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "父は毎朝、朝刊を読みながらコーヒーを飲む。",
+      "vi": "Sáng nào bố cũng vừa đọc báo sáng vừa uống cà phê."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 4,
+    "section": "Danh từ",
+    "kanji": "辞書",
+    "hiragana": "じしょ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "jisho",
+    "meaning": "từ điển",
+    "hanViet": "TỪ THƯ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "わからない言葉は辞書で調べよう。",
+      "vi": "Từ nào không hiểu thì tra từ điển nhé."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 5,
+    "section": "Danh từ",
+    "kanji": "生活費",
+    "hiragana": "せいかつひ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "seikatsuhi",
+    "meaning": "chi phí sinh hoạt",
+    "hanViet": "SINH HOẠT PHÍ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "東京は生活費が高い。",
+      "vi": "Ở Tokyo chi phí sinh hoạt đắt đỏ."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 6,
+    "section": "Danh từ",
+    "kanji": "個人",
+    "hiragana": "こじん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kojin",
+    "meaning": "cá nhân",
+    "hanViet": "CÁ NHÂN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "これは会社ではなく、私個人の意見です。",
+      "vi": "Đây là ý kiến cá nhân tôi, không phải của công ty."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 7,
+    "section": "Danh từ",
+    "kanji": "人間",
+    "hiragana": "にんげん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ningen",
+    "meaning": "con người",
+    "hanViet": "NHÂN GIAN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "人間は一人では生きられない。",
+      "vi": "Con người không thể sống một mình."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 8,
+    "section": "Danh từ",
+    "kanji": "馬",
+    "hiragana": "うま",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "uma",
+    "meaning": "con ngựa",
+    "hanViet": "MÃ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "牧場で初めて馬に乗った。",
+      "vi": "Tôi lần đầu cưỡi ngựa ở trang trại."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 9,
+    "section": "Danh từ",
+    "kanji": "体温",
+    "hiragana": "たいおん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "taion",
+    "meaning": "thân nhiệt",
+    "hanViet": "THỂ ÔN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "朝、体温を測ったら37度あった。",
+      "vi": "Sáng đo thân nhiệt thì thấy 37 độ."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 10,
+    "section": "Danh từ",
+    "kanji": "違い",
+    "hiragana": "ちがい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "chigai",
+    "meaning": "sự khác nhau",
+    "hanViet": "VI",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "この二つの言葉の違いを説明してください。",
+      "vi": "Hãy giải thích sự khác nhau giữa hai từ này."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 11,
+    "section": "Danh từ",
+    "kanji": "文化",
+    "hiragana": "ぶんか",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "bunka",
+    "meaning": "văn hóa",
+    "hanViet": "VĂN HÓA",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "留学して、日本の文化に興味を持った。",
+      "vi": "Đi du học rồi tôi bắt đầu quan tâm đến văn hóa Nhật."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 12,
+    "section": "Danh từ",
+    "kanji": "考え",
+    "hiragana": "かんがえ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kangae",
+    "meaning": "suy nghĩ, ý kiến",
+    "hanViet": "KHẢO",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "あなたの考えを聞かせてください。",
+      "vi": "Hãy cho tôi biết suy nghĩ của bạn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 13,
+    "section": "Danh từ",
+    "kanji": "思い",
+    "hiragana": "おもい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "omoi",
+    "meaning": "tâm tư, cảm xúc",
+    "hanViet": "TƯ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "彼に自分の思いを伝えた。",
+      "vi": "Tôi đã bày tỏ tâm tư của mình với anh ấy."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 14,
+    "section": "Danh từ",
+    "kanji": "風景",
+    "hiragana": "ふうけい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "fuukei",
+    "meaning": "phong cảnh, quang cảnh",
+    "hanViet": "PHONG CẢNH",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "窓から見える田舎の風景が好きだ。",
+      "vi": "Tôi thích khung cảnh làng quê nhìn qua cửa sổ."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 15,
+    "section": "Danh từ",
+    "kanji": "年齢",
+    "hiragana": "ねんれい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "nenrei",
+    "meaning": "tuổi tác",
+    "hanViet": "NIÊN LINH",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "このアルバイトは年齢に関係なく応募できる。",
+      "vi": "Công việc làm thêm này ứng tuyển không phân biệt tuổi."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 16,
+    "section": "Danh từ",
+    "kanji": "料金",
+    "hiragana": "りょうきん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ryoukin",
+    "meaning": "cước phí, phí",
+    "hanViet": "LIỆU KIM",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "タクシーの料金は夜になると高くなる。",
+      "vi": "Cước taxi về đêm sẽ đắt hơn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 17,
+    "section": "Danh từ",
+    "kanji": "両親",
+    "hiragana": "りょうしん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ryoushin",
+    "meaning": "bố mẹ",
+    "hanViet": "LƯỠNG THÂN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "夏休みに両親を連れて旅行した。",
+      "vi": "Kỳ nghỉ hè tôi đưa bố mẹ đi du lịch."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 18,
+    "section": "Danh từ",
+    "kanji": "職業",
+    "hiragana": "しょくぎょう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shokugyou",
+    "meaning": "nghề nghiệp",
+    "hanViet": "CHỨC NGHIỆP",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "書類に名前と職業を書いてください。",
+      "vi": "Hãy ghi tên và nghề nghiệp vào giấy tờ."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 19,
+    "section": "Danh từ",
+    "kanji": "大雪",
+    "hiragana": "おおゆき",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ooyuki",
+    "meaning": "tuyết rơi dày",
+    "hanViet": "ĐẠI TUYẾT",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "大雪で電車が止まってしまった。",
+      "vi": "Tàu ngừng chạy vì tuyết rơi dày."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 20,
+    "section": "Danh từ",
+    "kanji": "大雨",
+    "hiragana": "おおあめ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ooame",
+    "meaning": "mưa lớn",
+    "hanViet": "ĐẠI VŨ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "大雨のため、試合は中止になった。",
+      "vi": "Trận đấu bị hủy vì mưa lớn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 21,
+    "section": "Danh từ",
+    "kanji": "環境",
+    "hiragana": "かんきょう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kankyou",
+    "meaning": "môi trường",
+    "hanViet": "HOÀN CẢNH",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "ここは静かで、勉強にいい環境だ。",
+      "vi": "Nơi này yên tĩnh, là môi trường tốt để học."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 22,
+    "section": "Danh từ",
+    "kanji": "点数",
+    "hiragana": "てんすう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "tensuu",
+    "meaning": "điểm số",
+    "hanViet": "ĐIỂM SỐ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "今回のテストは点数がよかった。",
+      "vi": "Bài kiểm tra lần này tôi được điểm cao."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 23,
+    "section": "Danh từ",
+    "kanji": "香り",
+    "hiragana": "かおり",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kaori",
+    "meaning": "hương thơm",
+    "hanViet": "HƯƠNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "コーヒーのいい香りがする。",
+      "vi": "Có mùi cà phê thơm phức."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 24,
+    "section": "Danh từ",
+    "kanji": "身長",
+    "hiragana": "しんちょう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shinchou",
+    "meaning": "chiều cao",
+    "hanViet": "THÂN TRƯỞNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "弟は一年で身長が10センチも伸びた。",
+      "vi": "Em trai tôi cao thêm tận 10 cm trong một năm."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 25,
+    "section": "Danh từ",
+    "kanji": "体重",
+    "hiragana": "たいじゅう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "taijuu",
+    "meaning": "cân nặng",
+    "hanViet": "THỂ TRỌNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "お正月に食べすぎて、体重が増えた。",
+      "vi": "Ăn nhiều dịp Tết nên tôi tăng cân."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 26,
+    "section": "Danh từ",
+    "kanji": "舌",
+    "hiragana": "した",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shita",
+    "meaning": "lưỡi",
+    "hanViet": "THIỆT",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "熱いスープで舌をやけどした。",
+      "vi": "Tôi bị bỏng lưỡi vì canh nóng."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 27,
+    "section": "Danh từ",
+    "kanji": "胸",
+    "hiragana": "むね",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "mune",
+    "meaning": "ngực; trong lòng",
+    "hanViet": "HUNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "合格発表の前は、胸がどきどきした。",
+      "vi": "Trước khi công bố kết quả, tim tôi đập thình thịch."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 28,
+    "section": "Danh từ",
+    "kanji": "量",
+    "hiragana": "りょう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ryou",
+    "meaning": "lượng, số lượng",
+    "hanViet": "LƯỢNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "この店はご飯の量が多い。",
+      "vi": "Quán này cơm nhiều."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 29,
+    "section": "Danh từ",
+    "kanji": "以降",
+    "hiragana": "いこう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ikou",
+    "meaning": "từ… trở về sau",
+    "hanViet": "DĨ GIÁNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "午後6時以降は受け付けていません。",
+      "vi": "Sau 6 giờ chiều không tiếp nhận nữa."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 30,
+    "section": "Danh từ",
+    "kanji": "以外",
+    "hiragana": "いがい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "igai",
+    "meaning": "ngoài ra, trừ",
+    "hanViet": "DĨ NGOẠI",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "日曜日以外は毎日働いている。",
+      "vi": "Tôi làm việc mỗi ngày trừ chủ nhật."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 31,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "マナー",
+    "defaultScript": "katakana",
+    "romaji": "manaa",
+    "meaning": "phép lịch sự, cách cư xử",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "電車の中で電話をするのはマナー違反だ。",
+      "vi": "Gọi điện trên tàu là thiếu lịch sự."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 32,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "アンケート",
+    "defaultScript": "katakana",
+    "romaji": "ankeeto",
+    "meaning": "phiếu khảo sát",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "授業の後でアンケートに答えた。",
+      "vi": "Sau giờ học tôi trả lời phiếu khảo sát."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 33,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "メニュー",
+    "defaultScript": "katakana",
+    "romaji": "menyuu",
+    "meaning": "thực đơn",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "この店はメニューが多くて迷う。",
+      "vi": "Quán này thực đơn nhiều nên khó chọn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 34,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "ストレス",
+    "defaultScript": "katakana",
+    "romaji": "sutoresu",
+    "meaning": "căng thẳng, stress",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "仕事のストレスで眠れない日がある。",
+      "vi": "Có ngày tôi mất ngủ vì căng thẳng công việc."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 35,
+    "section": "Danh từ / Tính từ đuôi な",
+    "kanji": "貧乏",
+    "hiragana": "びんぼう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "binbou",
+    "meaning": "nghèo",
+    "hanViet": "BẦN PHẠP",
+    "partOfSpeech": "adj_na",
+    "example": {
+      "jp": "学生時代は貧乏だったが、楽しかった。",
+      "vi": "Thời sinh viên tôi nghèo nhưng vui."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 36,
+    "section": "Danh từ / Tính từ đuôi な",
+    "kanji": "不満",
+    "hiragana": "ふまん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "fuman",
+    "meaning": "bất mãn, không hài lòng",
+    "hanViet": "BẤT MÃN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "給料が安いことに不満を持っている。",
+      "vi": "Tôi không hài lòng vì lương thấp."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 37,
+    "section": "Tính từ đuôi な",
+    "kanji": "平凡",
+    "hiragana": "へいぼん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "heibon",
+    "meaning": "bình thường, tầm thường",
+    "hanViet": "BÌNH PHÀM",
+    "partOfSpeech": "adj_na",
+    "example": {
+      "jp": "平凡でもいいから、幸せに暮らしたい。",
+      "vi": "Bình thường cũng được, tôi chỉ muốn sống hạnh phúc."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 38,
+    "section": "Tính từ đuôi な",
+    "kanji": "適当",
+    "hiragana": "てきとう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "tekitou",
+    "meaning": "thích hợp; qua loa",
+    "hanViet": "THÍCH ĐƯƠNG",
+    "partOfSpeech": "adj_na",
+    "example": {
+      "jp": "適当な言葉が見つからない。",
+      "vi": "Tôi không tìm được từ ngữ thích hợp."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 39,
+    "section": "Tính từ đuôi な",
+    "kanji": "様々",
+    "hiragana": "さまざま",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "samazama",
+    "meaning": "đa dạng, nhiều loại",
+    "hanViet": "DẠNG",
+    "partOfSpeech": "adj_na",
+    "example": {
+      "jp": "この町には様々な国の人が住んでいる。",
+      "vi": "Thị trấn này có người từ nhiều nước sinh sống."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 40,
+    "section": "Tính từ đuôi い",
+    "kanji": "美しい",
+    "hiragana": "うつくしい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "utsukushii",
+    "meaning": "đẹp",
+    "hanViet": "MỸ",
+    "partOfSpeech": "adj_i",
+    "example": {
+      "jp": "秋の京都は本当に美しい。",
+      "vi": "Kyoto mùa thu đẹp thật sự."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 41,
+    "section": "Tính từ đuôi い",
+    "kanji": "苦しい",
+    "hiragana": "くるしい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kurushii",
+    "meaning": "khó chịu, ngột ngạt; khó khăn",
+    "hanViet": "KHỔ",
+    "partOfSpeech": "adj_i",
+    "example": {
+      "jp": "食べすぎて、お腹が苦しい。",
+      "vi": "Ăn no quá nên bụng khó chịu."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 42,
+    "section": "Động từ",
+    "kanji": "決める",
+    "hiragana": "きめる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kimeru",
+    "meaning": "quyết định",
+    "hanViet": "QUYẾT",
+    "partOfSpeech": "verb_g_2",
+    "example": {
+      "jp": "夏休みにどこへ行くか、まだ決めていない。",
+      "vi": "Tôi vẫn chưa quyết định nghỉ hè đi đâu."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 43,
+    "section": "Động từ",
+    "kanji": "表す",
+    "hiragana": "あらわす",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "arawasu",
+    "meaning": "thể hiện, biểu thị",
+    "hanViet": "BIỂU",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "感謝の気持ちを言葉で表すのは難しい。",
+      "vi": "Thật khó dùng lời để thể hiện lòng biết ơn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 44,
+    "section": "Động từ",
+    "kanji": "守る",
+    "hiragana": "まもる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "mamoru",
+    "meaning": "bảo vệ; tuân thủ",
+    "hanViet": "THỦ",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "約束を守る人は信頼される。",
+      "vi": "Người giữ lời hứa sẽ được tin tưởng."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 45,
+    "section": "Động từ",
+    "kanji": "下げる",
+    "hiragana": "さげる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "sageru",
+    "meaning": "hạ xuống",
+    "hanViet": "HẠ",
+    "partOfSpeech": "verb_g_2",
+    "example": {
+      "jp": "この店は来月から値段を下げるそうだ。",
+      "vi": "Nghe nói từ tháng sau cửa hàng này hạ giá."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 46,
+    "section": "Động từ",
+    "kanji": "減らす",
+    "hiragana": "へらす",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "herasu",
+    "meaning": "giảm bớt",
+    "hanViet": "GIẢM",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "健康のために、お酒の量を減らした。",
+      "vi": "Vì sức khỏe, tôi đã giảm lượng rượu."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 47,
+    "section": "Động từ",
+    "kanji": "味わう",
+    "hiragana": "あじわう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ajiwau",
+    "meaning": "nếm, thưởng thức; trải nghiệm",
+    "hanViet": "VỊ",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "地元の料理をゆっくり味わった。",
+      "vi": "Tôi thong thả thưởng thức món ăn địa phương."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 48,
+    "section": "Động từ",
+    "kanji": "違う",
+    "hiragana": "ちがう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "chigau",
+    "meaning": "khác; sai",
+    "hanViet": "VI",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "兄と私は性格が全然違う。",
+      "vi": "Anh trai và tôi tính cách khác hẳn nhau."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 49,
+    "section": "Động từ",
+    "kanji": "払う",
+    "hiragana": "はらう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "harau",
+    "meaning": "trả tiền",
+    "hanViet": "PHẤT",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "会計は私が払います。",
+      "vi": "Để tôi thanh toán."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 50,
+    "section": "Động từ",
+    "kanji": "深まる",
+    "hiragana": "ふかまる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "fukamaru",
+    "meaning": "trở nên sâu sắc, đậm hơn",
+    "hanViet": "THÂM",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "一緒に旅行して、二人の友情が深まった。",
+      "vi": "Đi du lịch cùng nhau, tình bạn hai người thêm gắn bó."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 51,
+    "section": "Động từ",
+    "kanji": "集める",
+    "hiragana": "あつめる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "atsumeru",
+    "meaning": "thu thập, sưu tầm",
+    "hanViet": "TẬP",
+    "partOfSpeech": "verb_g_2",
+    "example": {
+      "jp": "子どもの頃から切手を集めている。",
+      "vi": "Tôi sưu tầm tem từ hồi nhỏ."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 52,
+    "section": "Động từ",
+    "kanji": "高まる",
+    "hiragana": "たかまる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "takamaru",
+    "meaning": "tăng cao, dâng lên",
+    "hanViet": "CAO",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "試合が近づいて、緊張が高まってきた。",
+      "vi": "Trận đấu đến gần, sự căng thẳng tăng dần."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 53,
+    "section": "Động từ",
+    "kanji": "高める",
+    "hiragana": "たかめる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "takameru",
+    "meaning": "nâng cao",
+    "hanViet": "CAO",
+    "partOfSpeech": "verb_g_2",
+    "example": {
+      "jp": "日本語の能力を高めるために、毎日ニュースを聞く。",
+      "vi": "Để nâng cao năng lực tiếng Nhật, tôi nghe tin tức mỗi ngày."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 54,
+    "section": "Động từ",
+    "kanji": "泊まる",
+    "hiragana": "とまる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "tomaru",
+    "meaning": "ở lại qua đêm",
+    "hanViet": "BẠC",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "京都では古い旅館に泊まった。",
+      "vi": "Ở Kyoto tôi nghỉ tại một nhà trọ cổ."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 55,
+    "section": "Động từ",
+    "kanji": "干す",
+    "hiragana": "ほす",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "hosu",
+    "meaning": "phơi",
+    "hanViet": "CAN",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "天気がいいので、布団を干した。",
+      "vi": "Trời đẹp nên tôi phơi chăn nệm."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 56,
+    "section": "Động từ",
+    "kanji": "得る",
+    "hiragana": "える",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "eru",
+    "meaning": "đạt được, có được",
+    "hanViet": "ĐẮC",
+    "partOfSpeech": "verb_g_2",
+    "example": {
+      "jp": "アルバイトで多くの経験を得た。",
+      "vi": "Tôi thu được nhiều kinh nghiệm từ việc làm thêm."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 57,
+    "section": "Động từ",
+    "kanji": "眠る",
+    "hiragana": "ねむる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "nemuru",
+    "meaning": "ngủ",
+    "hanViet": "MIÊN",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "赤ちゃんがぐっすり眠っている。",
+      "vi": "Em bé đang ngủ say."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 58,
+    "section": "Động từ",
+    "kanji": "固まる",
+    "hiragana": "かたまる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "katamaru",
+    "meaning": "đông cứng; ổn định",
+    "hanViet": "CỐ",
+    "partOfSpeech": "verb_g_1",
+    "example": {
+      "jp": "ゼリーが冷蔵庫で固まった。",
+      "vi": "Thạch đã đông lại trong tủ lạnh."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 59,
+    "section": "Động từ",
+    "kanji": "辞める",
+    "hiragana": "やめる",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "yameru",
+    "meaning": "nghỉ (việc, học)",
+    "hanViet": "TỪ",
+    "partOfSpeech": "verb_g_2",
+    "example": {
+      "jp": "彼は先月、会社を辞めた。",
+      "vi": "Anh ấy đã nghỉ việc ở công ty tháng trước."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 60,
+    "section": "Danh động từ (N + する)",
+    "kanji": "指導",
+    "hiragana": "しどう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shidou",
+    "meaning": "hướng dẫn, chỉ đạo",
+    "hanViet": "CHỈ ĐẠO",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "先生の指導のおかげで、発音がよくなった。",
+      "vi": "Nhờ thầy hướng dẫn mà phát âm của tôi tốt lên."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 61,
+    "section": "Danh động từ (N + する)",
+    "kanji": "協力",
+    "hiragana": "きょうりょく",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kyouryoku",
+    "meaning": "hợp tác, chung sức",
+    "hanViet": "HIỆP LỰC",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "みんなで協力して、教室を掃除した。",
+      "vi": "Cả lớp chung sức dọn dẹp phòng học."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 62,
+    "section": "Danh động từ (N + する)",
+    "kanji": "休憩",
+    "hiragana": "きゅうけい",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kyuukei",
+    "meaning": "nghỉ giải lao",
+    "hanViet": "HƯU KHẾ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "1時間歩いたので、少し休憩しよう。",
+      "vi": "Đi bộ 1 tiếng rồi, nghỉ một chút thôi."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 63,
+    "section": "Danh động từ (N + する)",
+    "kanji": "交流",
+    "hiragana": "こうりゅう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kouryuu",
+    "meaning": "giao lưu",
+    "hanViet": "GIAO LƯU",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "留学生と地域の人との交流会があった。",
+      "vi": "Có buổi giao lưu giữa du học sinh và người dân địa phương."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 64,
+    "section": "Danh động từ (N + する)",
+    "kanji": "注目",
+    "hiragana": "ちゅうもく",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "chuumoku",
+    "meaning": "chú ý, quan tâm",
+    "hanViet": "CHÚ MỤC",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "この新しい技術は世界中から注目されている。",
+      "vi": "Công nghệ mới này đang được cả thế giới chú ý."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 65,
+    "section": "Danh động từ (N + する)",
+    "kanji": "計算",
+    "hiragana": "けいさん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "keisan",
+    "meaning": "tính toán",
+    "hanViet": "KẾ TOÁN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "計算を間違えて、おつりが足りなかった。",
+      "vi": "Tính nhầm nên tiền thối bị thiếu."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 66,
+    "section": "Danh động từ (N + する)",
+    "kanji": "出場",
+    "hiragana": "しゅつじょう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "shutsujou",
+    "meaning": "tham gia (thi đấu)",
+    "hanViet": "XUẤT TRƯỜNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "うちの学校が全国大会に出場する。",
+      "vi": "Trường tôi sẽ tham gia giải toàn quốc."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 67,
+    "section": "Danh động từ (N + する)",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "キャンセル",
+    "defaultScript": "katakana",
+    "romaji": "kyanseru",
+    "meaning": "hủy",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "体調が悪くて、ホテルをキャンセルした。",
+      "vi": "Không khỏe nên tôi hủy phòng khách sạn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 68,
+    "section": "Danh động từ (N + する)",
+    "kanji": "平均",
+    "hiragana": "へいきん",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "heikin",
+    "meaning": "trung bình",
+    "hanViet": "BÌNH QUÂN",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "クラスの平均点は70点だった。",
+      "vi": "Điểm trung bình của lớp là 70."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 69,
+    "section": "Danh động từ (N + する)",
+    "kanji": "活動",
+    "hiragana": "かつどう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "katsudou",
+    "meaning": "hoạt động",
+    "hanViet": "HOẠT ĐỘNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "大学ではテニス部で活動している。",
+      "vi": "Ở đại học tôi sinh hoạt câu lạc bộ tennis."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 70,
+    "section": "Danh động từ (N + する)",
+    "kanji": "活躍",
+    "hiragana": "かつやく",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "katsuyaku",
+    "meaning": "hoạt động tích cực, tỏa sáng",
+    "hanViet": "HOẠT DƯỢC",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "日本人の選手が海外で活躍している。",
+      "vi": "Các vận động viên Nhật đang tỏa sáng ở nước ngoài."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 71,
+    "section": "Danh động từ (N + する)",
+    "kanji": "お辞儀",
+    "hiragana": "おじぎ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ojigi",
+    "meaning": "cúi chào",
+    "hanViet": "TỪ NGHI",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "日本人はあいさつのときにお辞儀をする。",
+      "vi": "Người Nhật cúi chào khi chào hỏi."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 72,
+    "section": "Danh động từ (N + する)",
+    "kanji": "苦労",
+    "hiragana": "くろう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kurou",
+    "meaning": "vất vả, khổ công",
+    "hanViet": "KHỔ LAO",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "母は私を育てるために、とても苦労した。",
+      "vi": "Mẹ đã rất vất vả để nuôi tôi."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 73,
+    "section": "Danh động từ (N + する)",
+    "kanji": "調査",
+    "hiragana": "ちょうさ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "chousa",
+    "meaning": "điều tra, khảo sát",
+    "hanViet": "ĐIỀU TRA",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "事故の原因を調査している。",
+      "vi": "Đang điều tra nguyên nhân vụ tai nạn."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 74,
+    "section": "Danh động từ (N + する)",
+    "kanji": "選挙",
+    "hiragana": "せんきょ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "senkyo",
+    "meaning": "bầu cử",
+    "hanViet": "TUYỂN CỬ",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "日曜日に市長の選挙がある。",
+      "vi": "Chủ nhật có bầu cử thị trưởng."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 75,
+    "section": "Danh động từ (N + する)",
+    "kanji": "優勝",
+    "hiragana": "ゆうしょう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "yuushou",
+    "meaning": "vô địch",
+    "hanViet": "ƯU THẮNG",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "私たちのチームが大会で優勝した。",
+      "vi": "Đội chúng tôi đã vô địch giải đấu."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 76,
+    "section": "Danh từ / Tính từ đuôi な",
+    "kanji": "不足",
+    "hiragana": "ふそく",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "fusoku",
+    "meaning": "thiếu, không đủ",
+    "hanViet": "BẤT TÚC",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "最近、睡眠不足で頭が痛い。",
+      "vi": "Dạo này thiếu ngủ nên tôi đau đầu."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 77,
+    "section": "Phó từ",
+    "kanji": "急に",
+    "hiragana": "きゅうに",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kyuuni",
+    "meaning": "đột nhiên, bỗng",
+    "hanViet": "CẤP",
+    "partOfSpeech": "adverb",
+    "example": {
+      "jp": "急に雨が降ってきた。",
+      "vi": "Trời bỗng đổ mưa."
+    }
+  },
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 78,
+    "section": "Phó từ",
+    "kanji": "決して",
+    "hiragana": "けっして",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "kesshite",
+    "meaning": "nhất định (không) (đi với phủ định)",
+    "hanViet": "QUYẾT",
+    "partOfSpeech": "adverb",
+    "example": {
+      "jp": "このことは決して忘れません。",
+      "vi": "Tôi nhất định sẽ không quên chuyện này."
+    }
+  }
+]

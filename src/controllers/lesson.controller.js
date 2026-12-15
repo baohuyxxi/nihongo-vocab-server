@@ -1,3 +1,4 @@
+import { legacyWord, normalizedWord, sourceFilter } from "../services/vocab/scope.js"
 // src/controllers/lesson.controller.js
 
 import Lesson from "../models/Lesson.js"
@@ -21,7 +22,7 @@ export const getLessons = async (
   try {
     const lessons =
       await Lesson.find().sort({
-        number: 1,
+        lessonNumber: 1,
       })
 
     res.json(lessons)
@@ -44,7 +45,7 @@ export const getLessonDetail =
 
       const data =
         await Lesson.findOne({
-          number: lesson,
+          lessonNumber: lesson,
         })
 
       res.json(data)
@@ -63,6 +64,7 @@ export const getAllAdverbs =
     try {
       const data =
         await Vocabulary.find({
+          ...sourceFilter(req.query),
           topic: "adverbs",
         })
           .collation({
@@ -74,7 +76,7 @@ export const getAllAdverbs =
 
       return successResponse(
         res,
-        data,
+        data.map(req.query.source ? normalizedWord : legacyWord),
         "Lấy tất cả phó từ thành công",
         {
           total: data.length,
@@ -83,7 +85,7 @@ export const getAllAdverbs =
     } catch (err) {
       return errorResponse(
         res,
-        err.message
+        err.message, err instanceof RangeError ? 400 : 500
       )
     }
   }
@@ -96,6 +98,7 @@ export const getAdverbsGrouped =
     try {
       const data =
         await Vocabulary.find({
+          ...sourceFilter(req.query),
           topic: "adverbs",
         }).lean()
 
@@ -109,7 +112,7 @@ export const getAdverbsGrouped =
           grouped[key] = []
         }
 
-        grouped[key].push(item)
+        grouped[key].push(req.query.source ? normalizedWord(item) : legacyWord(item))
       })
 
       Object.keys(grouped).forEach(
@@ -133,7 +136,7 @@ export const getAdverbsGrouped =
     } catch (err) {
       return errorResponse(
         res,
-        err.message
+        err.message, err instanceof RangeError ? 400 : 500
       )
     }
   }
@@ -159,6 +162,7 @@ export const getDuplicateHiragana =
 
           {
             $match: {
+              ...sourceFilter(req.query, "minna"),
               hiragana: {
                 $exists: true,
                 $nin: [null, ""],
@@ -186,6 +190,9 @@ export const getDuplicateHiragana =
               items: {
                 $push: {
                   _id: "$_id",
+                  source: "$source",
+                  chapter: "$chapter",
+                  order: "$order",
                   lesson: "$lesson",
                   hiragana: "$hiragana",
                   kanji: "$kanji",
@@ -260,7 +267,7 @@ export const getDuplicateHiragana =
 
       return errorResponse(
         res,
-        err.message
+        err.message, err instanceof RangeError ? 400 : 500
       )
     }
   }
@@ -298,6 +305,7 @@ export const getKanjiFrequency =
             const vocabs =
                 await Vocabulary.find(
                     {
+                        ...sourceFilter(req.query, "minna"),
                         kanji: {
                             $exists: true,
                             $nin: [
@@ -318,6 +326,7 @@ export const getKanjiFrequency =
                         katakana: 1,
                         meaning: 1,
                         hanViet: 1,
+                        source: 1, chapter: 1, order: 1,
                         lesson: 1,
                         partOfSpeech: 1,
                     }
@@ -466,6 +475,9 @@ export const getKanjiFrequency =
                             hanViet:
                                 vocab.hanViet,
 
+                            source: vocab.source,
+                            chapter: vocab.chapter,
+                            order: vocab.order,
                             lesson:
                                 vocab.lesson,
 
@@ -604,7 +616,7 @@ export const getKanjiFrequency =
                                     new Set(
                                         item.words.map(
                                             w =>
-                                                w.lesson
+                                                JSON.stringify([w.chapter, w.lesson])
                                         )
                                     ).size,
 
@@ -723,7 +735,7 @@ export const getKanjiFrequency =
 
             return errorResponse(
                 res,
-                err.message
+                err.message, err instanceof RangeError ? 400 : 500
             )
 
         }

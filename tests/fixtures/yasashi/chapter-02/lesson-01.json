@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "マグカップ",
+    "defaultScript": "katakana",
+    "romaji": "magukappu",
+    "phoneticVi": "",
+    "meaning": "Cốc có quai",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "妹のマグカップには雲の絵があります。",
+      "vi": "Trên cốc của em gái tôi có hình đám mây."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]
