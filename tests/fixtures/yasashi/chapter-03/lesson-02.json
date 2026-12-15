@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 3,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "水筒",
+    "hiragana": "すいとう",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "suitō",
+    "phoneticVi": "",
+    "meaning": "Bình đựng nước",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "水筒に冷たい麦茶を入れました。",
+      "vi": "Tôi đã rót trà lúa mạch lạnh vào bình."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

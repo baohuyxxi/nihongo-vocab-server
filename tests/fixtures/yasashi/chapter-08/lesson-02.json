@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 8,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "おやつ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "oyatsu",
+    "phoneticVi": "",
+    "meaning": "Quà ăn nhẹ",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "今日のおやつは焼き芋です。",
+      "vi": "Món ăn nhẹ hôm nay là khoai lang nướng."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

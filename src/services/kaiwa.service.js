@@ -73,6 +73,24 @@ export function listQuestions(input) {
   return findQuestions(filter, questionSource(input.source ?? "all"), integer(input.limit ?? maxQuestions, "limit", maxQuestions));
 }
 
+export async function getQuestion(id) {
+  const question = await KaiwaQuestion.findOne({ _id: objectId(id), isActive: true }).select(questionFields).lean();
+  if (!question) fail(404, "Question not found");
+  return question;
+}
+
+export async function getQuestionStats(input) {
+  pickFields(input, ["textbook"]);
+  const textbook = choice(input.textbook, textbooks, "textbook");
+  const lessons = await KaiwaQuestion.aggregate([
+    { $match: { textbook, isActive: true } },
+    { $group: { _id: "$lesson", total: { $sum: 1 } } },
+    { $sort: { _id: 1 } },
+    { $project: { _id: 0, lesson: "$_id", total: 1 } },
+  ]);
+  return { textbook, lessons };
+}
+
 function keyHash(key) {
   return createHash("sha256").update(key).digest("hex");
 }
@@ -86,15 +104,23 @@ function sessionData(session) {
 }
 
 export async function createSession(input) {
-  pickFields(input, ["textbook", "lessons", "source", "limit"]);
+  pickFields(input, ["textbook", "lessons", "source", "limit", "shuffle"]);
+  if (input.shuffle !== undefined && typeof input.shuffle !== "boolean") fail(400, "Shuffle must be boolean");
   const textbook = choice(input.textbook, textbooks, "textbook");
   if (!Array.isArray(input.lessons) || input.lessons.length < 1 || input.lessons.length > 50) {
     fail(400, "Provide 1 to 50 lessons");
   }
   const lessons = [...new Set(input.lessons.map((lesson) => integer(lesson, "lesson")))];
   const source = questionSource(input.source === undefined ? "all" : input.source);
-  const limit = integer(input.limit === undefined ? maxQuestions : input.limit, "limit", maxQuestions);
-  const questions = await findQuestions({ textbook, lesson: { $in: lessons } }, source, limit);
+  const limit = input.limit === "all" ? maxQuestions : integer(input.limit ?? maxQuestions, "limit", maxQuestions);
+  const filter = { textbook, lesson: { $in: lessons } };
+  const questions = input.shuffle
+    ? await KaiwaQuestion.aggregate([
+      { $match: { ...filter, isActive: true, ...(source !== "all" && { source }) } },
+      { $sample: { size: limit } },
+      { $project: Object.fromEntries(questionFields.split(" ").map((field) => [field, 1])) },
+    ])
+    : await findQuestions(filter, source, limit);
   if (!questions.length) fail(404, "No active questions in the selected lessons");
 
   const accessToken = randomBytes(32).toString("hex");

@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 6,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "本棚",
+    "hiragana": "ほんだな",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "hondana",
+    "phoneticVi": "",
+    "meaning": "Giá sách",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "本棚の一番上に地図を置きました。",
+      "vi": "Tôi đã đặt bản đồ lên tầng trên cùng của giá sách."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

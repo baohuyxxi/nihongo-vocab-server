@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 2,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "足音",
+    "hiragana": "あしおと",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ashioto",
+    "phoneticVi": "",
+    "meaning": "Tiếng bước chân",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "廊下の足音が急に止まりました。",
+      "vi": "Tiếng bước chân ngoài hành lang đột nhiên dừng lại."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

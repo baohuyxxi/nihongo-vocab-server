@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 1,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "朝市",
+    "hiragana": "あさいち",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "asaichi",
+    "phoneticVi": "",
+    "meaning": "Chợ sáng",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "港の朝市で紫の大根を買いました。",
+      "vi": "Tôi đã mua củ cải tím ở chợ sáng gần cảng."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

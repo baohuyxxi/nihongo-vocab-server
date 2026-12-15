@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 6,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "",
+    "hiragana": "",
+    "katakana": "カーテン",
+    "defaultScript": "katakana",
+    "romaji": "kāten",
+    "phoneticVi": "",
+    "meaning": "Rèm cửa",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "新しいカーテンは海の色です。",
+      "vi": "Rèm cửa mới có màu của biển."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

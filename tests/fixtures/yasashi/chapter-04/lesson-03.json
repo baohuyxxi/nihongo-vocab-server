@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 4,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "砂浜",
+    "hiragana": "すなはま",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "sunahama",
+    "phoneticVi": "",
+    "meaning": "Bãi cát ven biển",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "砂浜に小さな船の絵を描きました。",
+      "vi": "Tôi đã vẽ một con thuyền nhỏ trên bãi cát."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

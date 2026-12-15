@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 4,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "夕焼け",
+    "hiragana": "ゆうやけ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "yūyake",
+    "phoneticVi": "",
+    "meaning": "Ráng chiều",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "夕焼けで川が赤く見えます。",
+      "vi": "Ráng chiều khiến dòng sông trông đỏ rực."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

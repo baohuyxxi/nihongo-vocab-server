@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 4,
+    "lesson": 1,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "絵葉書",
+    "hiragana": "えはがき",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "ehagaki",
+    "phoneticVi": "",
+    "meaning": "Bưu thiếp có hình",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "島から父に絵葉書を送りました。",
+      "vi": "Tôi đã gửi cho bố một tấm bưu thiếp có hình từ đảo."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

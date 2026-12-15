@@ -1,7 +1,9 @@
+import { sourceFilter } from "./scope.js";
 import Vocabulary from "../../models/Vocabulary.js";
 
-export const getAllVerbs = async () => {
+export const getAllVerbs = async (options) => {
     return Vocabulary.find({
+        ...sourceFilter(options),
         hiragana: { $regex: "ます$" },
     }).sort({
         lesson: 1,
@@ -9,17 +11,18 @@ export const getAllVerbs = async () => {
     });
 };
 
-export const getVocabByPartOfSpeech = async (pos) => {
-    return Vocabulary.find({ partOfSpeech: pos });
+export const getVocabByPartOfSpeech = async (pos, options) => {
+    return Vocabulary.find({ ...sourceFilter(options), partOfSpeech: pos });
 };
 
-export const countVocabByPartOfSpeech = async (pos) => {
+export const countVocabByPartOfSpeech = async (pos, options) => {
     return Vocabulary.countDocuments({
+        ...sourceFilter(options),
         partOfSpeech: pos,
     });
 };
 
-export const getTest = async () => {
+export const getTest = async (options) => {
     const validPartOfSpeech = [
         "noun",
         "verb_g_1",
@@ -39,6 +42,7 @@ export const getTest = async () => {
     return Vocabulary.aggregate([
         {
             $match: {
+                ...sourceFilter(options),
                 partOfSpeech: {
                     $nin: validPartOfSpeech,
                 },
@@ -47,6 +51,7 @@ export const getTest = async () => {
         {
             $project: {
                 _id: 1,
+                source: 1, chapter: 1, lesson: 1, section: 1, order: 1,
                 kanji: 1,
                 meaning: 1,
                 partOfSpeech: 1,
@@ -71,8 +76,9 @@ export const getTest = async () => {
     ]);
 };
 
-export const getVocabWithoutImage = async () => {
+export const getVocabWithoutImage = async (options) => {
     const filter = {
+        $and: [sourceFilter(options)],
         partOfSpeech: "noun",
         $or: [
             { image: { $exists: false } },

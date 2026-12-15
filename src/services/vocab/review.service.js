@@ -1,9 +1,10 @@
+import { checkNumbers, reviewScope } from "./scope.js";
 import Vocabulary from "../../models/Vocabulary.js";
 import ReviewHistory from "../../models/ReviewHistory.js";
 import { shuffle } from "../../utils/shuffle.js";
-import { parseLimit, parseNumbers, parseStrings, escapeRegex } from "./review.helpers.js";
+import { parseLimit, parseNumbers, parseStrings } from "./review.helpers.js";
 import { buildFlashcards } from "./flashcard.service.js";
-import { buildQuizChoice, loadQuizDistractorPool } from "./quiz.service.js";
+import { buildQuizChoice } from "./quiz.service.js";
 import { buildTyping } from "./typing.service.js";
 
 export const createReviewSession = async (params) => {
@@ -12,12 +13,13 @@ export const createReviewSession = async (params) => {
         lessons = "",
         topics = "",
         units = "",
-        n3Topics = "",
+        n3Topics = params.sections ?? "",
         partsOfSpeech = "",
         mode = "flashcard",
         directions = "jp_vi",
         limit = "",
     } = params;
+    let scopeInput = params;
     let history = null;
     let isNewSession = false;
     let lessonArr = [];
@@ -46,10 +48,11 @@ export const createReviewSession = async (params) => {
                 error: "Config của review session không hợp lệ",
             };
         }
+        scopeInput = savedConfig;
         lessonArr = parseNumbers(savedConfig.lessons);
         topicArr = parseStrings(savedConfig.topics);
         unitArr = parseNumbers(savedConfig.units);
-        n3TopicArr = parseStrings(savedConfig.n3Topics);
+        n3TopicArr = parseStrings(savedConfig.sections ?? savedConfig.n3Topics);
         partOfSpeechArr = parseStrings(
             savedConfig.partsOfSpeech
         );
@@ -128,72 +131,20 @@ export const createReviewSession = async (params) => {
     /* =========================
        BUILD FILTER
     ========================= */
-    const conditions = [];
-    if (lessonArr.length > 0) {
-        conditions.push({
-            lesson: {
-                $in: lessonArr,
-            },
-        });
+    if (scopeInput.sections !== undefined && scopeInput.n3Topics !== undefined &&
+        JSON.stringify(parseStrings(scopeInput.sections).sort()) !== JSON.stringify(parseStrings(scopeInput.n3Topics).sort())) {
+        throw new RangeError("sections / n3Topics conflict");
     }
-    if (topicArr.length > 0) {
-        conditions.push({
-            topic: {
-                $in: topicArr.map(
-                    (topic) =>
-                        new RegExp(
-                            `^${escapeRegex(topic)}$`,
-                            "i"
-                        )
-                ),
-            },
-        });
+    for (const value of [scopeInput.lessons, scopeInput.units]) {
+        if (value?.length) checkNumbers(value);
     }
-    if (unitArr.length > 0) {
-        conditions.push({
-            unit: {
-                $in: unitArr,
-            },
-        });
-    }
-    if (n3TopicArr.length > 0) {
-        conditions.push({
-            n3Topic: {
-                $in: n3TopicArr,
-            },
-        });
-    }
-    if (partOfSpeechArr.length > 0) {
-        conditions.push({
-            partOfSpeech: {
-                $in: partOfSpeechArr,
-            },
-        });
-    }
-    if (conditions.length === 0) {
-        return {
-            error: "Chưa chọn phạm vi từ vựng để ôn tập",
-        };
-    }
-    const query =
-        conditions.length === 1
-            ? conditions[0]
-            : {
-                $or: conditions,
-            };
-    /* =========================
-       CREATE HISTORY
-    ========================= */
+    const { query, config, distractorQuery } = reviewScope(
+        scopeInput, lessonArr, unitArr, topicArr, n3TopicArr, partOfSpeechArr
+    );
     if (!history) {
         const configKey = JSON.stringify({
-            lessons: [...lessonArr].sort(
-                (a, b) => a - b
-            ),
-            topics: [...topicArr].sort(),
-            units: [...unitArr].sort(
-                (a, b) => a - b
-            ),
-            n3Topics: [...n3TopicArr].sort(),
+            scopeVersion: 3,
+            ...config,
             partsOfSpeech: [
                 ...partOfSpeechArr,
             ].sort(),
@@ -308,7 +259,8 @@ export const createReviewSession = async (params) => {
         case "quiz": {
             data = await buildQuizChoice(
                 orderedVocabs,
-                directionArr
+                directionArr,
+                distractorQuery ? await Vocabulary.distinct("_id", distractorQuery) : allIds
             );
 
             break;
@@ -344,8 +296,7 @@ export const createReviewSession = async (params) => {
     /* =========================
        PROGRESS
     ========================= */
-    const reviewedVocabs =
-        history.vocabIds.length;
+    const reviewedVocabs = history.vocabIds.length;
     const remaining = Math.max(
         0,
         totalVocabs - reviewedVocabs

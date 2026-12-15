@@ -36,7 +36,7 @@ const schema = new mongoose.Schema({
 }, { timestamps: true, strict: "throw" });
 
 schema.pre("validate", async function () {
-  if (this.isActive && !this.question?.vi) this.invalidate("question.vi", "Translation is required");
+  if (this.isActive && this.source === "textbook" && !this.question?.vi) this.invalidate("question.vi", "Translation is required");
   if ((this.suggestedAnswers ?? []).some((answer) => !answer) || !uniqueField(this.suggestedAnswers ?? [], "id")) {
     this.invalidate("suggestedAnswers", "Invalid or duplicate answer ID");
   }

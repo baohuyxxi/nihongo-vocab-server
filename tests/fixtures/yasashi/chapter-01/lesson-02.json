@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 1,
+    "lesson": 2,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "星空",
+    "hiragana": "ほしぞら",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "hoshizora",
+    "phoneticVi": "",
+    "meaning": "Bầu trời đầy sao",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "祖母の庭から星空を眺めました。",
+      "vi": "Tôi đã ngắm bầu trời đầy sao từ vườn của bà."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "source": "yasashi",
+    "chapter": 5,
+    "lesson": 3,
+    "order": 1,
+    "section": "Danh từ",
+    "kanji": "手袋",
+    "hiragana": "てぶくろ",
+    "katakana": "",
+    "defaultScript": "hiragana",
+    "romaji": "tebukuro",
+    "phoneticVi": "",
+    "meaning": "Găng tay",
+    "hanViet": "",
+    "partOfSpeech": "noun",
+    "example": {
+      "jp": "駅のベンチに赤い手袋が片方ありました。",
+      "vi": "Trên ghế ở ga có một chiếc găng tay đỏ."
+    },
+    "audio": "",
+    "english": "",
+    "image": ""
+  }
+]
