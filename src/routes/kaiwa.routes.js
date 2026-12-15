@@ -16,6 +16,9 @@ const handle = (run, createdMessage) => async (req, res) => {
     if (createdMessage) return res.status(201).json({ success: true, message: createdMessage, data });
     return successResponse(res, data);
   } catch (error) {
+    if (error.status && error.details) {
+      return res.status(error.status).json({ success: false, message: error.message, details: error.details });
+    }
     if (error.status) return errorResponse(res, error.message, error.status);
     if (error.code === 11000) return errorResponse(res, "Duplicate record", 409);
     if (["ValidationError", "CastError", "StrictModeError"].includes(error.name)) {
@@ -44,6 +47,10 @@ const createAdminRecord = (model, message) => handle((req) => {
 
 router.post("/admin/dialogues", createAdminRecord(KaiwaDialogue, "Dialogue created"));
 router.post("/admin/questions", createAdminRecord(KaiwaQuestion, "Question created"));
+router.post("/admin/questions/bulk", handle((req) => {
+  ensureAdminAccess(req);
+  return bulkCreateKaiwaQuestions(req.body);
+}, "Questions created"));
 
 router.use("/practice-sessions", (_req, res, next) => {
   res.set("Cache-Control", "no-store");
@@ -53,6 +60,9 @@ router.use("/practice-sessions", (_req, res, next) => {
 router.post("/practice-sessions", handle((req) => createSession(req.body), "Session created"));
 router.get("/practice-sessions/:id", handle((req) => getSession(req.params.id, req.get("Authorization"))));
 router.patch("/practice-sessions/:id", handle((req) => saveAnswer(req.params.id, req.get("Authorization"), req.body)));
+router.post("/practice-sessions/:id/retry", handle(
+  (req) => retrySession(req.params.id, req.get("Authorization"), req.body), "Session created",
+));
 router.post("/practice-sessions/:id/complete", handle((req) => completeSession(req.params.id, req.get("Authorization"), req.body)));
 
 export default router;
