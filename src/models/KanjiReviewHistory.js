@@ -9,6 +9,7 @@ const ItemSelectionSchema = new Schema(
       enum: ["kanji", "vocabulary"],
       required: true,
     },
+    direction: String,
     itemId: {
       type: Schema.Types.ObjectId,
       required: true,
@@ -30,6 +31,13 @@ const KanjiReviewHistorySchema = new Schema(
       required: true,
       trim: true,
       default: "sou-matome-n3-kanji",
+    },
+    selections: {
+      type: [new Schema({
+        chapter: { type: Number, required: true, min: 1, max: 9 },
+        lesson: { type: Number, required: true, min: 1 }
+      }, { _id: false })],
+      default: undefined
     },
     weeks: {
       type: [Number],

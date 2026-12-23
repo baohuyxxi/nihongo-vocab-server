@@ -1,4 +1,5 @@
 
+import { YASASHI, parsePairs, relatedWords } from "./yasashiKanji.service.js";
 import mongoose from "mongoose";
 
 import Kanji from "../models/Kanji.js";
@@ -66,11 +67,11 @@ const normalizeSelection = (value) => {
     return null;
   }
 
-  return { itemType, itemId };
+  return { itemType, itemId, ...(value.direction && { direction: value.direction }) };
 };
 
 const selectionKey = (item) =>
-  `${item.itemType}:${item.itemId}`;
+  `${item.itemType}:${item.itemId}:${item.direction || ""}`;
 
 const cleanSelections = (values) => {
   const seen = new Set();
@@ -89,7 +90,8 @@ const cleanSelections = (values) => {
 };
 
 const mongoSelections = (items) =>
-  items.map(({ itemType, itemId }) => ({
+  items.map(({ itemType, itemId, direction }) => ({
+    ...(direction && { direction }),
     itemType,
     itemId: new mongoose.Types.ObjectId(itemId),
   }));
@@ -124,25 +126,26 @@ export const parseReviewScope = (query = {}) => {
     query.curriculum || REVIEW_CURRICULUM
   );
 
-  if (curriculum !== REVIEW_CURRICULUM) {
+  const yasashi = curriculum === YASASHI;
+  if (!yasashi && curriculum !== REVIEW_CURRICULUM) {
     fail("Unsupported curriculum");
   }
 
-  const weeks = parseNumbers(
+  const weeks = yasashi ? [] : parseNumbers(
     query.weeks ?? query.week,
     1,
     6,
     "weeks"
   );
 
-  const days = parseNumbers(
+  const days = yasashi ? [] : parseNumbers(
     query.days ?? query.day,
     1,
     7,
     "days"
   );
 
-  const contentType = query.contentType || "both";
+  const contentType = yasashi ? "vocabulary" : query.contentType || "both";
   const mode = query.mode || "flashcard";
 
   if (!["kanji", "vocabulary", "both"].includes(contentType)) {
@@ -186,6 +189,7 @@ export const parseReviewScope = (query = {}) => {
 
   return {
     curriculum,
+    ...(yasashi && { selections: parsePairs(query) }),
     weeks,
     days,
     contentType,
@@ -227,6 +231,7 @@ const getVocabularyItemData = (item) => {
   return {
     itemType: "vocabulary",
     itemId: item.itemId ?? item._id ?? item.id,
+    ...(item.scoped && { scoped: true, examples: item.examples || [], segments: item.segments || [], katakana: item.katakana }),
     front: word,
     word,
     hiragana: str(item.hiragana),
@@ -274,6 +279,7 @@ const questionFront = (item, direction) => {
 };
 
 const answersFor = (item, direction) => {
+  if (item.scoped && direction === "kanji") return unique([item.hiragana, ...item.readings]);
   switch (direction) {
     case "jp_vi":
       return meanings(meaningOf(item));
@@ -301,6 +307,7 @@ const kanjiBack = (item) => ({
 });
 
 const vocabularyBack = (item) => ({
+  ...(item.scoped && { examples: item.examples, segments: item.segments, readings: item.readings }),
   word: item.word,
   hanViet: item.hanViet,
   hiragana: item.hiragana,
@@ -356,7 +363,7 @@ const validQuestion = (item, direction, mode) => {
 
   // Không hỏi chính chữ Kanji rồi yêu cầu
   // nhập lại cùng chữ đó.
-  if (mode !== "flashcard" && direction === "kanji") {
+  if (!item.scoped && mode !== "flashcard" && direction === "kanji") {
     return false;
   }
 
@@ -438,7 +445,10 @@ export const buildTypingQuestions = (
     if (!direction) continue;
 
     const acceptedAnswers = unique(
-      answersFor(item, direction)
+      (item.scoped && direction !== "jp_vi"
+        ? [...answersFor(item, direction), item.hiragana, item.katakana, ...item.readings].filter(Boolean)
+          .map(v => v.replace(/[〜～]/gu, ""))
+        : answersFor(item, direction))
         .map(normalizeTypingAnswer)
         .filter(Boolean)
     );
@@ -451,6 +461,11 @@ export const buildTypingQuestions = (
       itemId,
       direction,
       question: questionFront(item, direction),
+      ...(item.scoped && {
+        questionId: `vocabulary-${itemId}-${direction}`,
+        answer: acceptedAnswers[0], answerCells: Array.from(acceptedAnswers[0]),
+        cellCount: Array.from(acceptedAnswers[0]).length, ...vocabularyBack(item), kanji: item.word
+      }),
       correct: acceptedAnswers[0],
       acceptedAnswers,
     });
@@ -465,9 +480,11 @@ export const buildTypingQuestions = (
 
 export const buildQuizQuestions = (
   items = [],
-  directions = ["jp_vi"]
+  directions = ["jp_vi"],
+  pool = items
 ) => {
   const normalized = items.map(normalizeItem);
+  const options = pool === items ? normalized : pool.map(normalizeItem);
   const questions = [];
 
   for (const item of normalized) {
@@ -491,8 +508,18 @@ export const buildQuizQuestions = (
 
     const correct = acceptedAnswers[0];
 
+    const ambiguous = new Set(acceptedAnswers);
+    if (item.scoped) {
+      for (const other of options) {
+        if (questionFront(other, direction) === questionFront(item, direction) ||
+            other.word === item.word || other.hiragana === item.hiragana ||
+            other.meaning.split(/[,;/]/).some(m => item.meaning.split(/[,;/]/).map(str).includes(str(m)))) {
+          answersFor(other, direction).forEach(a => ambiguous.add(a));
+        }
+      }
+    }
     const distractors = unique(
-      normalized
+      options
         .filter(
           (candidate) =>
             candidate.itemType === item.itemType &&
@@ -502,7 +529,7 @@ export const buildQuizQuestions = (
           answersFor(candidate, direction)
         )
     ).filter(
-      (answer) => !acceptedAnswers.includes(answer)
+      (answer) => !ambiguous.has(answer)
     );
 
     if (distractors.length < 3) continue;
@@ -657,6 +684,7 @@ const historyState = (history) => {
 };
 
 const sessionKeyOf = (scope) =>
+  scope.curriculum === YASASHI ? JSON.stringify(scope) :
   [
     scope.curriculum,
     scope.weeks.join(","),
@@ -670,10 +698,63 @@ const sessionKeyOf = (scope) =>
 // CREATE REVIEW SESSION
 // ==========================================
 
+// Build eligible questions against the entire scope before sampling words.
+export function yasashiQuestions(words, scope) {
+  const pool = words.map(word => ({ ...word, itemId: String(word._id), itemType: "vocabulary", scoped: true }));
+  return scope.directions.flatMap(direction => {
+    if (scope.mode === "quiz") return buildQuizQuestions(pool, [direction]);
+    if (scope.mode === "flashcard") return buildFlashcardItems(pool, [direction]);
+    return buildTypingQuestions(pool, [direction]);
+  });
+}
+
+async function yasashiSession(scope, reviewId) {
+  const sessionKey = sessionKeyOf(scope);
+  if (reviewId && !objectId(reviewId)) fail("Invalid reviewId");
+  let history = await KanjiReviewHistory.findOne(reviewId ? { _id: reviewId } : { sessionKey });
+  if (reviewId && !history) fail("Review session not found", 404);
+  if (history && history.sessionKey !== sessionKey) fail("Review session scope mismatch");
+  if (history && history.expiresAt <= new Date()) fail("Session expired", 410);
+
+  const words = await relatedWords(scope.selections);
+  const questions = yasashiQuestions(words, scope);
+  const byKey = new Map(questions.map(q => [selectionKey(q), q]));
+  if (!history) {
+    const ids = shuffle(unique(questions.map(q => q.itemId)));
+    const chosen = new Set(ids.slice(0, scope.limit ?? ids.length));
+    const selectedIds = mongoSelections(shuffle(questions.filter(q => chosen.has(q.itemId))));
+    if (!selectedIds.length) fail("No eligible questions for this scope");
+    history = await KanjiReviewHistory.findOneAndUpdate({ sessionKey }, {
+      $setOnInsert: { ...scope, sessionKey, selectedIds, remainingIds: selectedIds }
+    }, { upsert: true, new: true, runValidators: true });
+  }
+  const state = historyState(history);
+  const items = state.remainingIds.map(item => byKey.get(selectionKey(item)));
+  if (items.some(item => !item)) fail("Saved question unavailable", 409);
+  const count = list => new Set(list.map(i => i.itemId)).size;
+  const selectedVocabs = count(state.selectedIds);
+  const mode = scope.mode;
+  return {
+    mode, total: items.length,
+    data: { mode, total: items.length, [mode === "flashcard" ? "cards" : "questions"]: items },
+    meta: { ...scope, reviewId: String(history._id), expiresAt: history.expiresAt,
+      progress: { selectedVocabs, reviewedVocabs: selectedVocabs - count(state.remainingIds),
+        total: state.selectedIds.length, remaining: items.length, completed: !items.length } }
+  };
+}
+
 export const createReviewSession = async (
   query = {}
 ) => {
+  if (query.reviewId && !query.curriculum && objectId(query.reviewId)) {
+    const saved = await KanjiReviewHistory.findById(query.reviewId).lean();
+    if (saved?.curriculum === YASASHI) {
+      const { curriculum, selections, directions, limit, mode } = saved;
+      query = { curriculum, selections, directions, limit, mode, ...query };
+    }
+  }
   const scope = parseReviewScope(query);
+  if (scope.curriculum === YASASHI) return yasashiSession(scope, query.reviewId);
 
   const selectedItems =
     await resolveSelectedCurriculumItems(scope);
@@ -696,7 +777,7 @@ export const createReviewSession = async (
       query.reviewId
     );
 
-    if (!history) {
+    if (history == null) {
       fail("Review session not found", 404);
     }
 
@@ -790,7 +871,8 @@ export const createReviewSession = async (
       : scope.mode === "quiz"
         ? buildQuizQuestions(
             documents,
-            scope.directions
+            scope.directions,
+            await loadDocuments(state.selectedIds)
           )
         : buildTypingQuestions(
             documents,
@@ -849,7 +931,9 @@ export const completeReviewSession = async (
     fail("Review session not found", 404);
   }
 
-  const item = normalizeSelection(payload);
+  if (history.curriculum === YASASHI && history.expiresAt <= new Date()) fail("Session expired", 410);
+  const item = normalizeSelection({ ...payload, direction: history.curriculum === YASASHI
+    ? payload.direction || (history.directions.length === 1 && history.directions[0]) : undefined });
 
   if (!item) {
     fail("Valid itemType and itemId are required");

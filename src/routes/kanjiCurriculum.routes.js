@@ -1,6 +1,6 @@
 import express from "express";
 import {
-  getOverview,
+  getOverview, getRelated,
   getEntries,
   getEntry,
   importEntries,
@@ -9,6 +9,7 @@ import {
 const router = express.Router();
 
 router.get("/", getOverview);
+router.get("/vocabulary", getRelated);
 router.get("/entries", getEntries);
 router.get("/entries/:id", getEntry);
 router.post("/import", importEntries);

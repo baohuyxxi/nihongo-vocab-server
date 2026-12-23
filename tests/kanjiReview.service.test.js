@@ -110,7 +110,14 @@ test("buildQuizQuestions produces valid choices", () => {
     },
   ];
 
-  const questions = buildQuizQuestions(items, ["onyomi"]);
+  assert.deepEqual(buildQuizQuestions(items, ["onyomi"]), []);
+  items.push({
+    itemType: "kanji",
+    itemId: "64f0e3d8c6be5f3f4b7d9a06",
+    kanji: "書",
+    meanings: ["viết"],
+  });
+  const questions = buildQuizQuestions(items, ["jp_vi"]);
 
   assert.ok(questions.length >= 1);
   assert.ok(questions.every((question) => question.choices.length >= 4));
@@ -129,7 +136,10 @@ test("buildTypingQuestions normalizes valid answers", () => {
     },
   ];
 
-  const questions = buildTypingQuestions(items, ["kunyomi"]);
+  assert.deepEqual(buildTypingQuestions(items, ["kunyomi"]), []);
+  const questions = buildTypingQuestions([{
+    ...items[0], itemType: "vocabulary", word: "ヨム", meaning: "đọc",
+  }], ["vi_jp"]);
 
   assert.equal(questions[0].correct, "よむ");
   assert.deepEqual(questions[0].acceptedAnswers, ["よむ"]);
