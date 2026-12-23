@@ -1,0 +1,661 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 2,
+  "lesson": 1,
+  "pages": 13,
+  "source": "N3 Chuong 2.1.pdf",
+  "sha256": "90ed9b47dfe3428de57c88723a54f4a380c74bb8d9ae45f8f6d86320c0068357",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "干",
+      "description": "Cả ba chữ đều có 干 (khô)",
+      "kanji": [
+        {
+          "character": "干",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "CAN"
+          ],
+          "meanings": [
+            "khô, phơi khô"
+          ],
+          "onyomi": [
+            "カン"
+          ],
+          "kunyomi": [
+            "ほ(す)",
+            "ひ(る)"
+          ],
+          "strokes": 3,
+          "mnemonic": "Hình chiếc cọc phơi đồ: hai thanh ngang trên một cây cột → PHƠI cho KHÔ.",
+          "vocabulary": [
+            {
+              "word": "干す",
+              "hanViet": "CAN",
+              "hiragana": "ほす",
+              "meaning": "phơi, làm khô",
+              "examples": [
+                {
+                  "jp": "天気がいいので、布団を干した。",
+                  "vi": "Vì trời đẹp nên tôi đã phơi chăn đệm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "刊",
+          "order": 2,
+          "page": 3,
+          "hanViet": [
+            "SAN"
+          ],
+          "meanings": [
+            "xuất bản, khắc in"
+          ],
+          "onyomi": [
+            "カン"
+          ],
+          "kunyomi": [
+            "けず(る)*",
+            "きざ(む)*"
+          ],
+          "strokes": 5,
+          "mnemonic": "Dùng dao 刂 xén những tờ giấy đã phơi khô 干 để in báo: XUẤT BẢN.",
+          "vocabulary": [
+            {
+              "word": "週刊誌",
+              "hanViet": "CHU SAN CHÍ",
+              "hiragana": "しゅうかんし",
+              "meaning": "tạp chí hàng tuần",
+              "examples": [
+                {
+                  "jp": "駅で週刊誌を買った。",
+                  "vi": "Tôi đã mua tạp chí tuần ở nhà ga."
+                }
+              ]
+            },
+            {
+              "word": "朝刊",
+              "hanViet": "TRIỀU SAN",
+              "hiragana": "ちょうかん",
+              "meaning": "báo buổi sáng",
+              "examples": [
+                {
+                  "jp": "父は毎朝、朝刊を読む。",
+                  "vi": "Bố tôi đọc báo sáng mỗi ngày."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "平",
+          "order": 3,
+          "page": 4,
+          "hanViet": [
+            "BÌNH"
+          ],
+          "meanings": [
+            "bằng phẳng, bình ổn"
+          ],
+          "onyomi": [
+            "ヘイ",
+            "ビョウ"
+          ],
+          "kunyomi": [
+            "たい(ら)",
+            "ひら"
+          ],
+          "strokes": 5,
+          "mnemonic": "Cán cân thăng bằng, hai bên 丷 nặng như nhau: BẰNG phẳng, BÌNH ổn.",
+          "vocabulary": [
+            {
+              "word": "平均",
+              "hanViet": "BÌNH QUÂN",
+              "hiragana": "へいきん",
+              "meaning": "trung bình",
+              "examples": [
+                {
+                  "jp": "クラスの平均点は７０点だ。",
+                  "vi": "Điểm trung bình của lớp là 70."
+                }
+              ]
+            },
+            {
+              "word": "平日",
+              "hanViet": "BÌNH NHẬT",
+              "hiragana": "へいじつ",
+              "meaning": "ngày thường, ngày trong tuần",
+              "examples": [
+                {
+                  "jp": "平日は朝７時に起きる。",
+                  "vi": "Vào ngày thường, tôi thức dậy lúc 7 giờ sáng."
+                }
+              ]
+            },
+            {
+              "word": "平和",
+              "hanViet": "BÌNH HÒA",
+              "hiragana": "へいわ",
+              "meaning": "hòa bình",
+              "examples": [
+                {
+                  "jp": "世界の平和を願う。",
+                  "vi": "Tôi mong muốn hòa bình thế giới."
+                }
+              ]
+            },
+            {
+              "word": "平気",
+              "hanViet": "BÌNH KHÍ",
+              "hiragana": "へいき",
+              "meaning": "bình thản; không sao",
+              "examples": [
+                {
+                  "jp": "彼は寒くても平気だ。",
+                  "vi": "Dù trời lạnh anh ấy vẫn không sao."
+                }
+              ]
+            },
+            {
+              "word": "平凡",
+              "hanViet": "BÌNH PHÀM",
+              "hiragana": "へいぼん",
+              "meaning": "bình thường, bình dị",
+              "examples": [
+                {
+                  "jp": "平凡な毎日も幸せだ。",
+                  "vi": "Những ngày bình dị cũng thật hạnh phúc."
+                }
+              ]
+            },
+            {
+              "word": "平方メートル",
+              "hanViet": "BÌNH PHƯƠNG",
+              "hiragana": "へいほうめーとる",
+              "meaning": "mét vuông (m²)",
+              "examples": [
+                {
+                  "jp": "この部屋は２０平方メートルだ。",
+                  "vi": "Căn phòng này rộng 20 mét vuông."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "氵",
+      "description": "Cả ba chữ đều có bộ 氵 (nước) bên trái",
+      "kanji": [
+        {
+          "character": "汗",
+          "order": 1,
+          "page": 5,
+          "hanViet": [
+            "HÃN"
+          ],
+          "meanings": [
+            "mồ hôi"
+          ],
+          "onyomi": [
+            "カン"
+          ],
+          "kunyomi": [
+            "あせ"
+          ],
+          "strokes": 6,
+          "mnemonic": "Nước 氵 chảy ra khi người khô 干 cổ vì nóng: MỒ HÔI.",
+          "vocabulary": [
+            {
+              "word": "汗",
+              "hanViet": "HÃN",
+              "hiragana": "あせ",
+              "meaning": "mồ hôi",
+              "examples": [
+                {
+                  "jp": "運動して、汗をかいた。",
+                  "vi": "Tôi đã đổ mồ hôi vì vận động."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "泣",
+          "order": 2,
+          "page": 5,
+          "hanViet": [
+            "KHẤP"
+          ],
+          "meanings": [
+            "khóc"
+          ],
+          "onyomi": [
+            "キュウ"
+          ],
+          "kunyomi": [
+            "な(く)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Đứng 立 một mình, nước 氵 mắt rơi lã chã: KHÓC.",
+          "vocabulary": [
+            {
+              "word": "泣く",
+              "hanViet": "KHẤP",
+              "hiragana": "なく",
+              "meaning": "khóc",
+              "examples": [
+                {
+                  "jp": "映画を見て泣いてしまった。",
+                  "vi": "Tôi đã bật khóc khi xem phim."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "泊",
+          "order": 3,
+          "page": 6,
+          "hanViet": [
+            "BẠC"
+          ],
+          "meanings": [
+            "ở qua đêm, neo đậu"
+          ],
+          "onyomi": [
+            "ハク"
+          ],
+          "kunyomi": [
+            "と(まる)",
+            "と(める)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Bên dòng nước 氵 có ngôi nhà trắng 白: chỗ TRỌ qua đêm.",
+          "vocabulary": [
+            {
+              "word": "泊まる",
+              "hanViet": "BẠC",
+              "hiragana": "とまる",
+              "meaning": "trọ lại, ở qua đêm",
+              "examples": [
+                {
+                  "jp": "京都のホテルに泊まった。",
+                  "vi": "Tôi đã nghỉ tại một khách sạn ở Kyoto."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "舌",
+      "description": "Cả ba chữ đều có 舌 (cái lưỡi)",
+      "kanji": [
+        {
+          "character": "舌",
+          "order": 1,
+          "page": 6,
+          "hanViet": [
+            "THIỆT"
+          ],
+          "meanings": [
+            "lưỡi"
+          ],
+          "onyomi": [
+            "ゼツ"
+          ],
+          "kunyomi": [
+            "した"
+          ],
+          "strokes": 6,
+          "mnemonic": "Cái lưỡi 千 thè ra khỏi miệng 口: LƯỠI.",
+          "vocabulary": [
+            {
+              "word": "舌",
+              "hanViet": "THIỆT",
+              "hiragana": "した",
+              "meaning": "lưỡi",
+              "examples": [
+                {
+                  "jp": "熱いスープで舌をやけどした。",
+                  "vi": "Tôi bị bỏng lưỡi vì súp nóng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "活",
+          "order": 2,
+          "page": 7,
+          "hanViet": [
+            "HOẠT"
+          ],
+          "meanings": [
+            "sống, hoạt động"
+          ],
+          "onyomi": [
+            "カツ"
+          ],
+          "kunyomi": [
+            "い(きる)*",
+            "い(ける)*",
+            "い(かす)*"
+          ],
+          "strokes": 9,
+          "mnemonic": "Có nước 氵 thì cái lưỡi 舌 mới linh HOẠT: SỐNG động.",
+          "vocabulary": [
+            {
+              "word": "活動",
+              "hanViet": "HOẠT ĐỘNG",
+              "hiragana": "かつどう",
+              "meaning": "hoạt động",
+              "examples": [
+                {
+                  "jp": "週末はボランティア活動をする。",
+                  "vi": "Cuối tuần tôi tham gia hoạt động tình nguyện."
+                }
+              ]
+            },
+            {
+              "word": "活躍",
+              "hanViet": "HOẠT DƯỢC",
+              "hiragana": "かつやく",
+              "meaning": "hoạt động nổi bật; phát huy năng lực",
+              "examples": [
+                {
+                  "jp": "彼は会社で活躍している。",
+                  "vi": "Anh ấy đang làm việc rất tích cực ở công ty."
+                }
+              ]
+            },
+            {
+              "word": "活気",
+              "hanViet": "HOẠT KHÍ",
+              "hiragana": "かっき",
+              "meaning": "sự nhộn nhịp, sức sống",
+              "examples": [
+                {
+                  "jp": "この市場は活気がある。",
+                  "vi": "Khu chợ này rất nhộn nhịp."
+                }
+              ]
+            },
+            {
+              "word": "生活費",
+              "hanViet": "SINH HOẠT PHÍ",
+              "hiragana": "せいかつひ",
+              "meaning": "chi phí sinh hoạt",
+              "examples": [
+                {
+                  "jp": "東京は生活費が高い。",
+                  "vi": "Chi phí sinh hoạt ở Tokyo cao."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "辞",
+          "order": 3,
+          "page": 8,
+          "hanViet": [
+            "TỪ"
+          ],
+          "meanings": [
+            "từ bỏ, từ chức; lời nói"
+          ],
+          "onyomi": [
+            "ジ"
+          ],
+          "kunyomi": [
+            "や(める)"
+          ],
+          "strokes": 13,
+          "mnemonic": "Lưỡi 舌 nói lời cay đắng 辛: lời TỪ biệt rồi THÔI việc.",
+          "vocabulary": [
+            {
+              "word": "辞める",
+              "hanViet": "TỪ",
+              "hiragana": "やめる",
+              "meaning": "nghỉ việc, từ bỏ",
+              "examples": [
+                {
+                  "jp": "来月、アルバイトを辞める。",
+                  "vi": "Tháng sau tôi sẽ nghỉ công việc làm thêm."
+                }
+              ]
+            },
+            {
+              "word": "お辞儀",
+              "hanViet": "TỪ NGHI",
+              "hiragana": "おじぎ",
+              "meaning": "cúi chào",
+              "examples": [
+                {
+                  "jp": "先生にお辞儀をした。",
+                  "vi": "Tôi đã cúi chào thầy/cô giáo."
+                }
+              ]
+            },
+            {
+              "word": "辞書",
+              "hanViet": "TỪ THƯ",
+              "hiragana": "じしょ",
+              "meaning": "từ điển",
+              "examples": [
+                {
+                  "jp": "辞書で意味を調べる。",
+                  "vi": "Tôi tra nghĩa bằng từ điển."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "古",
+      "description": "Cả bốn chữ đều có 古 (cổ, cũ)",
+      "kanji": [
+        {
+          "character": "固",
+          "order": 1,
+          "page": 9,
+          "hanViet": [
+            "CỐ"
+          ],
+          "meanings": [
+            "cứng, vững chắc"
+          ],
+          "onyomi": [
+            "コ"
+          ],
+          "kunyomi": [
+            "かた(い)",
+            "かた(まる)",
+            "かた(める)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Đồ cổ 古 bị nhốt trong khung 囗 lâu ngày trở nên CỨNG.",
+          "vocabulary": [
+            {
+              "word": "固い",
+              "hanViet": "CỐ",
+              "hiragana": "かたい",
+              "meaning": "cứng, chắc",
+              "examples": [
+                {
+                  "jp": "このパンは固くて食べにくい。",
+                  "vi": "Bánh mì này cứng nên khó ăn."
+                }
+              ]
+            },
+            {
+              "word": "固まる",
+              "hanViet": "CỐ",
+              "hiragana": "かたまる",
+              "meaning": "đông lại, cứng lại",
+              "examples": [
+                {
+                  "jp": "冷蔵庫でゼリーが固まった。",
+                  "vi": "Thạch đã đông lại trong tủ lạnh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "個",
+          "order": 2,
+          "page": 10,
+          "hanViet": [
+            "CÁ"
+          ],
+          "meanings": [
+            "cá thể; đơn vị đếm"
+          ],
+          "onyomi": [
+            "コ",
+            "カ*"
+          ],
+          "kunyomi": [],
+          "strokes": 10,
+          "mnemonic": "Người 亻 cứng đầu 固 luôn giữ ý riêng: CÁ nhân.",
+          "vocabulary": [
+            {
+              "word": "個人",
+              "hanViet": "CÁ NHÂN",
+              "hiragana": "こじん",
+              "meaning": "cá nhân",
+              "examples": [
+                {
+                  "jp": "これは個人の意見です。",
+                  "vi": "Đây là ý kiến cá nhân."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "苦",
+          "order": 3,
+          "page": 11,
+          "hanViet": [
+            "KHỔ"
+          ],
+          "meanings": [
+            "đắng, đau khổ"
+          ],
+          "onyomi": [
+            "ク"
+          ],
+          "kunyomi": [
+            "くる(しい)",
+            "くる(しむ)",
+            "くる(しめる)",
+            "にが(い)",
+            "にが(る)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Cỏ 艹 thuốc cổ 古 truyền thường rất ĐẮNG, uống mà KHỔ.",
+          "vocabulary": [
+            {
+              "word": "苦しむ",
+              "hanViet": "KHỔ",
+              "hiragana": "くるしむ",
+              "meaning": "đau khổ, chịu đựng",
+              "examples": [
+                {
+                  "jp": "多くの人が病気に苦しむ。",
+                  "vi": "Nhiều người đang chịu đau khổ vì bệnh tật."
+                }
+              ]
+            },
+            {
+              "word": "苦しい",
+              "hanViet": "KHỔ",
+              "hiragana": "くるしい",
+              "meaning": "đau đớn, khó chịu; khó thở",
+              "examples": [
+                {
+                  "jp": "走りすぎて、息が苦しい。",
+                  "vi": "Vì chạy quá nhiều nên tôi thấy khó thở."
+                }
+              ]
+            },
+            {
+              "word": "苦い",
+              "hanViet": "KHỔ",
+              "hiragana": "にがい",
+              "meaning": "đắng",
+              "examples": [
+                {
+                  "jp": "この薬はとても苦い。",
+                  "vi": "Thuốc này rất đắng."
+                }
+              ]
+            },
+            {
+              "word": "苦労",
+              "hanViet": "KHỔ LAO",
+              "hiragana": "くろう",
+              "meaning": "gian khổ, vất vả",
+              "examples": [
+                {
+                  "jp": "母は苦労して私を育てた。",
+                  "vi": "Mẹ đã rất vất vả nuôi tôi khôn lớn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "適",
+          "order": 4,
+          "page": 12,
+          "hanViet": [
+            "THÍCH"
+          ],
+          "meanings": [
+            "phù hợp, thích hợp"
+          ],
+          "onyomi": [
+            "テキ",
+            "セキ*"
+          ],
+          "kunyomi": [
+            "かな(う)*"
+          ],
+          "strokes": 14,
+          "mnemonic": "Bước đi 辶 vừa đúng với gốc 啇 của mình: THÍCH hợp.",
+          "vocabulary": [
+            {
+              "word": "適当",
+              "hanViet": "THÍCH ĐƯƠNG",
+              "hiragana": "てきとう",
+              "meaning": "thích hợp; qua loa (tùy ngữ cảnh)",
+              "examples": [
+                {
+                  "jp": "適当な答えを選んでください。",
+                  "vi": "Hãy chọn câu trả lời phù hợp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

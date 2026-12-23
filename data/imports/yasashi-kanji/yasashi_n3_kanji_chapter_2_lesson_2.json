@@ -1,0 +1,925 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 2,
+  "lesson": 2,
+  "pages": 15,
+  "source": "N3 Chuong 2.2.pdf",
+  "sha256": "dd6d2cd20db0c5798b3698219e0f0106d32a580a03a936256deba485df1b99aa",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "音",
+      "description": "Cả ba chữ đều có 音 (âm thanh)",
+      "kanji": [
+        {
+          "character": "意",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "Ý"
+          ],
+          "meanings": [
+            "ý nghĩ, ý định, ý nghĩa"
+          ],
+          "onyomi": [
+            "イ"
+          ],
+          "kunyomi": [
+            "こころ*",
+            "おも(う)*"
+          ],
+          "strokes": 13,
+          "mnemonic": "Âm thanh 音 phát ra từ trái tim 心: Ý nghĩ, Ý kiến.",
+          "vocabulary": [
+            {
+              "word": "意義",
+              "hanViet": "Ý NGHĨA",
+              "hiragana": "いぎ",
+              "meaning": "ý nghĩa, giá trị",
+              "examples": [
+                {
+                  "jp": "これは意義のある仕事だ。",
+                  "vi": "Đây là một công việc có ý nghĩa."
+                }
+              ]
+            },
+            {
+              "word": "意志",
+              "hanViet": "Ý CHÍ",
+              "hiragana": "いし",
+              "meaning": "ý chí",
+              "examples": [
+                {
+                  "jp": "彼は意志が強い。",
+                  "vi": "Anh ấy có ý chí mạnh mẽ."
+                }
+              ]
+            },
+            {
+              "word": "意識",
+              "hanViet": "Ý THỨC",
+              "hiragana": "いしき",
+              "meaning": "ý thức, sự nhận thức",
+              "examples": [
+                {
+                  "jp": "健康を意識して生活する。",
+                  "vi": "Tôi sống có ý thức giữ gìn sức khỏe."
+                }
+              ]
+            },
+            {
+              "word": "意外",
+              "hanViet": "Ý NGOẠI",
+              "hiragana": "いがい",
+              "meaning": "bất ngờ, ngoài dự đoán",
+              "examples": [
+                {
+                  "jp": "テストは意外に簡単だった。",
+                  "vi": "Bài kiểm tra dễ một cách bất ngờ."
+                }
+              ]
+            },
+            {
+              "word": "得意",
+              "hanViet": "ĐẮC Ý",
+              "hiragana": "とくい",
+              "meaning": "giỏi, sở trường",
+              "examples": [
+                {
+                  "jp": "私は料理が得意です。",
+                  "vi": "Tôi giỏi nấu ăn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "識",
+          "order": 2,
+          "page": 3,
+          "hanViet": [
+            "THỨC"
+          ],
+          "meanings": [
+            "nhận biết, kiến thức"
+          ],
+          "onyomi": [
+            "シキ",
+            "シ*"
+          ],
+          "kunyomi": [
+            "し(る)*",
+            "しる(す)*"
+          ],
+          "strokes": 19,
+          "mnemonic": "Lời nói 言 và âm thanh 音 sắc bén như ngọn giáo 戈: KIẾN THỨC.",
+          "vocabulary": [
+            {
+              "word": "常識",
+              "hanViet": "THƯỜNG THỨC",
+              "hiragana": "じょうしき",
+              "meaning": "kiến thức thông thường; lẽ thường",
+              "examples": [
+                {
+                  "jp": "時間を守るのは常識だ。",
+                  "vi": "Giữ đúng giờ là phép tắc thông thường."
+                }
+              ]
+            },
+            {
+              "word": "知識",
+              "hanViet": "TRI THỨC",
+              "hiragana": "ちしき",
+              "meaning": "kiến thức",
+              "examples": [
+                {
+                  "jp": "本を読んで知識を増やす。",
+                  "vi": "Tôi đọc sách để mở rộng kiến thức."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "職",
+          "order": 3,
+          "page": 4,
+          "hanViet": [
+            "CHỨC"
+          ],
+          "meanings": [
+            "nghề nghiệp, chức vụ"
+          ],
+          "onyomi": [
+            "ショク",
+            "シキ*"
+          ],
+          "kunyomi": [
+            "つと(め)*",
+            "つかさ*"
+          ],
+          "strokes": 18,
+          "mnemonic": "Tai 耳 biết nghe, miệng biết nói 音, tay cầm giáo 戈 bảo vệ: làm tròn CHỨC phận.",
+          "vocabulary": [
+            {
+              "word": "就職",
+              "hanViet": "TỰU CHỨC",
+              "hiragana": "しゅうしょく",
+              "meaning": "xin được việc, đi làm",
+              "examples": [
+                {
+                  "jp": "来年、銀行に就職する。",
+                  "vi": "Năm sau tôi sẽ vào làm tại ngân hàng."
+                }
+              ]
+            },
+            {
+              "word": "職業",
+              "hanViet": "CHỨC NGHIỆP",
+              "hiragana": "しょくぎょう",
+              "meaning": "nghề nghiệp",
+              "examples": [
+                {
+                  "jp": "父の職業は医者です。",
+                  "vi": "Nghề của bố tôi là bác sĩ."
+                }
+              ]
+            },
+            {
+              "word": "退職",
+              "hanViet": "THOÁI CHỨC",
+              "hiragana": "たいしょく",
+              "meaning": "nghỉ việc, thôi việc",
+              "examples": [
+                {
+                  "jp": "祖父は６０歳で退職した。",
+                  "vi": "Ông tôi nghỉ việc ở tuổi 60."
+                }
+              ]
+            },
+            {
+              "word": "職員",
+              "hanViet": "CHỨC VIÊN",
+              "hiragana": "しょくいん",
+              "meaning": "nhân viên, viên chức",
+              "examples": [
+                {
+                  "jp": "市役所の職員に聞いた。",
+                  "vi": "Tôi đã hỏi nhân viên ở tòa thị chính."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "立",
+      "description": "Cả ba chữ đều có 立 (đứng)",
+      "kanji": [
+        {
+          "character": "接",
+          "order": 1,
+          "page": 5,
+          "hanViet": [
+            "TIẾP"
+          ],
+          "meanings": [
+            "tiếp xúc, nối, tiếp đón"
+          ],
+          "onyomi": [
+            "セツ"
+          ],
+          "kunyomi": [
+            "つ(ぐ)"
+          ],
+          "strokes": 11,
+          "mnemonic": "Tay 扌 đưa ra đón cô gái 女 đang đứng 立: TIẾP đón.",
+          "vocabulary": [
+            {
+              "word": "直接",
+              "hanViet": "TRỰC TIẾP",
+              "hiragana": "ちょくせつ",
+              "meaning": "trực tiếp",
+              "examples": [
+                {
+                  "jp": "社長に直接話した。",
+                  "vi": "Tôi đã nói chuyện trực tiếp với giám đốc."
+                }
+              ]
+            },
+            {
+              "word": "面接",
+              "hanViet": "DIỆN TIẾP",
+              "hiragana": "めんせつ",
+              "meaning": "phỏng vấn",
+              "examples": [
+                {
+                  "jp": "明日、アルバイトの面接がある。",
+                  "vi": "Ngày mai tôi có buổi phỏng vấn việc làm thêm."
+                }
+              ]
+            },
+            {
+              "word": "間接的",
+              "hanViet": "GIÁN TIẾP ĐÍCH",
+              "hiragana": "かんせつてき",
+              "meaning": "gián tiếp",
+              "examples": [
+                {
+                  "jp": "友達から間接的に聞いた。",
+                  "vi": "Tôi nghe chuyện đó gián tiếp qua một người bạn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "翌",
+          "order": 2,
+          "page": 6,
+          "hanViet": [
+            "DỰC"
+          ],
+          "meanings": [
+            "kế tiếp, ngày/năm sau"
+          ],
+          "onyomi": [
+            "ヨク"
+          ],
+          "kunyomi": [],
+          "strokes": 11,
+          "mnemonic": "Chim vỗ đôi cánh 羽 rồi đứng 立 dậy đón ngày HÔM SAU.",
+          "vocabulary": [
+            {
+              "word": "翌〜",
+              "hanViet": "DỰC",
+              "hiragana": "よく〜",
+              "meaning": "tiếp theo, kế tiếp",
+              "examples": [
+                {
+                  "jp": "翌週、また会った。",
+                  "vi": "Tuần sau chúng tôi lại gặp nhau."
+                }
+              ]
+            },
+            {
+              "word": "翌日",
+              "hanViet": "DỰC NHẬT",
+              "hiragana": "よくじつ",
+              "meaning": "ngày hôm sau",
+              "examples": [
+                {
+                  "jp": "試験の翌日は休みだ。",
+                  "vi": "Ngày sau kỳ thi là ngày nghỉ."
+                }
+              ]
+            },
+            {
+              "word": "翌朝",
+              "hanViet": "DỰC TRIỀU",
+              "hiragana": "よくあさ",
+              "meaning": "sáng hôm sau",
+              "examples": [
+                {
+                  "jp": "翌朝、早く出発した。",
+                  "vi": "Sáng hôm sau, chúng tôi khởi hành sớm."
+                }
+              ]
+            },
+            {
+              "word": "翌年",
+              "hanViet": "DỰC NIÊN",
+              "hiragana": "よくねん",
+              "meaning": "năm sau (một mốc)",
+              "examples": [
+                {
+                  "jp": "結婚した翌年に引っ越した。",
+                  "vi": "Tôi chuyển nhà vào năm sau khi kết hôn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "産",
+          "order": 3,
+          "page": 7,
+          "hanViet": [
+            "SẢN"
+          ],
+          "meanings": [
+            "sinh, sản xuất, sản phẩm"
+          ],
+          "onyomi": [
+            "サン"
+          ],
+          "kunyomi": [
+            "う(む)",
+            "う(まれる)",
+            "うぶ"
+          ],
+          "strokes": 11,
+          "mnemonic": "Đứng 立 dưới mái hiên 厂 chờ em bé được sinh 生 ra: SẢN.",
+          "vocabulary": [
+            {
+              "word": "お土産",
+              "hanViet": "THỔ SẢN",
+              "hiragana": "おみやげ",
+              "meaning": "quà lưu niệm, quà đi xa",
+              "examples": [
+                {
+                  "jp": "旅行のお土産を買った。",
+                  "vi": "Tôi đã mua quà lưu niệm từ chuyến du lịch."
+                }
+              ]
+            },
+            {
+              "word": "産む",
+              "hanViet": "SẢN",
+              "hiragana": "うむ",
+              "meaning": "sinh, đẻ",
+              "examples": [
+                {
+                  "jp": "姉が男の子を産んだ。",
+                  "vi": "Chị gái tôi đã sinh một bé trai."
+                }
+              ]
+            },
+            {
+              "word": "産業",
+              "hanViet": "SẢN NGHIỆP",
+              "hiragana": "さんぎょう",
+              "meaning": "ngành công nghiệp, ngành sản xuất",
+              "examples": [
+                {
+                  "jp": "この町は観光産業が中心だ。",
+                  "vi": "Thị trấn này chủ yếu phát triển ngành du lịch."
+                }
+              ]
+            },
+            {
+              "word": "生産",
+              "hanViet": "SINH SẢN",
+              "hiragana": "せいさん",
+              "meaning": "sản xuất",
+              "examples": [
+                {
+                  "jp": "この工場で車を生産する。",
+                  "vi": "Nhà máy này sản xuất ô tô."
+                }
+              ]
+            },
+            {
+              "word": "倒産",
+              "hanViet": "ĐẢO SẢN",
+              "hiragana": "とうさん",
+              "meaning": "phá sản",
+              "examples": [
+                {
+                  "jp": "小さな会社が倒産した。",
+                  "vi": "Một công ty nhỏ đã phá sản."
+                }
+              ]
+            },
+            {
+              "word": "〜産",
+              "hanViet": "SẢN",
+              "hiragana": "〜さん",
+              "meaning": "sản xuất tại, xuất xứ từ",
+              "examples": [
+                {
+                  "jp": "これはベトナム産のコーヒーだ。",
+                  "vi": "Đây là cà phê có xuất xứ từ Việt Nam."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "亻",
+      "description": "Cả ba chữ đều có bộ 亻 (người) bên trái",
+      "kanji": [
+        {
+          "character": "位",
+          "order": 1,
+          "page": 8,
+          "hanViet": [
+            "VỊ"
+          ],
+          "meanings": [
+            "vị trí, địa vị, thứ hạng"
+          ],
+          "onyomi": [
+            "イ"
+          ],
+          "kunyomi": [
+            "くらい"
+          ],
+          "strokes": 7,
+          "mnemonic": "Người 亻 nào đứng 立 đúng chỗ của người đó: VỊ trí.",
+          "vocabulary": [
+            {
+              "word": "位置",
+              "hanViet": "VỊ TRÍ",
+              "hiragana": "いち",
+              "meaning": "vị trí",
+              "examples": [
+                {
+                  "jp": "地図で駅の位置を確かめる。",
+                  "vi": "Tôi xác định vị trí nhà ga trên bản đồ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "倍",
+          "order": 2,
+          "page": 9,
+          "hanViet": [
+            "BỘI"
+          ],
+          "meanings": [
+            "gấp, bội số"
+          ],
+          "onyomi": [
+            "バイ"
+          ],
+          "kunyomi": [],
+          "strokes": 10,
+          "mnemonic": "Người 亻 đứng 立 lên bục nói 口 thì tiếng vang gấp BỘI.",
+          "vocabulary": [
+            {
+              "word": "倍",
+              "hanViet": "BỘI",
+              "hiragana": "ばい",
+              "meaning": "gấp đôi, bội số",
+              "examples": [
+                {
+                  "jp": "値段が倍になった。",
+                  "vi": "Giá đã tăng gấp đôi."
+                }
+              ]
+            },
+            {
+              "word": "〜倍",
+              "hanViet": "BỘI",
+              "hiragana": "〜ばい",
+              "meaning": "gấp ... lần",
+              "examples": [
+                {
+                  "jp": "東京の家賃は３倍だ。",
+                  "vi": "Tiền thuê nhà ở Tokyo gấp ba lần."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "候",
+          "order": 3,
+          "page": 9,
+          "hanViet": [
+            "HẬU"
+          ],
+          "meanings": [
+            "thời tiết; dấu hiệu, ứng cử"
+          ],
+          "onyomi": [
+            "コウ"
+          ],
+          "kunyomi": [
+            "そうろう"
+          ],
+          "strokes": 10,
+          "mnemonic": "Người 亻 bắn tên 矢 cũng phải xem KHÍ HẬU, hướng gió.",
+          "vocabulary": [
+            {
+              "word": "気候",
+              "hanViet": "KHÍ HẬU",
+              "hiragana": "きこう",
+              "meaning": "khí hậu",
+              "examples": [
+                {
+                  "jp": "この町は気候がいい。",
+                  "vi": "Thị trấn này có khí hậu tốt."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "亻",
+      "description": "Cả ba chữ đều có bộ 亻 (người) bên trái",
+      "kanji": [
+        {
+          "character": "仮",
+          "order": 1,
+          "page": 10,
+          "hanViet": [
+            "GIẢ"
+          ],
+          "meanings": [
+            "giả, tạm thời"
+          ],
+          "onyomi": [
+            "カ",
+            "ケ"
+          ],
+          "kunyomi": [
+            "かり"
+          ],
+          "strokes": 6,
+          "mnemonic": "Người 亻 nói ngược 反 lại sự thật: GIẢ, TẠM.",
+          "vocabulary": [
+            {
+              "word": "仮定",
+              "hanViet": "GIẢ ĐỊNH",
+              "hiragana": "かてい",
+              "meaning": "giả định",
+              "examples": [
+                {
+                  "jp": "雨だと仮定して計画を立てる。",
+                  "vi": "Tôi lập kế hoạch với giả định trời mưa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "任",
+          "order": 2,
+          "page": 11,
+          "hanViet": [
+            "NHIỆM"
+          ],
+          "meanings": [
+            "trách nhiệm, giao phó"
+          ],
+          "onyomi": [
+            "ニン"
+          ],
+          "kunyomi": [
+            "まか(せる)",
+            "まか(す)"
+          ],
+          "strokes": 6,
+          "mnemonic": "Người 亻 gánh vác việc lớn 壬 trên vai: trách NHIỆM.",
+          "vocabulary": [
+            {
+              "word": "任せる",
+              "hanViet": "NHIỆM",
+              "hiragana": "まかせる",
+              "meaning": "giao phó, giao cho",
+              "examples": [
+                {
+                  "jp": "この仕事は私に任せてください。",
+                  "vi": "Hãy giao công việc này cho tôi."
+                }
+              ]
+            },
+            {
+              "word": "責任",
+              "hanViet": "TRÁCH NHIỆM",
+              "hiragana": "せきにん",
+              "meaning": "trách nhiệm",
+              "examples": [
+                {
+                  "jp": "失敗の責任をとる。",
+                  "vi": "Tôi chịu trách nhiệm về thất bại."
+                }
+              ]
+            },
+            {
+              "word": "担任",
+              "hanViet": "ĐẢM NHIỆM",
+              "hiragana": "たんにん",
+              "meaning": "chủ nhiệm, phụ trách",
+              "examples": [
+                {
+                  "jp": "山田先生は私の担任だ。",
+                  "vi": "Thầy/cô Yamada là giáo viên chủ nhiệm của tôi."
+                }
+              ]
+            },
+            {
+              "word": "全責任",
+              "hanViet": "TOÀN TRÁCH NHIỆM",
+              "hiragana": "ぜんせきにん",
+              "meaning": "toàn bộ trách nhiệm",
+              "examples": [
+                {
+                  "jp": "社長が全責任を負う。",
+                  "vi": "Giám đốc chịu toàn bộ trách nhiệm."
+                }
+              ]
+            },
+            {
+              "word": "無責任",
+              "hanViet": "VÔ TRÁCH NHIỆM",
+              "hiragana": "むせきにん",
+              "meaning": "vô trách nhiệm",
+              "examples": [
+                {
+                  "jp": "約束を破るのは無責任だ。",
+                  "vi": "Thất hứa là hành động vô trách nhiệm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "件",
+          "order": 3,
+          "page": 12,
+          "hanViet": [
+            "KIỆN"
+          ],
+          "meanings": [
+            "sự việc, vụ việc; điều kiện"
+          ],
+          "onyomi": [
+            "ケン"
+          ],
+          "kunyomi": [
+            "くだん*"
+          ],
+          "strokes": 6,
+          "mnemonic": "Người 亻 dắt con bò 牛 ra chợ: một VỤ VIỆC lớn trong làng.",
+          "vocabulary": [
+            {
+              "word": "件",
+              "hanViet": "KIỆN",
+              "hiragana": "けん",
+              "meaning": "việc, vấn đề",
+              "examples": [
+                {
+                  "jp": "例の件はどうなりましたか。",
+                  "vi": "Việc hôm trước đã thế nào rồi?"
+                }
+              ]
+            },
+            {
+              "word": "事件",
+              "hanViet": "SỰ KIỆN",
+              "hiragana": "じけん",
+              "meaning": "vụ việc, vụ án",
+              "examples": [
+                {
+                  "jp": "昨日、駅で事件があった。",
+                  "vi": "Hôm qua đã xảy ra một vụ việc ở nhà ga."
+                }
+              ]
+            },
+            {
+              "word": "条件",
+              "hanViet": "ĐIỀU KIỆN",
+              "hiragana": "じょうけん",
+              "meaning": "điều kiện",
+              "examples": [
+                {
+                  "jp": "この会社は条件がいい。",
+                  "vi": "Công ty này có điều kiện tốt."
+                }
+              ]
+            },
+            {
+              "word": "無条件",
+              "hanViet": "VÔ ĐIỀU KIỆN",
+              "hiragana": "むじょうけん",
+              "meaning": "vô điều kiện",
+              "examples": [
+                {
+                  "jp": "母は無条件に私を愛している。",
+                  "vi": "Mẹ yêu thương tôi vô điều kiện."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "component": "直",
+      "description": "Cả hai chữ đều có 直 (thẳng)",
+      "kanji": [
+        {
+          "character": "直",
+          "order": 1,
+          "page": 13,
+          "hanViet": [
+            "TRỰC"
+          ],
+          "meanings": [
+            "thẳng, trực tiếp; sửa"
+          ],
+          "onyomi": [
+            "チョク",
+            "ジキ"
+          ],
+          "kunyomi": [
+            "ただ(ちに)",
+            "なお(す)",
+            "なお(る)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Mười 十 con mắt 目 nhìn THẲNG vào để SỬA lỗi.",
+          "vocabulary": [
+            {
+              "word": "直す",
+              "hanViet": "TRỰC",
+              "hiragana": "なおす",
+              "meaning": "sửa chữa, sửa lại",
+              "examples": [
+                {
+                  "jp": "自転車を直してもらった。",
+                  "vi": "Tôi đã nhờ người sửa xe đạp."
+                }
+              ]
+            },
+            {
+              "word": "直る",
+              "hanViet": "TRỰC",
+              "hiragana": "なおる",
+              "meaning": "được sửa, hoạt động lại",
+              "examples": [
+                {
+                  "jp": "パソコンがやっと直った。",
+                  "vi": "Cuối cùng máy tính đã được sửa xong."
+                }
+              ]
+            },
+            {
+              "word": "〜直す",
+              "hanViet": "TRỰC",
+              "hiragana": "〜なおす",
+              "meaning": "làm lại, sửa lại",
+              "examples": [
+                {
+                  "jp": "作文を書き直す。",
+                  "vi": "Tôi viết lại bài văn."
+                }
+              ]
+            },
+            {
+              "word": "正直",
+              "hanViet": "CHÍNH TRỰC",
+              "hiragana": "しょうじき",
+              "meaning": "thật thà, trung thực",
+              "examples": [
+                {
+                  "jp": "正直に話してください。",
+                  "vi": "Hãy nói thật."
+                }
+              ]
+            },
+            {
+              "word": "素直",
+              "hanViet": "TỐ TRỰC",
+              "hiragana": "すなお",
+              "meaning": "ngoan ngoãn, chân thành",
+              "examples": [
+                {
+                  "jp": "この子はとても素直だ。",
+                  "vi": "Đứa trẻ này rất ngoan ngoãn."
+                }
+              ]
+            },
+            {
+              "word": "直前",
+              "hanViet": "TRỰC TIỀN",
+              "hiragana": "ちょくぜん",
+              "meaning": "ngay trước, sát lúc",
+              "examples": [
+                {
+                  "jp": "試験の直前に復習する。",
+                  "vi": "Tôi ôn bài ngay trước kỳ thi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "値",
+          "order": 2,
+          "page": 14,
+          "hanViet": [
+            "TRỊ"
+          ],
+          "meanings": [
+            "giá, giá trị"
+          ],
+          "onyomi": [
+            "チ"
+          ],
+          "kunyomi": [
+            "ね",
+            "あたい"
+          ],
+          "strokes": 10,
+          "mnemonic": "Người 亻 nhìn thẳng 直 vào món hàng để định GIÁ TRỊ.",
+          "vocabulary": [
+            {
+              "word": "値段",
+              "hanViet": "TRỊ ĐOẠN",
+              "hiragana": "ねだん",
+              "meaning": "giá cả",
+              "examples": [
+                {
+                  "jp": "この服の値段は高い。",
+                  "vi": "Bộ quần áo này có giá cao."
+                }
+              ]
+            },
+            {
+              "word": "値上げ",
+              "hanViet": "TRỊ THƯỢNG",
+              "hiragana": "ねあげ",
+              "meaning": "tăng giá",
+              "examples": [
+                {
+                  "jp": "来月から電気代が値上げになる。",
+                  "vi": "Tiền điện sẽ tăng từ tháng sau."
+                }
+              ]
+            },
+            {
+              "word": "値下げ",
+              "hanViet": "TRỊ HẠ",
+              "hiragana": "ねさげ",
+              "meaning": "giảm giá",
+              "examples": [
+                {
+                  "jp": "野菜が値下げされた。",
+                  "vi": "Rau củ đã được giảm giá."
+                }
+              ]
+            },
+            {
+              "word": "価値",
+              "hanViet": "GIÁ TRỊ",
+              "hiragana": "かち",
+              "meaning": "giá trị",
+              "examples": [
+                {
+                  "jp": "この絵には価値がある。",
+                  "vi": "Bức tranh này có giá trị."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

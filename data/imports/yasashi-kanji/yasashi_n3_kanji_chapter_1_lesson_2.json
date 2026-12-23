@@ -1,0 +1,769 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 1,
+  "lesson": 2,
+  "pages": 15,
+  "source": "N3 Chuong 1.2.pdf",
+  "sha256": "afa9e63863a2f46f2fb749065aa42a4f4201369fd3287d40e67ba2815b587f46",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "刀",
+      "description": "Cả ba chữ có thành phần 刀 (dao).",
+      "kanji": [
+        {
+          "character": "刀",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "ĐAO"
+          ],
+          "meanings": [
+            "dao, kiếm"
+          ],
+          "onyomi": [
+            "トウ"
+          ],
+          "kunyomi": [
+            "かたな"
+          ],
+          "strokes": 2,
+          "mnemonic": "Hình thanh dao với nét cong gợi lưỡi dao.",
+          "vocabulary": [
+            {
+              "word": "刀",
+              "hanViet": "ĐAO",
+              "hiragana": "かたな",
+              "meaning": "kiếm Nhật, dao",
+              "examples": [
+                {
+                  "jp": "侍はいつも刀を持っていた。",
+                  "vi": "Võ sĩ samurai luôn mang kiếm bên mình."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "初",
+          "order": 2,
+          "page": 3,
+          "hanViet": [
+            "SƠ"
+          ],
+          "meanings": [
+            "đầu tiên, ban đầu"
+          ],
+          "onyomi": [
+            "ショ"
+          ],
+          "kunyomi": [
+            "はじ(め)",
+            "はじ(めて)",
+            "はつ",
+            "うい",
+            "そ(める)"
+          ],
+          "strokes": 7,
+          "mnemonic": "Muốn may áo 衤, đầu tiên dùng dao 刀 cắt vải.",
+          "vocabulary": [
+            {
+              "word": "初め",
+              "hanViet": "SƠ",
+              "hiragana": "はじめ",
+              "meaning": "lúc đầu, ban đầu",
+              "examples": [
+                {
+                  "jp": "初めは誰も知らなかった。",
+                  "vi": "Ban đầu không ai biết cả."
+                }
+              ]
+            },
+            {
+              "word": "初めて",
+              "hanViet": "SƠ",
+              "hiragana": "はじめて",
+              "meaning": "lần đầu tiên",
+              "examples": [
+                {
+                  "jp": "初めて雪を見て、感動した。",
+                  "vi": "Lần đầu nhìn thấy tuyết, tôi rất xúc động."
+                }
+              ]
+            },
+            {
+              "word": "最初",
+              "hanViet": "TỐI SƠ",
+              "hiragana": "さいしょ",
+              "meaning": "đầu tiên, ban đầu",
+              "examples": [
+                {
+                  "jp": "最初の問題が一番難しい。",
+                  "vi": "Câu hỏi đầu tiên khó nhất."
+                }
+              ]
+            },
+            {
+              "word": "初心者",
+              "hanViet": "SƠ TÂM GIẢ",
+              "hiragana": "しょしんしゃ",
+              "meaning": "người mới bắt đầu",
+              "examples": [
+                {
+                  "jp": "このクラスは初心者向けです。",
+                  "vi": "Lớp này dành cho người mới bắt đầu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "券",
+          "order": 3,
+          "page": 4,
+          "hanViet": [
+            "KHOÁN"
+          ],
+          "meanings": [
+            "vé, phiếu"
+          ],
+          "onyomi": [
+            "ケン"
+          ],
+          "kunyomi": [],
+          "strokes": 8,
+          "mnemonic": "Hình dung dao 刀 chia thẻ gỗ làm hai để mỗi bên giữ một nửa làm chứng.",
+          "vocabulary": [
+            {
+              "word": "～券",
+              "hanViet": "KHOÁN",
+              "hiragana": "～けん",
+              "meaning": "vé, phiếu",
+              "examples": [
+                {
+                  "jp": "映画の券を2枚買った。",
+                  "vi": "Tôi đã mua hai vé xem phim."
+                }
+              ]
+            },
+            {
+              "word": "商品券",
+              "hanViet": "THƯƠNG PHẨM KHOÁN",
+              "hiragana": "しょうひんけん",
+              "meaning": "phiếu mua hàng; phiếu quà tặng",
+              "examples": [
+                {
+                  "jp": "誕生日に商品券をもらった。",
+                  "vi": "Tôi nhận được phiếu mua hàng vào ngày sinh nhật."
+                }
+              ]
+            },
+            {
+              "word": "入場券",
+              "hanViet": "NHẬP TRƯỜNG KHOÁN",
+              "hiragana": "にゅうじょうけん",
+              "meaning": "vé vào cửa",
+              "examples": [
+                {
+                  "jp": "入場券は入り口で買えます。",
+                  "vi": "Có thể mua vé vào cửa ở lối vào."
+                }
+              ]
+            },
+            {
+              "word": "割引券",
+              "hanViet": "CÁT DẪN KHOÁN",
+              "hiragana": "わりびきけん",
+              "meaning": "phiếu giảm giá",
+              "examples": [
+                {
+                  "jp": "この割引券で10%安くなる。",
+                  "vi": "Dùng phiếu giảm giá này sẽ rẻ hơn 10%."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "則",
+      "description": "Cả ba chữ có thành phần 則 và âm On ソク.",
+      "kanji": [
+        {
+          "character": "則",
+          "order": 1,
+          "page": 5,
+          "hanViet": [
+            "TẮC"
+          ],
+          "meanings": [
+            "quy tắc, phép tắc"
+          ],
+          "onyomi": [
+            "ソク"
+          ],
+          "kunyomi": [],
+          "strokes": 9,
+          "mnemonic": "Chia của cải 貝 bằng dao 刂 theo quy tắc rõ ràng.",
+          "vocabulary": [
+            {
+              "word": "法則",
+              "hanViet": "PHÁP TẮC",
+              "hiragana": "ほうそく",
+              "meaning": "quy luật, định luật",
+              "examples": [
+                {
+                  "jp": "自然には多くの法則がある。",
+                  "vi": "Trong tự nhiên có nhiều quy luật."
+                }
+              ]
+            },
+            {
+              "word": "規則",
+              "hanViet": "QUY TẮC",
+              "hiragana": "きそく",
+              "meaning": "quy tắc, nội quy",
+              "examples": [
+                {
+                  "jp": "寮の規則を守ってください。",
+                  "vi": "Hãy tuân thủ nội quy ký túc xá."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "側",
+          "order": 2,
+          "page": 6,
+          "hanViet": [
+            "TRẮC"
+          ],
+          "meanings": [
+            "bên, phía, cạnh"
+          ],
+          "onyomi": [
+            "ソク"
+          ],
+          "kunyomi": [
+            "がわ"
+          ],
+          "strokes": 11,
+          "mnemonic": "Người 亻 đứng bên cạnh 則.",
+          "vocabulary": [
+            {
+              "word": "内側",
+              "hanViet": "NỘI TRẮC",
+              "hiragana": "うちがわ",
+              "meaning": "phía trong, bên trong",
+              "examples": [
+                {
+                  "jp": "白線の内側に下がってください。",
+                  "vi": "Vui lòng lùi vào phía trong vạch trắng."
+                }
+              ]
+            },
+            {
+              "word": "裏側",
+              "hanViet": "LÝ TRẮC",
+              "hiragana": "うらがわ",
+              "meaning": "mặt sau, phía sau",
+              "examples": [
+                {
+                  "jp": "紙の裏側に名前を書いた。",
+                  "vi": "Tôi đã viết tên ở mặt sau tờ giấy."
+                }
+              ]
+            },
+            {
+              "word": "窓側",
+              "hanViet": "SONG TRẮC",
+              "hiragana": "まどがわ",
+              "meaning": "phía cửa sổ",
+              "examples": [
+                {
+                  "jp": "飛行機では窓側に座りたい。",
+                  "vi": "Khi đi máy bay, tôi muốn ngồi cạnh cửa sổ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "測",
+          "order": 3,
+          "page": 7,
+          "hanViet": [
+            "TRẮC"
+          ],
+          "meanings": [
+            "đo, đo lường; dự đoán"
+          ],
+          "onyomi": [
+            "ソク"
+          ],
+          "kunyomi": [
+            "はか(る)"
+          ],
+          "strokes": 12,
+          "mnemonic": "Theo quy tắc 則 để đo mực nước 氵.",
+          "vocabulary": [
+            {
+              "word": "測る",
+              "hanViet": "TRẮC",
+              "hiragana": "はかる",
+              "meaning": "đo (độ dài, nhiệt độ...)",
+              "examples": [
+                {
+                  "jp": "毎朝、体温を測っている。",
+                  "vi": "Tôi đo thân nhiệt mỗi sáng."
+                }
+              ]
+            },
+            {
+              "word": "予測",
+              "hanViet": "DỰ TRẮC",
+              "hiragana": "よそく",
+              "meaning": "dự đoán, dự báo",
+              "examples": [
+                {
+                  "jp": "明日の天気を予測するのは難しい。",
+                  "vi": "Dự đoán thời tiết ngày mai rất khó."
+                }
+              ]
+            },
+            {
+              "word": "測定",
+              "hanViet": "TRẮC ĐỊNH",
+              "hiragana": "そくてい",
+              "meaning": "đo đạc, đo lường",
+              "examples": [
+                {
+                  "jp": "学校で体力測定があった。",
+                  "vi": "Ở trường đã có buổi kiểm tra thể lực."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "刂",
+      "description": "Cả ba chữ có bộ 刂 (dao đứng) bên phải.",
+      "kanji": [
+        {
+          "character": "制",
+          "order": 1,
+          "page": 8,
+          "hanViet": [
+            "CHẾ"
+          ],
+          "meanings": [
+            "chế độ; kiểm soát, hạn chế"
+          ],
+          "onyomi": [
+            "セイ"
+          ],
+          "kunyomi": [],
+          "strokes": 8,
+          "mnemonic": "Dùng dao 刂 tỉa gọn, gợi sự kiểm soát.",
+          "vocabulary": [
+            {
+              "word": "制服",
+              "hanViet": "CHẾ PHỤC",
+              "hiragana": "せいふく",
+              "meaning": "đồng phục",
+              "examples": [
+                {
+                  "jp": "この学校の制服はかわいい。",
+                  "vi": "Đồng phục của trường này rất dễ thương."
+                }
+              ]
+            },
+            {
+              "word": "制限",
+              "hanViet": "CHẾ HẠN",
+              "hiragana": "せいげん",
+              "meaning": "giới hạn, hạn chế",
+              "examples": [
+                {
+                  "jp": "この道の速度制限は40キロだ。",
+                  "vi": "Giới hạn tốc độ trên đường này là 40 km/h."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "割",
+          "order": 2,
+          "page": 9,
+          "hanViet": [
+            "CÁT"
+          ],
+          "meanings": [
+            "chia, làm vỡ; tỷ lệ"
+          ],
+          "onyomi": [
+            "カツ"
+          ],
+          "kunyomi": [
+            "わ(る)",
+            "わり",
+            "わ(れる)",
+            "さ(く)"
+          ],
+          "strokes": 12,
+          "mnemonic": "Một nhát dao 刂 bổ đôi, gợi chia ra hoặc làm vỡ.",
+          "vocabulary": [
+            {
+              "word": "割る",
+              "hanViet": "CÁT",
+              "hiragana": "わる",
+              "meaning": "chia; làm vỡ",
+              "examples": [
+                {
+                  "jp": "お皿を割ってしまった。",
+                  "vi": "Tôi lỡ làm vỡ chiếc đĩa."
+                }
+              ]
+            },
+            {
+              "word": "割れる",
+              "hanViet": "CÁT",
+              "hiragana": "われる",
+              "meaning": "bị vỡ, nứt",
+              "examples": [
+                {
+                  "jp": "地震で窓ガラスが割れた。",
+                  "vi": "Kính cửa sổ bị vỡ do động đất."
+                }
+              ]
+            },
+            {
+              "word": "割り算",
+              "hanViet": "CÁT TOÁN",
+              "hiragana": "わりざん",
+              "meaning": "phép chia",
+              "examples": [
+                {
+                  "jp": "子どもに割り算を教えた。",
+                  "vi": "Tôi đã dạy phép chia cho trẻ."
+                }
+              ]
+            },
+            {
+              "word": "割引",
+              "hanViet": "CÁT DẪN",
+              "hiragana": "わりびき",
+              "meaning": "giảm giá, chiết khấu",
+              "examples": [
+                {
+                  "jp": "学生は2割引になります。",
+                  "vi": "Học sinh, sinh viên được giảm giá 20%."
+                }
+              ]
+            },
+            {
+              "word": "時間割",
+              "hanViet": "THỜI GIAN CÁT",
+              "hiragana": "じかんわり",
+              "meaning": "thời khóa biểu",
+              "examples": [
+                {
+                  "jp": "新しい時間割をもらった。",
+                  "vi": "Tôi nhận được thời khóa biểu mới."
+                }
+              ]
+            },
+            {
+              "word": "割合",
+              "hanViet": "CÁT HỢP",
+              "hiragana": "わりあい",
+              "meaning": "tỷ lệ, tỷ trọng",
+              "examples": [
+                {
+                  "jp": "クラスの女性の割合は6割だ。",
+                  "vi": "Nữ giới chiếm 60% trong lớp."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "判",
+          "order": 3,
+          "page": 10,
+          "hanViet": [
+            "PHÁN"
+          ],
+          "meanings": [
+            "phán đoán, phân định; dấu"
+          ],
+          "onyomi": [
+            "ハン",
+            "バン"
+          ],
+          "kunyomi": [
+            "わか(る)*",
+            "わ(ける)*"
+          ],
+          "strokes": 7,
+          "mnemonic": "Dao 刂 chia một nửa 半, gợi sự phân định rõ ràng.",
+          "vocabulary": [
+            {
+              "word": "判断",
+              "hanViet": "PHÁN ĐOÁN",
+              "hiragana": "はんだん",
+              "meaning": "phán đoán, quyết định",
+              "examples": [
+                {
+                  "jp": "行くかどうか、自分で判断して。",
+                  "vi": "Hãy tự quyết định xem có đi hay không."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "到",
+      "description": "Cả hai có thành phần 到 và âm On トウ.",
+      "kanji": [
+        {
+          "character": "到",
+          "order": 1,
+          "page": 11,
+          "hanViet": [
+            "ĐÁO"
+          ],
+          "meanings": [
+            "đến, tới nơi"
+          ],
+          "onyomi": [
+            "トウ"
+          ],
+          "kunyomi": [
+            "いた(る)*"
+          ],
+          "strokes": 8,
+          "mnemonic": "Đến 至 nơi rồi đánh dấu bằng dao 刂.",
+          "vocabulary": [
+            {
+              "word": "到着",
+              "hanViet": "ĐÁO TRƯỚC (TRỨ)",
+              "hiragana": "とうちゃく",
+              "meaning": "đến nơi; sự đến",
+              "examples": [
+                {
+                  "jp": "飛行機は3時に到着する。",
+                  "vi": "Máy bay sẽ đến lúc 3 giờ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "倒",
+          "order": 2,
+          "page": 12,
+          "hanViet": [
+            "ĐẢO"
+          ],
+          "meanings": [
+            "ngã, đổ; đánh đổ"
+          ],
+          "onyomi": [
+            "トウ"
+          ],
+          "kunyomi": [
+            "たお(れる)",
+            "たお(す)"
+          ],
+          "strokes": 10,
+          "mnemonic": "Người 亻 vừa đến 到 nơi đã kiệt sức, ngã xuống.",
+          "vocabulary": [
+            {
+              "word": "倒れる",
+              "hanViet": "ĐẢO",
+              "hiragana": "たおれる",
+              "meaning": "ngã, đổ; gục xuống",
+              "examples": [
+                {
+                  "jp": "台風で木が倒れた。",
+                  "vi": "Cây bị đổ do bão."
+                }
+              ]
+            },
+            {
+              "word": "倒す",
+              "hanViet": "ĐẢO",
+              "hiragana": "たおす",
+              "meaning": "làm ngã, đánh bại",
+              "examples": [
+                {
+                  "jp": "強いチームを倒して優勝した。",
+                  "vi": "Chúng tôi đánh bại đội mạnh và giành chức vô địch."
+                }
+              ]
+            },
+            {
+              "word": "倒産",
+              "hanViet": "ĐẢO SẢN",
+              "hiragana": "とうさん",
+              "meaning": "phá sản",
+              "examples": [
+                {
+                  "jp": "不景気で会社が倒産した。",
+                  "vi": "Công ty phá sản vì kinh tế suy thoái."
+                }
+              ]
+            },
+            {
+              "word": "面倒",
+              "hanViet": "DIỆN ĐẢO",
+              "hiragana": "めんどう",
+              "meaning": "phiền phức; chăm nom (～を見る)",
+              "examples": [
+                {
+                  "jp": "祖母が孫の面倒を見ている。",
+                  "vi": "Bà đang chăm sóc cháu."
+                }
+              ]
+            },
+            {
+              "word": "面倒くさい",
+              "hanViet": "DIỆN ĐẢO",
+              "hiragana": "めんどうくさい",
+              "meaning": "phiền phức, ngại làm",
+              "examples": [
+                {
+                  "jp": "毎日料理するのは面倒くさい。",
+                  "vi": "Nấu ăn mỗi ngày thật phiền phức."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "component": "⺈",
+      "description": "Hai chữ có nét đầu phía trên tương tự ⺈.",
+      "kanji": [
+        {
+          "character": "争",
+          "order": 1,
+          "page": 13,
+          "hanViet": [
+            "TRANH"
+          ],
+          "meanings": [
+            "tranh giành, tranh đấu"
+          ],
+          "onyomi": [
+            "ソウ"
+          ],
+          "kunyomi": [
+            "あらそ(う)"
+          ],
+          "strokes": 6,
+          "mnemonic": "Hình dung hai bàn tay giành lấy một vật, gợi tranh giành.",
+          "vocabulary": [
+            {
+              "word": "争う",
+              "hanViet": "TRANH",
+              "hiragana": "あらそう",
+              "meaning": "tranh giành, tranh cãi",
+              "examples": [
+                {
+                  "jp": "兄弟でおもちゃを争う。",
+                  "vi": "Anh em tranh giành đồ chơi."
+                }
+              ]
+            },
+            {
+              "word": "競争",
+              "hanViet": "CẠNH TRANH",
+              "hiragana": "きょうそう",
+              "meaning": "cạnh tranh, thi đua",
+              "examples": [
+                {
+                  "jp": "この業界は競争が激しい。",
+                  "vi": "Ngành này có sự cạnh tranh gay gắt."
+                }
+              ]
+            },
+            {
+              "word": "戦争",
+              "hanViet": "CHIẾN TRANH",
+              "hiragana": "せんそう",
+              "meaning": "chiến tranh",
+              "examples": [
+                {
+                  "jp": "祖父が戦争の話をしてくれた。",
+                  "vi": "Ông đã kể cho tôi nghe chuyện chiến tranh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "危",
+          "order": 2,
+          "page": 14,
+          "hanViet": [
+            "NGUY"
+          ],
+          "meanings": [
+            "nguy hiểm; đáng lo"
+          ],
+          "onyomi": [
+            "キ"
+          ],
+          "kunyomi": [
+            "あぶ(ない)",
+            "あや(うい)",
+            "あや(ぶむ)"
+          ],
+          "strokes": 6,
+          "mnemonic": "Hình dung người đứng ở vách đá 厂, gợi sự nguy hiểm.",
+          "vocabulary": [
+            {
+              "word": "危ない",
+              "hanViet": "NGUY",
+              "hiragana": "あぶない",
+              "meaning": "nguy hiểm",
+              "examples": [
+                {
+                  "jp": "道路で遊ぶのは危ない。",
+                  "vi": "Chơi đùa trên đường rất nguy hiểm."
+                }
+              ]
+            },
+            {
+              "word": "危険",
+              "hanViet": "NGUY HIỂM",
+              "hiragana": "きけん",
+              "meaning": "nguy hiểm, rủi ro",
+              "examples": [
+                {
+                  "jp": "この川は深くて危険だ。",
+                  "vi": "Con sông này sâu và nguy hiểm."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

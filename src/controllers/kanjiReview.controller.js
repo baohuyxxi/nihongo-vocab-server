@@ -15,7 +15,7 @@ const handleError = (res, error) => {
 
 export const getReviewSession = async (req, res) => {
   try {
-    const result = await createReviewSession(req.query);
+    const result = await createReviewSession(req.method === "POST" ? req.body : req.query);
 
     return successResponse(
       res,

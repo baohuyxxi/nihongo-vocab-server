@@ -1,0 +1,906 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 2,
+  "lesson": 3,
+  "pages": 15,
+  "source": "N3 Chuong 2.3.pdf",
+  "sha256": "aab7104f7be91d08d8b51de0b7605ea115f5ff0d322291175460ee3bb6c7dc51",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "亻",
+      "description": "Cả ba chữ đều có bộ 亻 (người) bên trái",
+      "kanji": [
+        {
+          "character": "他",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "THA"
+          ],
+          "meanings": [
+            "khác, người khác"
+          ],
+          "onyomi": [
+            "タ"
+          ],
+          "kunyomi": [
+            "ほか"
+          ],
+          "strokes": 5,
+          "mnemonic": "Người 亻 kia có tâm ý 也 khác ta: người KHÁC.",
+          "vocabulary": [
+            {
+              "word": "他",
+              "hanViet": "THA",
+              "hiragana": "ほか",
+              "meaning": "khác, ngoài ra",
+              "examples": [
+                {
+                  "jp": "他に質問はありますか。",
+                  "vi": "Còn câu hỏi nào khác không?"
+                }
+              ]
+            },
+            {
+              "word": "他人",
+              "hanViet": "THA NHÂN",
+              "hiragana": "たにん",
+              "meaning": "người khác, người ngoài",
+              "examples": [
+                {
+                  "jp": "他人の物を使ってはいけない。",
+                  "vi": "Không được sử dụng đồ của người khác."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "伝",
+          "order": 2,
+          "page": 3,
+          "hanViet": [
+            "TRUYỀN"
+          ],
+          "meanings": [
+            "truyền, truyền đạt"
+          ],
+          "onyomi": [
+            "デン"
+          ],
+          "kunyomi": [
+            "つた(える)",
+            "つた(わる)",
+            "つた(う)"
+          ],
+          "strokes": 6,
+          "mnemonic": "Người 亻 nói hai 二 lời riêng 厶 cho người khác: TRUYỀN đạt.",
+          "vocabulary": [
+            {
+              "word": "伝える",
+              "hanViet": "TRUYỀN",
+              "hiragana": "つたえる",
+              "meaning": "truyền đạt, báo cho",
+              "examples": [
+                {
+                  "jp": "先生に遅れると伝えてください。",
+                  "vi": "Hãy báo với thầy/cô rằng tôi sẽ đến muộn."
+                }
+              ]
+            },
+            {
+              "word": "伝わる",
+              "hanViet": "TRUYỀN",
+              "hiragana": "つたわる",
+              "meaning": "được truyền đạt, lan truyền",
+              "examples": [
+                {
+                  "jp": "気持ちが相手に伝わった。",
+                  "vi": "Cảm xúc của tôi đã được truyền đến đối phương."
+                }
+              ]
+            },
+            {
+              "word": "手伝う",
+              "hanViet": "THỦ TRUYỀN",
+              "hiragana": "てつだう",
+              "meaning": "giúp đỡ, phụ giúp",
+              "examples": [
+                {
+                  "jp": "母の料理を手伝う。",
+                  "vi": "Tôi giúp mẹ nấu ăn."
+                }
+              ]
+            },
+            {
+              "word": "手伝い",
+              "hanViet": "THỦ TRUYỀN",
+              "hiragana": "てつだい",
+              "meaning": "việc giúp đỡ, sự phụ giúp",
+              "examples": [
+                {
+                  "jp": "引っ越しの手伝いをした。",
+                  "vi": "Tôi đã giúp việc chuyển nhà."
+                }
+              ]
+            },
+            {
+              "word": "伝統的",
+              "hanViet": "TRUYỀN THỐNG ĐÍCH",
+              "hiragana": "でんとうてき",
+              "meaning": "mang tính truyền thống",
+              "examples": [
+                {
+                  "jp": "着物は伝統的な服だ。",
+                  "vi": "Kimono là trang phục truyền thống."
+                }
+              ]
+            },
+            {
+              "word": "伝言",
+              "hanViet": "TRUYỀN NGÔN",
+              "hiragana": "でんごん",
+              "meaning": "lời nhắn",
+              "examples": [
+                {
+                  "jp": "田中さんに伝言をお願いします。",
+                  "vi": "Xin hãy chuyển lời nhắn đến anh/chị Tanaka."
+                }
+              ]
+            },
+            {
+              "word": "宣伝",
+              "hanViet": "TUYÊN TRUYỀN",
+              "hiragana": "せんでん",
+              "meaning": "quảng cáo, tuyên truyền",
+              "examples": [
+                {
+                  "jp": "テレビで新商品を宣伝する。",
+                  "vi": "Sản phẩm mới được quảng cáo trên TV."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "似",
+          "order": 3,
+          "page": 4,
+          "hanViet": [
+            "TỰ"
+          ],
+          "meanings": [
+            "giống, tương tự"
+          ],
+          "onyomi": [
+            "ジ"
+          ],
+          "kunyomi": [
+            "に(る)"
+          ],
+          "strokes": 7,
+          "mnemonic": "Người 亻 lấy 以 người khác làm mẫu nên trông GIỐNG nhau.",
+          "vocabulary": [
+            {
+              "word": "似合う",
+              "hanViet": "TỰ HỢP",
+              "hiragana": "にあう",
+              "meaning": "hợp, phù hợp (với ai)",
+              "examples": [
+                {
+                  "jp": "その帽子、よく似合うね。",
+                  "vi": "Chiếc mũ đó rất hợp với bạn đấy."
+                }
+              ]
+            },
+            {
+              "word": "真似",
+              "hanViet": "CHÂN TỰ",
+              "hiragana": "まね",
+              "meaning": "bắt chước, mô phỏng",
+              "examples": [
+                {
+                  "jp": "子どもは親の真似をする。",
+                  "vi": "Trẻ em bắt chước cha mẹ."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "言",
+      "description": "Cả ba chữ đều có bộ 言 (lời nói)",
+      "kanji": [
+        {
+          "character": "信",
+          "order": 1,
+          "page": 5,
+          "hanViet": [
+            "TÍN"
+          ],
+          "meanings": [
+            "tin tưởng; tín hiệu, thư tín"
+          ],
+          "onyomi": [
+            "シン"
+          ],
+          "kunyomi": [
+            "まこと*",
+            "たよ(り)*"
+          ],
+          "strokes": 9,
+          "mnemonic": "Người 亻 giữ đúng lời nói 言 của mình: chữ TÍN.",
+          "vocabulary": [
+            {
+              "word": "信じる",
+              "hanViet": "TÍN",
+              "hiragana": "しんじる",
+              "meaning": "tin, tin tưởng",
+              "examples": [
+                {
+                  "jp": "私は彼の話を信じる。",
+                  "vi": "Tôi tin lời anh ấy nói."
+                }
+              ]
+            },
+            {
+              "word": "信号",
+              "hanViet": "TÍN HIỆU",
+              "hiragana": "しんごう",
+              "meaning": "tín hiệu, đèn giao thông",
+              "examples": [
+                {
+                  "jp": "信号が青になった。",
+                  "vi": "Đèn giao thông đã chuyển sang màu xanh."
+                }
+              ]
+            },
+            {
+              "word": "信用",
+              "hanViet": "TÍN DỤNG",
+              "hiragana": "しんよう",
+              "meaning": "sự tin cậy, tín nhiệm",
+              "examples": [
+                {
+                  "jp": "あの店は信用できる。",
+                  "vi": "Cửa hàng kia đáng tin cậy."
+                }
+              ]
+            },
+            {
+              "word": "自信",
+              "hanViet": "TỰ TÍN",
+              "hiragana": "じしん",
+              "meaning": "sự tự tin",
+              "examples": [
+                {
+                  "jp": "今度の試験には自信がある。",
+                  "vi": "Tôi tự tin vào kỳ thi lần này."
+                }
+              ]
+            },
+            {
+              "word": "受信",
+              "hanViet": "THỤ TÍN",
+              "hiragana": "じゅしん",
+              "meaning": "nhận tín hiệu, nhận thư",
+              "examples": [
+                {
+                  "jp": "先生からメールを受信した。",
+                  "vi": "Tôi đã nhận được email từ thầy/cô."
+                }
+              ]
+            },
+            {
+              "word": "送信",
+              "hanViet": "TỐNG TÍN",
+              "hiragana": "そうしん",
+              "meaning": "gửi, truyền tín hiệu",
+              "examples": [
+                {
+                  "jp": "写真を友達に送信した。",
+                  "vi": "Tôi đã gửi ảnh cho bạn."
+                }
+              ]
+            },
+            {
+              "word": "通信",
+              "hanViet": "THÔNG TÍN",
+              "hiragana": "つうしん",
+              "meaning": "liên lạc, truyền thông",
+              "examples": [
+                {
+                  "jp": "山の中は通信が弱い。",
+                  "vi": "Ở trong núi, tín hiệu liên lạc yếu."
+                }
+              ]
+            },
+            {
+              "word": "返信",
+              "hanViet": "PHẢN TÍN",
+              "hiragana": "へんしん",
+              "meaning": "hồi âm, trả lời thư",
+              "examples": [
+                {
+                  "jp": "すぐに返信してください。",
+                  "vi": "Vui lòng trả lời ngay."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "許",
+          "order": 2,
+          "page": 6,
+          "hanViet": [
+            "HỨA"
+          ],
+          "meanings": [
+            "cho phép, tha thứ"
+          ],
+          "onyomi": [
+            "キョ"
+          ],
+          "kunyomi": [
+            "ゆる(す)"
+          ],
+          "strokes": 11,
+          "mnemonic": "Lời 言 xin phép đúng lúc giữa trưa 午 được sếp CHO PHÉP về sớm.",
+          "vocabulary": [
+            {
+              "word": "許す",
+              "hanViet": "HỨA",
+              "hiragana": "ゆるす",
+              "meaning": "cho phép, tha thứ",
+              "examples": [
+                {
+                  "jp": "今回だけは許してあげる。",
+                  "vi": "Tôi sẽ tha thứ cho bạn chỉ lần này thôi."
+                }
+              ]
+            },
+            {
+              "word": "許可",
+              "hanViet": "HỨA KHẢ",
+              "hiragana": "きょか",
+              "meaning": "sự cho phép, giấy phép",
+              "examples": [
+                {
+                  "jp": "写真を撮るには許可が必要だ。",
+                  "vi": "Cần có sự cho phép để chụp ảnh."
+                }
+              ]
+            },
+            {
+              "word": "免許",
+              "hanViet": "MIỄN HỨA",
+              "hiragana": "めんきょ",
+              "meaning": "giấy phép, bằng lái",
+              "examples": [
+                {
+                  "jp": "去年、車の免許を取った。",
+                  "vi": "Năm ngoái tôi đã lấy bằng lái ô tô."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "訳",
+          "order": 3,
+          "page": 7,
+          "hanViet": [
+            "DỊCH"
+          ],
+          "meanings": [
+            "dịch, lý do"
+          ],
+          "onyomi": [
+            "ヤク"
+          ],
+          "kunyomi": [
+            "わけ"
+          ],
+          "strokes": 11,
+          "mnemonic": "Lời 言 được đo 尺 cẩn thận khi chuyển ngữ: DỊCH.",
+          "vocabulary": [
+            {
+              "word": "訳す",
+              "hanViet": "DỊCH",
+              "hiragana": "やくす",
+              "meaning": "dịch",
+              "examples": [
+                {
+                  "jp": "この文を日本語に訳す。",
+                  "vi": "Tôi dịch câu này sang tiếng Nhật."
+                }
+              ]
+            },
+            {
+              "word": "申し訳ない",
+              "hanViet": "THÂN DỊCH",
+              "hiragana": "もうしわけない",
+              "meaning": "rất xin lỗi, áy náy",
+              "examples": [
+                {
+                  "jp": "本当に申し訳ないと思う。",
+                  "vi": "Tôi thực sự cảm thấy rất có lỗi."
+                }
+              ]
+            },
+            {
+              "word": "通訳",
+              "hanViet": "THÔNG DỊCH",
+              "hiragana": "つうやく",
+              "meaning": "phiên dịch nói",
+              "examples": [
+                {
+                  "jp": "社長の通訳をした。",
+                  "vi": "Tôi đã phiên dịch cho giám đốc."
+                }
+              ]
+            },
+            {
+              "word": "翻訳",
+              "hanViet": "PHIÊN DỊCH",
+              "hiragana": "ほんやく",
+              "meaning": "biên dịch, dịch văn bản",
+              "examples": [
+                {
+                  "jp": "小説を翻訳する仕事だ。",
+                  "vi": "Đó là công việc dịch tiểu thuyết."
+                }
+              ]
+            },
+            {
+              "word": "訳",
+              "hanViet": "DỊCH",
+              "hiragana": "わけ",
+              "meaning": "lý do, nguyên do",
+              "examples": [
+                {
+                  "jp": "遅刻した訳を話した。",
+                  "vi": "Tôi đã trình bày lý do đến muộn."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "言",
+      "description": "Cả bốn chữ đều có bộ 言 (lời nói)",
+      "kanji": [
+        {
+          "character": "誌",
+          "order": 1,
+          "page": 8,
+          "hanViet": [
+            "CHÍ"
+          ],
+          "meanings": [
+            "ghi chép, tạp chí"
+          ],
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "しる(す)*"
+          ],
+          "strokes": 14,
+          "mnemonic": "Lời 言 ghi lại chí 志 hướng của người viết: TẠP CHÍ.",
+          "vocabulary": [
+            {
+              "word": "雑誌",
+              "hanViet": "TẠP CHÍ",
+              "hiragana": "ざっし",
+              "meaning": "tạp chí",
+              "examples": [
+                {
+                  "jp": "毎月、料理の雑誌を買う。",
+                  "vi": "Mỗi tháng tôi mua một tạp chí nấu ăn."
+                }
+              ]
+            },
+            {
+              "word": "週刊誌",
+              "hanViet": "CHU SAN CHÍ",
+              "hiragana": "しゅうかんし",
+              "meaning": "tạp chí hàng tuần",
+              "examples": [
+                {
+                  "jp": "週刊誌でそのニュースを知った。",
+                  "vi": "Tôi biết tin đó qua tạp chí tuần."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "認",
+          "order": 2,
+          "page": 9,
+          "hanViet": [
+            "NHẬN"
+          ],
+          "meanings": [
+            "công nhận, xác nhận"
+          ],
+          "onyomi": [
+            "ニン"
+          ],
+          "kunyomi": [
+            "みと(める)"
+          ],
+          "strokes": 14,
+          "mnemonic": "Lời 言 đâm vào tim 心 như lưỡi dao 刃: phải THỪA NHẬN.",
+          "vocabulary": [
+            {
+              "word": "確認",
+              "hanViet": "XÁC NHẬN",
+              "hiragana": "かくにん",
+              "meaning": "xác nhận, kiểm tra lại",
+              "examples": [
+                {
+                  "jp": "もう一度、予定を確認する。",
+                  "vi": "Tôi kiểm tra lại lịch trình một lần nữa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "調",
+          "order": 3,
+          "page": 10,
+          "hanViet": [
+            "ĐIỀU"
+          ],
+          "meanings": [
+            "điều chỉnh, điều tra; trạng thái"
+          ],
+          "onyomi": [
+            "チョウ"
+          ],
+          "kunyomi": [
+            "しら(べる)",
+            "ととの(う)",
+            "ととの(える)"
+          ],
+          "strokes": 15,
+          "mnemonic": "Lời 言 hỏi han khắp cả vùng 周: ĐIỀU tra.",
+          "vocabulary": [
+            {
+              "word": "調べる",
+              "hanViet": "ĐIỀU",
+              "hiragana": "しらべる",
+              "meaning": "tra cứu, tìm hiểu, kiểm tra",
+              "examples": [
+                {
+                  "jp": "ネットで店の場所を調べる。",
+                  "vi": "Tôi tra vị trí cửa hàng trên mạng."
+                }
+              ]
+            },
+            {
+              "word": "体調",
+              "hanViet": "THỂ ĐIỀU",
+              "hiragana": "たいちょう",
+              "meaning": "tình trạng sức khỏe",
+              "examples": [
+                {
+                  "jp": "今日は体調が悪い。",
+                  "vi": "Hôm nay tôi thấy không khỏe."
+                }
+              ]
+            },
+            {
+              "word": "強調",
+              "hanViet": "CƯỜNG ĐIỆU",
+              "hiragana": "きょうちょう",
+              "meaning": "nhấn mạnh",
+              "examples": [
+                {
+                  "jp": "先生は大事な点を強調した。",
+                  "vi": "Thầy/cô đã nhấn mạnh những điểm quan trọng."
+                }
+              ]
+            },
+            {
+              "word": "調査",
+              "hanViet": "ĐIỀU TRA",
+              "hiragana": "ちょうさ",
+              "meaning": "điều tra, khảo sát",
+              "examples": [
+                {
+                  "jp": "学生の生活を調査する。",
+                  "vi": "Tôi khảo sát đời sống của sinh viên."
+                }
+              ]
+            },
+            {
+              "word": "調子",
+              "hanViet": "ĐIỀU TỬ",
+              "hiragana": "ちょうし",
+              "meaning": "tình trạng, phong độ, nhịp điệu",
+              "examples": [
+                {
+                  "jp": "最近、パソコンの調子が悪い。",
+                  "vi": "Gần đây máy tính hoạt động không tốt."
+                }
+              ]
+            },
+            {
+              "word": "調整",
+              "hanViet": "ĐIỀU CHỈNH",
+              "hiragana": "ちょうせい",
+              "meaning": "điều chỉnh, sắp xếp",
+              "examples": [
+                {
+                  "jp": "会議の時間を調整する。",
+                  "vi": "Tôi điều chỉnh thời gian cuộc họp."
+                }
+              ]
+            },
+            {
+              "word": "調味料",
+              "hanViet": "ĐIỀU VỊ LIỆU",
+              "hiragana": "ちょうみりょう",
+              "meaning": "gia vị",
+              "examples": [
+                {
+                  "jp": "塩は大切な調味料だ。",
+                  "vi": "Muối là một loại gia vị quan trọng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "議",
+          "order": 4,
+          "page": 11,
+          "hanViet": [
+            "NGHỊ"
+          ],
+          "meanings": [
+            "bàn bạc, thảo luận"
+          ],
+          "onyomi": [
+            "ギ"
+          ],
+          "kunyomi": [
+            "はか(る)*"
+          ],
+          "strokes": 20,
+          "mnemonic": "Lời 言 bàn bạc cho đúng lẽ phải 義: HỘI NGHỊ.",
+          "vocabulary": [
+            {
+              "word": "不思議",
+              "hanViet": "BẤT TƯ NGHỊ",
+              "hiragana": "ふしぎ",
+              "meaning": "kỳ lạ, bí ẩn",
+              "examples": [
+                {
+                  "jp": "昨夜、不思議な夢を見た。",
+                  "vi": "Đêm qua tôi đã có một giấc mơ kỳ lạ."
+                }
+              ]
+            },
+            {
+              "word": "会議",
+              "hanViet": "HỘI NGHỊ",
+              "hiragana": "かいぎ",
+              "meaning": "cuộc họp, hội nghị",
+              "examples": [
+                {
+                  "jp": "午後は会議があります。",
+                  "vi": "Buổi chiều có cuộc họp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "𦍌",
+      "description": "Cả ba chữ đều có hình con cừu 羊",
+      "kanji": [
+        {
+          "character": "羊",
+          "order": 1,
+          "page": 12,
+          "hanViet": [
+            "DƯƠNG"
+          ],
+          "meanings": [
+            "con cừu"
+          ],
+          "onyomi": [
+            "ヨウ"
+          ],
+          "kunyomi": [
+            "ひつじ"
+          ],
+          "strokes": 6,
+          "mnemonic": "Hình con cừu: hai chiếc sừng 丷 trên đầu, thân có nhiều lớp lông.",
+          "vocabulary": [
+            {
+              "word": "羊",
+              "hanViet": "DƯƠNG",
+              "hiragana": "ひつじ",
+              "meaning": "con cừu",
+              "examples": [
+                {
+                  "jp": "牧場で羊を見た。",
+                  "vi": "Tôi đã thấy cừu ở trang trại."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "差",
+          "order": 2,
+          "page": 13,
+          "hanViet": [
+            "SAI"
+          ],
+          "meanings": [
+            "chênh lệch, sai khác; đưa ra"
+          ],
+          "onyomi": [
+            "サ"
+          ],
+          "kunyomi": [
+            "さ(す)"
+          ],
+          "strokes": 10,
+          "mnemonic": "Con cừu 𦍌làm việc 工 vụng về hơn người khác: CHÊNH LỆCH, SAI khác.",
+          "vocabulary": [
+            {
+              "word": "差す",
+              "hanViet": "SAI",
+              "hiragana": "さす",
+              "meaning": "giương, che (ô); chiếu",
+              "examples": [
+                {
+                  "jp": "雨なので傘を差す。",
+                  "vi": "Vì trời mưa nên tôi che ô."
+                }
+              ]
+            },
+            {
+              "word": "物差し",
+              "hanViet": "VẬT SAI",
+              "hiragana": "ものさし",
+              "meaning": "thước đo",
+              "examples": [
+                {
+                  "jp": "物差しで長さを測る。",
+                  "vi": "Tôi đo chiều dài bằng thước."
+                }
+              ]
+            },
+            {
+              "word": "交差点",
+              "hanViet": "GIAO SAI ĐIỂM",
+              "hiragana": "こうさてん",
+              "meaning": "giao lộ, ngã tư",
+              "examples": [
+                {
+                  "jp": "次の交差点を右に曲がる。",
+                  "vi": "Hãy rẽ phải ở giao lộ tiếp theo."
+                }
+              ]
+            },
+            {
+              "word": "差",
+              "hanViet": "SAI",
+              "hiragana": "さ",
+              "meaning": "sự chênh lệch, khác biệt",
+              "examples": [
+                {
+                  "jp": "二人の点数の差は大きい。",
+                  "vi": "Chênh lệch điểm số của hai người rất lớn."
+                }
+              ]
+            },
+            {
+              "word": "時差",
+              "hanViet": "THỜI SAI",
+              "hiragana": "じさ",
+              "meaning": "chênh lệch múi giờ",
+              "examples": [
+                {
+                  "jp": "日本とベトナムの時差は２時間だ。",
+                  "vi": "Chênh lệch múi giờ giữa Nhật Bản và Việt Nam là hai giờ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "美",
+          "order": 3,
+          "page": 14,
+          "hanViet": [
+            "MỸ"
+          ],
+          "meanings": [
+            "đẹp, mỹ lệ"
+          ],
+          "onyomi": [
+            "ビ",
+            "ミ*"
+          ],
+          "kunyomi": [
+            "うつく(しい)"
+          ],
+          "strokes": 9,
+          "mnemonic": "Con cừu 𦍌to lớn 大, béo tốt là con ĐẸP nhất đàn.",
+          "vocabulary": [
+            {
+              "word": "美しい",
+              "hanViet": "MỸ",
+              "hiragana": "うつくしい",
+              "meaning": "đẹp",
+              "examples": [
+                {
+                  "jp": "富士山はとても美しい。",
+                  "vi": "Núi Phú Sĩ rất đẹp."
+                }
+              ]
+            },
+            {
+              "word": "美術",
+              "hanViet": "MỸ THUẬT",
+              "hiragana": "びじゅつ",
+              "meaning": "mỹ thuật",
+              "examples": [
+                {
+                  "jp": "美術の授業が好きだ。",
+                  "vi": "Tôi thích giờ học mỹ thuật."
+                }
+              ]
+            },
+            {
+              "word": "美人",
+              "hanViet": "MỸ NHÂN",
+              "hiragana": "びじん",
+              "meaning": "người đẹp",
+              "examples": [
+                {
+                  "jp": "彼女のお母さんは美人だ。",
+                  "vi": "Mẹ của cô ấy là một người đẹp."
+                }
+              ]
+            },
+            {
+              "word": "美容院",
+              "hanViet": "MỸ DUNG VIỆN",
+              "hiragana": "びよういん",
+              "meaning": "tiệm làm tóc, salon",
+              "examples": [
+                {
+                  "jp": "週末、美容院に行く。",
+                  "vi": "Cuối tuần tôi sẽ đến tiệm làm tóc."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
