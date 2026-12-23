@@ -125,12 +125,141 @@ Mỗi phần tử có `id, itemType, itemId, direction`. Dùng `id` dạng `{ite
 
 **Sou** theo dõi toàn bộ cặp itemType và itemId khác nhau, kể cả chữ nếu chọn both. `selectedVocabs = total`, `reviewedVocabs = total - remaining`. Mỗi lượt xáo các item còn lại, cắt theo limit rồi chọn hướng hợp lệ đầu tiên cho mỗi item. Resume có thể đổi thứ tự và tập item. Hết lượt khi remaining còn dương thì tải tiếp cùng cấu hình. Nếu data.total bằng 0 mà remaining còn dương, báo thiếu câu hợp lệ, tránh lặp request tự động. Đổi hướng hoặc mode tạo phạm vi khác.
 
-### sessionKey và reviewId
+### Tạo mới và tiếp tục
 
-- Backend tự tạo `sessionKey` duy nhất, không trả hoặc nhận khóa này làm phương tiện resume. Yasashi dùng JSON của scope chuẩn hóa gồm cả limit. Sou ghép curriculum, weeks, days, contentType, mode, directions bằng `|`, các mảng nối bằng dấu phẩy, **không có limit**. Thứ tự directions có ý nghĩa ở cả hai.
-- Mở không reviewId sẽ tìm theo sessionKey, chỉ tạo khi chưa có. Phiên đã xong có thể trả mảng rỗng. Không có reset, forceNew, liệt kê lịch sử hay endpoint resume riêng. Khóa không chứa userId. Hai người cùng cấu hình có thể dùng chung tiến độ trên cùng DB.
-- Lưu `reviewId` cùng toàn bộ request gốc sau khi mở. Yasashi có thể gửi riêng `{"reviewId":"..."}` nếu ID còn tồn tại và không gửi curriculum. Khi gửi curriculum, gửi đủ scope khớp phiên cũ. Sou luôn cần phạm vi tuần/ngày và cấu hình khớp, có thể đổi limit. Khi chỉ gửi ID không tìm thấy, backend có thể rơi về parser Sou và báo `weeks is required`. Gửi đầy đủ để chẩn đoán.
-- History có hạn mặc định 7 ngày từ khi tạo, có TTL index, không gia hạn mỗi lần lưu. Yasashi kiểm tra hết hạn trực tiếp. Sou phụ thuộc bản ghi còn tồn tại. Nếu 404 hoặc 410, bỏ ID cũ và cho phép mở lại theo scope. Khi TTL chưa dọn, mở Yasashi cùng scope vẫn có thể trả 410.
+**Yasashi Kanji** dùng POST /api/kanji/review-session cho cả hai thao tác. GET vẫn hỗ trợ cùng quy tắc qua query. Không prefetch, tự retry thao tác tạo hay dùng kết quả cache cho lần bấm mới.
+
+- **Bắt đầu ôn mới** gửi cấu hình, bỏ hẳn reviewId dù thiết bị đang lưu snapshot cũ. Mỗi request hợp lệ có câu sẽ tạo một document riêng, kể cả khi gửi đồng thời. reviewId là chuỗi ObjectId của document. Chọn và xáo lại từ đầu. Câu hoặc thứ tự có thể trùng ngẫu nhiên, nhất là khi lấy toàn bộ bài. Tiến độ mới độc lập. Lưu snapshot mới sau khi request thành công.
+- **Tiếp tục** gửi riêng reviewId. Nếu gửi kèm curriculum thì gửi đủ cấu hình gốc, gồm cả limit và thứ tự directions. Sai phạm vi trả 400. Phiên cũ dùng khóa JSON vẫn tiếp tục được bằng ID. Phiên hoàn thành trên server trả 200, cùng ID, progress.completed true, remaining 0 và mảng rỗng. Không tự mở phiên khác.
+- **Flashcard Yasashi** khôi phục snapshot local theo reviewId, gồm thứ tự, vị trí, thẻ đã xem và trạng thái kết thúc. Không gọi complete mỗi thẻ. Server chỉ biết những lần ghi đã nhận. Không ghi đè tiến độ local bằng kết quả mở từ server, kể cả khi server còn báo active.
+- **Quiz và Typing** lưu reviewId, đồng bộ từng câu theo mục 4 và resume bằng ID. Không dùng id câu để xác định phiên.
+- **Sou Matome** giữ tra cứu theo sessionKey khi thiếu reviewId. Khóa gồm curriculum, weeks, days, contentType, mode, directions, không có limit hay userId. Cùng cấu hình có thể trả cùng phiên kể cả đã xong. Resume cần tuần/ngày và cấu hình khớp, có thể đổi limit. Client không gửi sessionKey. Yasashi chỉ lưu chuỗi _id vào trường này để tương thích unique index chung, không tra cứu theo trường này.
+- Hạn mặc định 7 ngày từ lúc tạo, không gia hạn. Yasashi trả 410 khi đã quá hạn và còn document, 404 khi TTL đã dọn hoặc ID không tồn tại. Cho người học chọn bắt đầu mới mà không cần xóa LocalStorage. Sou phụ thuộc TTL dọn document.
+
+<details>
+<summary>Ví dụ HTTP thực từ test với kho dữ liệu mô phỏng, tạo và tiếp tục Typing</summary>
+
+POST /api/kanji/review-session
+
+```json
+{"curriculum":"yasashi-n3-kanji","chapter":1,"lesson":1,"mode":"typing","directions":["kanji"],"limit":1}
+```
+
+HTTP 200
+
+```json
+{
+  "success": true,
+  "message": "Get typing review session successfully",
+  "data": {
+    "mode": "typing",
+    "total": 1,
+    "questions": [
+      {
+        "id": "vocabulary-6b2c1788261c22855dba6d26-kanji",
+        "itemType": "vocabulary",
+        "itemId": "6b2c1788261c22855dba6d26",
+        "direction": "kanji",
+        "question": "木",
+        "questionId": "vocabulary-6b2c1788261c22855dba6d26-kanji",
+        "answer": "き",
+        "answerCells": [
+          "き"
+        ],
+        "cellCount": 1,
+        "examples": [],
+        "segments": [],
+        "readings": [],
+        "word": "木",
+        "hanViet": "",
+        "hiragana": "き",
+        "meaning": "cây",
+        "kanji": "木",
+        "correct": "き",
+        "acceptedAnswers": [
+          "き"
+        ]
+      }
+    ]
+  },
+  "curriculum": "yasashi-n3-kanji",
+  "selections": [
+    {
+      "chapter": 1,
+      "lesson": 1
+    }
+  ],
+  "weeks": [],
+  "days": [],
+  "contentType": "vocabulary",
+  "mode": "typing",
+  "directions": [
+    "kanji"
+  ],
+  "limit": 1,
+  "reviewId": "6b2c1788261c22855dba6d5b",
+  "expiresAt": "2026-12-30T18:48:40.908Z",
+  "progress": {
+    "selectedVocabs": 1,
+    "reviewedVocabs": 0,
+    "total": 1,
+    "remaining": 1,
+    "completed": false
+  }
+}
+```
+
+POST /api/kanji/review-session/complete
+
+```json
+{"reviewId":"6b2c1788261c22855dba6d5b","itemType":"vocabulary","itemId":"6b2c1788261c22855dba6d26","direction":"kanji"}
+```
+
+Sau khi lưu câu cuối, POST /api/kanji/review-session
+
+```json
+{"reviewId":"6b2c1788261c22855dba6d5b"}
+```
+
+HTTP 200
+
+```json
+{
+  "success": true,
+  "message": "Get typing review session successfully",
+  "data": {
+    "mode": "typing",
+    "total": 0,
+    "questions": []
+  },
+  "curriculum": "yasashi-n3-kanji",
+  "selections": [
+    {
+      "chapter": 1,
+      "lesson": 1
+    }
+  ],
+  "weeks": [],
+  "days": [],
+  "contentType": "vocabulary",
+  "mode": "typing",
+  "directions": [
+    "kanji"
+  ],
+  "limit": 1,
+  "reviewId": "6b2c1788261c22855dba6d5b",
+  "expiresAt": "2026-12-30T18:48:40.908Z",
+  "progress": {
+    "selectedVocabs": 1,
+    "reviewedVocabs": 1,
+    "total": 1,
+    "remaining": 0,
+    "completed": true
+  }
+}
+```
+
+</details>
 
 ### Lỗi GET và POST review-session
 
@@ -145,7 +274,7 @@ Mỗi phần tử có `id, itemType, itemId, direction`. Dùng `id` dạng `{ite
 
 ## 4. POST /api/kanji/review-session/complete
 
-Lưu từng câu, kể cả câu cuối. Gửi JSON theo bảng. Query tùy chọn nhận cùng tên và **ghi đè** body nếu trùng.
+Lưu từng câu Quiz và Typing, kể cả câu cuối. Sou giữ luồng cũ. Ví dụ Flashcard Yasashi gọi complete ở phụ lục chỉ minh họa tương thích với client cũ. Frontend hiện lưu Flashcard Yasashi tại thiết bị. Gửi JSON theo bảng. Query tùy chọn nhận cùng tên và **ghi đè** body nếu trùng.
 
 | Field | Quy tắc |
 |---|---|
@@ -203,14 +332,23 @@ const quiz = () => open({ ...yasashi(mixed), mode: "quiz", directions: ["jp_vi"]
 const typing = () => open({ ...yasashi(chapter1), mode: "typing", directions: ["kanji"] })
 const souGet = () => get(R, { ...sou, directions: "jp_vi,vi_jp", limit: 10 })
 
-async function start(scope) {
+async function start({ reviewId: ignored, ...scope }) {
   const session = await open(scope)
-  localStorage.setItem("kanji:last", JSON.stringify({ scope, reviewId: session.reviewId }))
+  const local = session.curriculum === Y && session.mode === "flashcard"
+  // Cập nhật snapshot này sau mỗi thao tác Flashcard trong UI.
+  localStorage.setItem("kanji:last", JSON.stringify({
+    scope, reviewId: session.reviewId, snapshot: local ? session : undefined
+  }))
   return session
 }
 async function resume() {
   const saved = JSON.parse(localStorage.getItem("kanji:last") || "null")
-  if (saved) return open({ ...saved.scope, reviewId: saved.reviewId })
+  if (!saved?.reviewId) return
+  if (saved.scope.curriculum === Y) {
+    if ((saved.scope.mode || "flashcard") === "flashcard") return saved.snapshot
+    return open({ reviewId: saved.reviewId })
+  }
+  return open({ ...saved.scope, reviewId: saved.reviewId })
 }
 async function mark(session, item) {
   const { itemId, itemType, direction } = item
@@ -220,7 +358,7 @@ async function mark(session, item) {
   return { ...response.data.data, sessionDone: response.data.data.remaining === 0 }
 }
 // Ví dụ thao tác UI, chạy từng bước theo hành động người học
-// const session = await start({ ...yasashi(one), directions: ["jp_vi","vi_jp"], limit: 1 })
+// const session = await start({ ...yasashi(one), mode: "quiz", directions: ["jp_vi","vi_jp"], limit: 1 })
 // const item = (session.data.cards ?? session.data.questions)[0]
 // if (item) await mark(session, item)
 // const restored = await resume()

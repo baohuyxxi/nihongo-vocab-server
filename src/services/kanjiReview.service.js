@@ -683,8 +683,7 @@ const historyState = (history) => {
   };
 };
 
-const sessionKeyOf = (scope) =>
-  scope.curriculum === YASASHI ? JSON.stringify(scope) :
+const souSessionKeyOf = (scope) =>
   [
     scope.curriculum,
     scope.weeks.join(","),
@@ -708,12 +707,7 @@ export function yasashiQuestions(words, scope) {
   });
 }
 
-async function yasashiSession(scope, reviewId) {
-  const sessionKey = sessionKeyOf(scope);
-  if (reviewId && !objectId(reviewId)) fail("Invalid reviewId");
-  let history = await KanjiReviewHistory.findOne(reviewId ? { _id: reviewId } : { sessionKey });
-  if (reviewId && !history) fail("Review session not found", 404);
-  if (history && history.sessionKey !== sessionKey) fail("Review session scope mismatch");
+async function yasashiSession(scope, history) {
   if (history && history.expiresAt <= new Date()) fail("Session expired", 410);
 
   const words = await relatedWords(scope.selections);
@@ -724,9 +718,11 @@ async function yasashiSession(scope, reviewId) {
     const chosen = new Set(ids.slice(0, scope.limit ?? ids.length));
     const selectedIds = mongoSelections(shuffle(questions.filter(q => chosen.has(q.itemId))));
     if (!selectedIds.length) fail("No eligible questions for this scope");
-    history = await KanjiReviewHistory.findOneAndUpdate({ sessionKey }, {
-      $setOnInsert: { ...scope, sessionKey, selectedIds, remainingIds: selectedIds }
-    }, { upsert: true, new: true, runValidators: true });
+    // The shared collection requires a unique sessionKey for Sou compatibility.
+    const _id = new mongoose.Types.ObjectId();
+    history = await KanjiReviewHistory.create({
+      ...scope, _id, sessionKey: String(_id), selectedIds, remainingIds: selectedIds
+    });
   }
   const state = historyState(history);
   const items = state.remainingIds.map(item => byKey.get(selectionKey(item)));
@@ -746,15 +742,26 @@ async function yasashiSession(scope, reviewId) {
 export const createReviewSession = async (
   query = {}
 ) => {
-  if (query.reviewId && !query.curriculum && objectId(query.reviewId)) {
-    const saved = await KanjiReviewHistory.findById(query.reviewId).lean();
-    if (saved?.curriculum === YASASHI) {
-      const { curriculum, selections, directions, limit, mode } = saved;
-      query = { curriculum, selections, directions, limit, mode, ...query };
+  const yasashi = str(query.curriculum) === YASASHI;
+  const implicitScope = !query.curriculum && query.week == null && query.weeks == null;
+  if (query.reviewId && (yasashi || implicitScope)) {
+    const id = objectId(query.reviewId);
+    if (!id) fail("Invalid reviewId");
+    const saved = await KanjiReviewHistory.findById(id).lean();
+    if (!saved) fail("Review session not found", 404);
+    if (saved.curriculum !== YASASHI) fail(yasashi ? "Review session scope mismatch" : "weeks is required");
+    const original = parseReviewScope(saved);
+    const input = yasashi ? query : { ...original, ...query, curriculum: YASASHI };
+    if (!yasashi && !query.selections && (query.chapter != null || query.lesson != null)) {
+      delete input.selections;
     }
+    if (JSON.stringify(parseReviewScope(input)) !== JSON.stringify(original)) {
+      fail("Review session scope mismatch");
+    }
+    return yasashiSession(original, saved);
   }
   const scope = parseReviewScope(query);
-  if (scope.curriculum === YASASHI) return yasashiSession(scope, query.reviewId);
+  if (scope.curriculum === YASASHI) return yasashiSession(scope);
 
   const selectedItems =
     await resolveSelectedCurriculumItems(scope);
@@ -765,7 +772,7 @@ export const createReviewSession = async (
     );
   }
 
-  const sessionKey = sessionKeyOf(scope);
+  const sessionKey = souSessionKeyOf(scope);
   let history;
 
   if (query.reviewId) {
