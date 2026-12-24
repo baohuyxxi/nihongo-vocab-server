@@ -1,0 +1,43 @@
+ところ|tokoro.after tokoro.before tokoro.during
+たところ|tokoro.after
+Vたところです|tokoro.after
+なければならない|must
+ようになる|you.change
+vừa mới|tokoro.after bakari
+đang làm|teiru.now tokoro.during
+sắp làm|tokoro.before
+bắt buộc|must
+thể điều kiện|condition.to condition.ba condition.tara condition.nara
+bị động|passive
+truyền đạt thông tin|sou.report
+mục đích|tame you.goal ni.goal noni.use
+vua moi|tokoro.after bakari
+phai lam|must
+the dieu kien|condition.to condition.ba condition.tara condition.nara
+kinh ngu|respect special
+tokoro|tokoro.after tokoro.before tokoro.during
+nakereba|must
+bakari|bakari
+you ni naru|you.change
+sou desu|sou.look sou.report
+食べなければなりません。|must
+日本語が話せるようになりました。|you.change potential
+今、宿題をしているところです。|tokoro.during teiru.now
+先月、日本に来たばかりです。|bakari
+雨が降りそうです。|sou.look
+雨が降るそうです。|sou.report
+食べたばかりです|bakari
+トコロ|tokoro.after tokoro.before tokoro.during
+ﾅｹﾚﾊﾞ|must
+ＢＡＫＡＲＩ|bakari
+nakerebba|must
+話せる|potential
+泳いでもいいですか|allow
+Ｂài 46|tokoro.after tokoro.before tokoro.during hazu bakari
+本を読んだばかりです|bakari
+早く寝ないでください|dont
+毎朝走っています|teiru.habit
+窓が開いています|teiru.state
+Ｖ～たところです|tokoro.after
+PHẢI LÀM|must
+学校へ行くつもりです|plan

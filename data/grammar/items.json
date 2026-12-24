@@ -1,0 +1,5066 @@
+[
+  {
+    "key": "wa",
+    "pattern": "Nは",
+    "groupKey": "wa",
+    "meaning": "Chủ đề",
+    "explanation": "Đưa đối tượng đã biết lên làm chủ đề. は đọc là わ.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "Nは"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "wa",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "私は学生です。",
+        "hiragana": "わたしはがくせいです。",
+        "vi": "Tôi là sinh viên."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "ga"
+    ],
+    "rows": []
+  },
+  {
+    "key": "copula",
+    "pattern": "Nです",
+    "groupKey": "copula",
+    "meaning": "Là",
+    "explanation": "Kết thúc câu danh từ một cách lịch sự. Phủ định dùng ではありません.",
+    "jlpt": "N5",
+    "categories": [
+      "lịch sự"
+    ],
+    "formations": [
+      "Nです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "兄は医者です。",
+        "hiragana": "あにはいしゃです。",
+        "vi": "Anh tôi là bác sĩ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "mo",
+    "pattern": "Nも",
+    "groupKey": "mo",
+    "meaning": "Cũng",
+    "explanation": "Thay は khi thông tin tương tự đúng với một người khác.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "Nも"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mo",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "妹も学生です。",
+        "hiragana": "いもうともがくせいです。",
+        "vi": "Em gái tôi cũng là sinh viên."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "kore",
+    "pattern": "これ・それ・あれ",
+    "groupKey": "kore",
+    "meaning": "Cái này, đó, kia",
+    "explanation": "Dùng độc lập để chỉ vật gần mình, gần người nghe hoặc xa cả hai.",
+    "jlpt": "N5",
+    "categories": [
+      "chỉ định"
+    ],
+    "formations": [
+      "これ・それ・あれ"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kore",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "これは鍵です。",
+        "hiragana": "これはかぎです。",
+        "vi": "Đây là chìa khóa."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "no",
+    "pattern": "NのN",
+    "groupKey": "no",
+    "meaning": "Của",
+    "explanation": "Đặt người sở hữu trước の và vật được sở hữu phía sau.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "NのN"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "no",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "それは母の傘です。",
+        "hiragana": "それはははのかさです。",
+        "vi": "Đó là ô của mẹ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "koko",
+    "pattern": "ここ・そこ・あそこ",
+    "groupKey": "koko",
+    "meaning": "Ở đây, đó, kia",
+    "explanation": "Chỉ nơi chốn theo khoảng cách với hai người nói chuyện.",
+    "jlpt": "N5",
+    "categories": [
+      "địa điểm"
+    ],
+    "formations": [
+      "ここ・そこ・あそこ"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "koko",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "受付はあそこです。",
+        "hiragana": "うけつけはあそこです。",
+        "vi": "Quầy tiếp tân ở đằng kia."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "price",
+    "pattern": "Nはいくらですか",
+    "groupKey": "price",
+    "meaning": "Bao nhiêu tiền",
+    "explanation": "Nêu món đồ rồi hỏi giá. Có thể bỏ chủ đề khi đang chỉ vật.",
+    "jlpt": "N5",
+    "categories": [
+      "câu hỏi"
+    ],
+    "formations": [
+      "Nはいくらですか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ikura",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この本はいくらですか。",
+        "hiragana": "このほんはいくらですか。",
+        "vi": "Cuốn này giá bao nhiêu?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "ni.time",
+    "pattern": "Thời điểm に V",
+    "groupKey": "ni",
+    "meaning": "Vào lúc",
+    "explanation": "Đánh dấu mốc cụ thể. Những từ tương đối như 昨日 thường đứng riêng.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ",
+      "thời gian"
+    ],
+    "formations": [
+      "Thời điểm に V"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "六時に起きます。",
+        "hiragana": "ろくじにおきます。",
+        "vi": "Tôi dậy lúc sáu giờ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "range",
+    "pattern": "NからNまで",
+    "groupKey": "range",
+    "meaning": "Từ… đến…",
+    "explanation": "Dùng から cho điểm bắt đầu và まで cho điểm kết thúc.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "NからNまで"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kara made",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "九時から五時まで働きます。",
+        "hiragana": "くじからごじまではたらきます。",
+        "vi": "Tôi làm từ chín đến năm giờ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "masu",
+    "pattern": "Vます",
+    "groupKey": "masu",
+    "meaning": "Thể lịch sự",
+    "explanation": "Thay đuôi ます để biểu thị phủ định hoặc quá khứ trong hội thoại lịch sự.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "Vます"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "masu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "昨日は休みました。",
+        "hiragana": "きのうはやすみました。",
+        "vi": "Hôm qua tôi nghỉ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "Hiện tại",
+        "form": "読みます"
+      },
+      {
+        "label": "Phủ định",
+        "form": "読みません"
+      },
+      {
+        "label": "Quá khứ",
+        "form": "読みました"
+      },
+      {
+        "label": "Quá khứ phủ định",
+        "form": "読みませんでした"
+      }
+    ]
+  },
+  {
+    "key": "e",
+    "pattern": "Nへ行く",
+    "groupKey": "e",
+    "meaning": "Đi về phía",
+    "explanation": "Đặt đích đến trước へ, đọc là え. Có thể thay 行く bằng 来る hoặc 帰る.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "Nへ行く"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "e iku",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "京都へ行きます。",
+        "hiragana": "きょうとへいきます。",
+        "vi": "Tôi đi Kyoto."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "de.tool",
+    "pattern": "NでV",
+    "groupKey": "de",
+    "meaning": "Bằng phương tiện",
+    "explanation": "Đánh dấu phương tiện hoặc công cụ. Đi bộ thường nói 歩いて.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "NでV"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "de",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "船で島へ行きます。",
+        "hiragana": "ふねでしまへいきます。",
+        "vi": "Tôi đi tàu ra đảo."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "wo",
+    "pattern": "NをV",
+    "groupKey": "wo",
+    "meaning": "Tân ngữ",
+    "explanation": "Đặt vật trực tiếp chịu tác động trước を, đọc là お.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "NをV"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "wo",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "窓を開けます。",
+        "hiragana": "まどをあけます。",
+        "vi": "Tôi mở cửa sổ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "de.place",
+    "pattern": "NでV",
+    "groupKey": "de",
+    "meaning": "Nơi diễn ra hành động",
+    "explanation": "Dùng với hoạt động tại một nơi. Với sự tồn tại đơn thuần dùng に.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ",
+      "địa điểm"
+    ],
+    "formations": [
+      "NでV"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "de",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "庭で遊びます。",
+        "hiragana": "にわであそびます。",
+        "vi": "Tôi chơi ngoài sân."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "ni.place"
+    ],
+    "rows": []
+  },
+  {
+    "key": "invite",
+    "pattern": "Vませんか",
+    "groupKey": "invite",
+    "meaning": "Cùng làm nhé?",
+    "explanation": "Dạng hỏi phủ định cho phép người nghe dễ từ chối lời mời.",
+    "jlpt": "N5",
+    "categories": [
+      "lời mời"
+    ],
+    "formations": [
+      "Vませんか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "masen ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "一緒に泳ぎませんか。",
+        "hiragana": "いっしょにおよぎませんか。",
+        "vi": "Đi bơi cùng nhé?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "ageru",
+    "pattern": "人にNをあげる",
+    "groupKey": "ageru",
+    "meaning": "Tặng ai",
+    "explanation": "Nhìn từ phía người cho. Cân nhắc quan hệ trên dưới khi nói với người nhận.",
+    "jlpt": "N5",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "人にNをあげる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ageru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "友達に花をあげました。",
+        "hiragana": "ともだちにはなをあげました。",
+        "vi": "Tôi tặng hoa cho bạn."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "kureru",
+      "morau"
+    ],
+    "rows": []
+  },
+  {
+    "key": "morau",
+    "pattern": "人にNをもらう",
+    "groupKey": "morau",
+    "meaning": "Nhận từ ai",
+    "explanation": "Chủ ngữ là bên nhận. Nguồn tặng có thể đi với に hoặc から.",
+    "jlpt": "N5",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "人にNをもらう"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "morau",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "姉に時計をもらいました。",
+        "hiragana": "あねにとけいをもらいました。",
+        "vi": "Tôi được chị tặng đồng hồ."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "ageru",
+      "kureru"
+    ],
+    "rows": []
+  },
+  {
+    "key": "adj.i",
+    "pattern": "Aい＋N",
+    "groupKey": "adj",
+    "meaning": "Tính từ đuôi い",
+    "explanation": "Giữ い trước danh từ. Phủ định thay い bằng くない, riêng いい thành よくない.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "Aい＋N"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "i keiyoushi",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "白い猫がいます。",
+        "hiragana": "しろいねこがいます。",
+        "vi": "Có một con mèo trắng."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "Hiện tại",
+        "form": "高い"
+      },
+      {
+        "label": "Phủ định",
+        "form": "高くない"
+      },
+      {
+        "label": "Quá khứ",
+        "form": "高かった"
+      },
+      {
+        "label": "Quá khứ phủ định",
+        "form": "高くなかった"
+      }
+    ]
+  },
+  {
+    "key": "adj.na",
+    "pattern": "Aな＋N",
+    "groupKey": "adj",
+    "meaning": "Tính từ đuôi な",
+    "explanation": "Thêm な khi bổ nghĩa danh từ. Bỏ な trước です, kể cả với きれい.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "Aな＋N"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "na keiyoushi",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "静かな町です。",
+        "hiragana": "しずかなまちです。",
+        "vi": "Đó là thị trấn yên tĩnh."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "Hiện tại",
+        "form": "静かだ"
+      },
+      {
+        "label": "Phủ định",
+        "form": "静かではない"
+      },
+      {
+        "label": "Quá khứ",
+        "form": "静かだった"
+      },
+      {
+        "label": "Quá khứ phủ định",
+        "form": "静かではなかった"
+      }
+    ]
+  },
+  {
+    "key": "ga.like",
+    "pattern": "Nが好きです",
+    "groupKey": "ga",
+    "meaning": "Thích",
+    "explanation": "Dùng が để đánh dấu đối tượng yêu thích. Người trải nghiệm thường làm chủ đề.",
+    "jlpt": "N5",
+    "categories": [
+      "sở thích"
+    ],
+    "formations": [
+      "Nが好きです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ga suki",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "私は星が好きです。",
+        "hiragana": "わたしはほしがすきです。",
+        "vi": "Tôi thích các vì sao."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "kara",
+    "pattern": "Sから",
+    "groupKey": "kara",
+    "meaning": "Vì",
+    "explanation": "Nêu lý do làm căn cứ cho ý kiến hoặc đề nghị của người nói.",
+    "jlpt": "N5",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "Sから"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kara",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "寒いから、窓を閉めてください。",
+        "hiragana": "さむいから、まどをしめてください。",
+        "vi": "Vì lạnh nên hãy đóng cửa sổ."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "node"
+    ],
+    "rows": []
+  },
+  {
+    "key": "ga",
+    "pattern": "Nが",
+    "groupKey": "ga",
+    "meaning": "Chủ thể",
+    "explanation": "Dùng が để giới thiệu chủ thể mới hoặc xác định ai làm việc gì.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "Nが"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ga",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "誰が来ましたか。",
+        "hiragana": "だれがきましたか。",
+        "vi": "Ai đã đến vậy?"
+      }
+    ],
+    "requires": [],
+    "related": [
+      "wa"
+    ],
+    "rows": []
+  },
+  {
+    "key": "ni.place",
+    "pattern": "場所にNがある／いる",
+    "groupKey": "ni",
+    "meaning": "Có ở đâu",
+    "explanation": "Đánh dấu nơi tồn tại bằng に. Chọn いる cho người và động vật, ある cho đồ vật.",
+    "jlpt": "N5",
+    "categories": [
+      "địa điểm",
+      "trợ từ"
+    ],
+    "formations": [
+      "場所にNがある／いる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ni aru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "机の下に犬がいます。",
+        "hiragana": "つくえのしたにいぬがいます。",
+        "vi": "Có con chó dưới bàn."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "de.place"
+    ],
+    "rows": []
+  },
+  {
+    "key": "count",
+    "pattern": "Nを数量V",
+    "groupKey": "count",
+    "meaning": "Số lượng",
+    "explanation": "Đặt lượng từ sau trợ từ và trước động từ. Chọn đơn vị phù hợp với vật.",
+    "jlpt": "N5",
+    "categories": [
+      "số lượng"
+    ],
+    "formations": [
+      "Nを数量V"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "suu ryou",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "紙を三枚ください。",
+        "hiragana": "かみをさんまいください。",
+        "vi": "Cho tôi ba tờ giấy."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "dake",
+    "pattern": "Nだけ",
+    "groupKey": "dake",
+    "meaning": "Chỉ",
+    "explanation": "Giới hạn phạm vi mà không bắt buộc vị ngữ phủ định như しか.",
+    "jlpt": "N5",
+    "categories": [
+      "giới hạn"
+    ],
+    "formations": [
+      "Nだけ"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "dake",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "水だけ飲みます。",
+        "hiragana": "みずだけのみます。",
+        "vi": "Tôi chỉ uống nước."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "shika"
+    ],
+    "rows": []
+  },
+  {
+    "key": "yori",
+    "pattern": "Nより",
+    "groupKey": "yori",
+    "meaning": "Hơn",
+    "explanation": "Đặt mốc so sánh trước より. Đặc tính được so sánh đứng sau.",
+    "jlpt": "N5",
+    "categories": [
+      "so sánh"
+    ],
+    "formations": [
+      "Nより"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "yori",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今日は昨日より暑いです。",
+        "hiragana": "きょうはきのうよりあついです。",
+        "vi": "Hôm nay nóng hơn hôm qua."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "best",
+    "pattern": "Nで一番",
+    "groupKey": "best",
+    "meaning": "Nhất",
+    "explanation": "Giới hạn tập so sánh bằng で trước khi chọn phần tử nổi bật.",
+    "jlpt": "N5",
+    "categories": [
+      "so sánh"
+    ],
+    "formations": [
+      "Nで一番"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ichiban",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "春が一年で一番好きです。",
+        "hiragana": "はるがいちねんでいちばんすきです。",
+        "vi": "Trong năm tôi thích mùa xuân nhất."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "hoshii",
+    "pattern": "Nがほしい",
+    "groupKey": "hoshii",
+    "meaning": "Muốn có",
+    "explanation": "Dùng cho vật mình muốn. Không khẳng định trực tiếp mong muốn bên trong của người khác.",
+    "jlpt": "N5",
+    "categories": [
+      "mong muốn"
+    ],
+    "formations": [
+      "Nがほしい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "hoshii",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "新しい靴がほしいです。",
+        "hiragana": "あたらしいくつがほしいです。",
+        "vi": "Tôi muốn có đôi giày mới."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tai",
+    "pattern": "Vます bỏ ます＋たい",
+    "groupKey": "tai",
+    "meaning": "Muốn làm",
+    "explanation": "Gắn たい vào thân lịch sự. Phủ định chia như tính từ い.",
+    "jlpt": "N5",
+    "categories": [
+      "mong muốn"
+    ],
+    "formations": [
+      "Vます bỏ ます＋たい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "tai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "海を見たいです。",
+        "hiragana": "うみをみたいです。",
+        "vi": "Tôi muốn ngắm biển."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "ni.goal",
+    "pattern": "Vます bỏ ます＋に行く",
+    "groupKey": "ni",
+    "meaning": "Đi để làm",
+    "explanation": "Dùng thân động từ chỉ hoạt động muốn thực hiện tại điểm đến.",
+    "jlpt": "N5",
+    "categories": [
+      "mục đích"
+    ],
+    "formations": [
+      "Vます bỏ ます＋に行く"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ni iku",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "本を借りに行きます。",
+        "hiragana": "ほんをかりにいきます。",
+        "vi": "Tôi đi mượn sách."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "te",
+    "pattern": "Vて",
+    "groupKey": "te",
+    "meaning": "Thể て",
+    "explanation": "Nhóm I đổi theo âm cuối, nhóm II bỏ る thêm て. Chú ý 行く thành 行って.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "Vて"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "手を洗って、食べます。",
+        "hiragana": "てをあらって、たべます。",
+        "vi": "Tôi rửa tay rồi ăn."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書いて"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べて"
+      },
+      {
+        "label": "III する",
+        "form": "して"
+      },
+      {
+        "label": "III 来る",
+        "form": "来て"
+      },
+      {
+        "label": "う・つ・る (I)",
+        "form": "買って・待って・取って"
+      },
+      {
+        "label": "む・ぶ・ぬ",
+        "form": "読んで・遊んで・死んで"
+      },
+      {
+        "label": "ぐ・す",
+        "form": "泳いで・話して"
+      },
+      {
+        "label": "行く",
+        "form": "行って"
+      }
+    ]
+  },
+  {
+    "key": "request",
+    "pattern": "Vてください",
+    "groupKey": "request",
+    "meaning": "Hãy làm",
+    "explanation": "Dùng để hướng dẫn hoặc yêu cầu trực tiếp. Với người trên nên chọn cách nhờ mềm hơn.",
+    "jlpt": "N5",
+    "categories": [
+      "yêu cầu"
+    ],
+    "formations": [
+      "Vてください"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te kudasai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "ここに書いてください。",
+        "hiragana": "ここにかいてください。",
+        "vi": "Xin hãy viết vào đây."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "teiru.now",
+    "pattern": "Vている",
+    "groupKey": "teiru",
+    "meaning": "Đang làm",
+    "explanation": "Kết hợp với hoạt động có diễn tiến tại thời điểm quan sát.",
+    "jlpt": "N5",
+    "categories": [
+      "tiếp diễn"
+    ],
+    "formations": [
+      "Vている"
+    ],
+    "aliases": [
+      "ている",
+      "ています"
+    ],
+    "keywords": [],
+    "romaji": "te iru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今、絵を描いています。",
+        "hiragana": "いま、えをかいています。",
+        "vi": "Tôi đang vẽ tranh."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "allow",
+    "pattern": "Vてもいい",
+    "groupKey": "allow",
+    "meaning": "Được phép",
+    "explanation": "Thêm か để hỏi xin phép trước khi hành động.",
+    "jlpt": "N5",
+    "categories": [
+      "cho phép"
+    ],
+    "formations": [
+      "Vてもいい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te mo ii",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "ここに座ってもいいですか。",
+        "hiragana": "ここにすわってもいいですか。",
+        "vi": "Tôi ngồi đây được không?"
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "forbid",
+    "pattern": "Vてはいけない",
+    "groupKey": "forbid",
+    "meaning": "Không được",
+    "explanation": "Nêu điều bị cấm theo quy tắc. Không dùng như một lời xin phép.",
+    "jlpt": "N5",
+    "categories": [
+      "cấm"
+    ],
+    "formations": [
+      "Vてはいけない"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te wa ikenai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "ここで走ってはいけません。",
+        "hiragana": "ここではしってはいけません。",
+        "vi": "Không được chạy ở đây."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "teiru.state",
+    "pattern": "Vている",
+    "groupKey": "teiru",
+    "meaning": "Trạng thái kết quả",
+    "explanation": "Với động từ chỉ thay đổi, diễn tả trạng thái còn lại sau thay đổi ấy.",
+    "jlpt": "N5",
+    "categories": [
+      "trạng thái"
+    ],
+    "formations": [
+      "Vている"
+    ],
+    "aliases": [
+      "ています"
+    ],
+    "keywords": [],
+    "romaji": "te iru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "窓が開いています。",
+        "hiragana": "まどがあいています。",
+        "vi": "Cửa sổ đang mở."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [
+      "tearu",
+      "teoku"
+    ],
+    "rows": []
+  },
+  {
+    "key": "after.te",
+    "pattern": "Vてから",
+    "groupKey": "after",
+    "meaning": "Sau khi làm",
+    "explanation": "Nhấn mạnh việc đầu tiên phải xong trước khi bắt đầu việc sau.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vてから"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te kara",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "歯を磨いてから寝ます。",
+        "hiragana": "はをみがいてからねます。",
+        "vi": "Tôi đánh răng rồi ngủ."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [
+      "after.ta"
+    ],
+    "rows": []
+  },
+  {
+    "key": "chain",
+    "pattern": "Aくて／Aで",
+    "groupKey": "chain",
+    "meaning": "Nối đặc điểm",
+    "explanation": "Đổi い cuối thành くて, dùng で sau tính từ な hoặc danh từ.",
+    "jlpt": "N5",
+    "categories": [
+      "liên kết"
+    ],
+    "formations": [
+      "Aくて／Aで"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kute",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この部屋は広くて明るいです。",
+        "hiragana": "このへやはひろくてあかるいです。",
+        "vi": "Phòng này rộng và sáng."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "nai",
+    "pattern": "Vない",
+    "groupKey": "nai",
+    "meaning": "Thể phủ định",
+    "explanation": "Nhóm I chuyển âm cuối sang hàng a, う thành わ. Nhóm II bỏ る. Riêng ある thành ない.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "Vない"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今日は出かけない。",
+        "hiragana": "きょうはでかけない。",
+        "vi": "Hôm nay tôi không ra ngoài."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書かない"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べない"
+      },
+      {
+        "label": "III する",
+        "form": "しない"
+      },
+      {
+        "label": "III 来る",
+        "form": "来ない"
+      }
+    ]
+  },
+  {
+    "key": "must",
+    "pattern": "Vなければなりません",
+    "groupKey": "must",
+    "meaning": "Phải làm",
+    "explanation": "Thay ない của thể phủ định bằng なければなりません để nêu nghĩa vụ. Dạng thường là なければならない.",
+    "jlpt": "N5",
+    "categories": [
+      "bắt buộc"
+    ],
+    "formations": [
+      "Vなければなりません"
+    ],
+    "aliases": [
+      "なければならない",
+      "なければなりません",
+      "nakereba naranai",
+      "なければ",
+      "nakereba"
+    ],
+    "keywords": [
+      "nghĩa vụ",
+      "phải làm"
+    ],
+    "romaji": "nakereba narimasen",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "薬を飲まなければなりません。",
+        "hiragana": "くすりをのまなければなりません。",
+        "vi": "Tôi phải uống thuốc."
+      }
+    ],
+    "requires": [
+      "nai"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "optional",
+    "pattern": "Vなくてもいい",
+    "groupKey": "optional",
+    "meaning": "Không cần làm",
+    "explanation": "Bỏ ない rồi thêm なくてもいい để miễn nghĩa vụ, người nghe vẫn có thể làm.",
+    "jlpt": "N5",
+    "categories": [
+      "cho phép"
+    ],
+    "formations": [
+      "Vなくてもいい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nakute mo ii",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "明日は来なくてもいいです。",
+        "hiragana": "あしたはこなくてもいいです。",
+        "vi": "Ngày mai bạn không cần đến."
+      }
+    ],
+    "requires": [
+      "nai"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "dont",
+    "pattern": "Vないでください",
+    "groupKey": "dont",
+    "meaning": "Xin đừng",
+    "explanation": "Dùng thể phủ định kèm でください để yêu cầu tránh một hành động.",
+    "jlpt": "N5",
+    "categories": [
+      "yêu cầu"
+    ],
+    "formations": [
+      "Vないでください"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nai de kudasai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "写真を撮らないでください。",
+        "hiragana": "しゃしんをとらないでください。",
+        "vi": "Xin đừng chụp ảnh."
+      }
+    ],
+    "requires": [
+      "nai"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "dictionary",
+    "pattern": "V辞書形",
+    "groupKey": "dictionary",
+    "meaning": "Thể từ điển",
+    "explanation": "Dạng tra từ của động từ cũng là dạng thường khẳng định phi quá khứ.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "V辞書形"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "jishokei",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "明日、山に登る。",
+        "hiragana": "あした、やまにのぼる。",
+        "vi": "Mai tôi sẽ leo núi."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書く"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べる"
+      },
+      {
+        "label": "III する",
+        "form": "する"
+      },
+      {
+        "label": "III 来る",
+        "form": "来る"
+      }
+    ]
+  },
+  {
+    "key": "can",
+    "pattern": "Vることができる",
+    "groupKey": "can",
+    "meaning": "Có thể làm",
+    "explanation": "Danh từ hóa hành động bằng こと để nói về kỹ năng hoặc khả năng do hoàn cảnh.",
+    "jlpt": "N5",
+    "categories": [
+      "khả năng"
+    ],
+    "formations": [
+      "Vることができる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "koto ga dekiru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "ここで本を読むことができます。",
+        "hiragana": "ここでほんをよむことができます。",
+        "vi": "Có thể đọc sách tại đây."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "before",
+    "pattern": "Vる前に",
+    "groupKey": "before",
+    "meaning": "Trước khi",
+    "explanation": "Dùng thể từ điển trước 前に kể cả khi câu chính ở quá khứ.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vる前に"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mae ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "寝る前に本を読みました。",
+        "hiragana": "ねるまえにほんをよみました。",
+        "vi": "Tôi đã đọc sách trước khi ngủ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "ta",
+    "pattern": "Vた",
+    "groupKey": "ta",
+    "meaning": "Thể た",
+    "explanation": "Chia như て rồi thay て bằng た, で bằng だ. Dùng cho hành động đã xảy ra.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "Vた"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ta",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "昨日、友達に会った。",
+        "hiragana": "きのう、ともだちにあった。",
+        "vi": "Hôm qua tôi gặp bạn."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書いた"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べた"
+      },
+      {
+        "label": "III する",
+        "form": "した"
+      },
+      {
+        "label": "III 来る",
+        "form": "来た"
+      }
+    ]
+  },
+  {
+    "key": "experience",
+    "pattern": "Vたことがある",
+    "groupKey": "experience",
+    "meaning": "Đã từng",
+    "explanation": "Nói về kinh nghiệm tính đến hiện tại. Một sự kiện có thời điểm cụ thể thường dùng quá khứ đơn.",
+    "jlpt": "N5",
+    "categories": [
+      "kinh nghiệm"
+    ],
+    "formations": [
+      "Vたことがある"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ta koto ga aru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "馬に乗ったことがあります。",
+        "hiragana": "うまにのったことがあります。",
+        "vi": "Tôi từng cưỡi ngựa."
+      }
+    ],
+    "requires": [
+      "ta"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tari",
+    "pattern": "VたりVたりする",
+    "groupKey": "tari",
+    "meaning": "Lúc thì… lúc thì…",
+    "explanation": "Nêu vài hoạt động tiêu biểu. Thời của câu do する cuối câu quyết định.",
+    "jlpt": "N5",
+    "categories": [
+      "liệt kê"
+    ],
+    "formations": [
+      "VたりVたりする"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "tari",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "休日は泳いだり走ったりします。",
+        "hiragana": "きゅうじつはおよいだりはしったりします。",
+        "vi": "Ngày nghỉ tôi bơi, chạy và làm vài việc khác."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "plain",
+    "pattern": "普通形",
+    "groupKey": "plain",
+    "meaning": "Thể thông thường",
+    "explanation": "Dùng với người thân hoặc trong mệnh đề lồng. Danh từ và tính từ な khẳng định hiện tại thường kết thúc bằng だ.",
+    "jlpt": "N5",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "普通形"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "futsuukei",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "明日は休みだ。",
+        "hiragana": "あしたはやすみだ。",
+        "vi": "Ngày mai được nghỉ."
+      }
+    ],
+    "requires": [
+      "ta",
+      "nai"
+    ],
+    "related": [],
+    "rows": [
+      {
+        "label": "Hiện tại",
+        "form": "読む"
+      },
+      {
+        "label": "Phủ định",
+        "form": "読まない"
+      },
+      {
+        "label": "Quá khứ",
+        "form": "読んだ"
+      },
+      {
+        "label": "Quá khứ phủ định",
+        "form": "読まなかった"
+      }
+    ]
+  },
+  {
+    "key": "think",
+    "pattern": "普通形と思う",
+    "groupKey": "think",
+    "meaning": "Tôi nghĩ",
+    "explanation": "Đặt nhận định ở thể thường trước と. Với danh từ khẳng định hiện tại giữ だ.",
+    "jlpt": "N5",
+    "categories": [
+      "ý kiến"
+    ],
+    "formations": [
+      "普通形と思う"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "to omou",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "明日は晴れると思います。",
+        "hiragana": "あしたははれるとおもいます。",
+        "vi": "Tôi nghĩ ngày mai trời sẽ nắng."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "say",
+    "pattern": "Sと言う",
+    "groupKey": "say",
+    "meaning": "Nói rằng",
+    "explanation": "Dùng と để đánh dấu lời trích trực tiếp hoặc nội dung thuật lại.",
+    "jlpt": "N5",
+    "categories": [
+      "truyền đạt"
+    ],
+    "formations": [
+      "Sと言う"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "to iu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "父は明日帰ると言いました。",
+        "hiragana": "ちちはあしたかえるといいました。",
+        "vi": "Bố nói mai sẽ về."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "relative",
+    "pattern": "V普通形＋N",
+    "groupKey": "relative",
+    "meaning": "Mệnh đề bổ nghĩa",
+    "explanation": "Đặt mệnh đề ngay trước danh từ được mô tả. Không chèn の sau động từ.",
+    "jlpt": "N5",
+    "categories": [
+      "bổ nghĩa"
+    ],
+    "formations": [
+      "V普通形＋N"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "rentai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "これは姉が作った皿です。",
+        "hiragana": "これはあねがつくったさらです。",
+        "vi": "Đây là chiếc đĩa chị tôi làm."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "toki",
+    "pattern": "Vる／Vたとき",
+    "groupKey": "toki",
+    "meaning": "Khi",
+    "explanation": "Chọn dạng từ điển nếu hành động chưa hoàn tất ở mốc xét, dạng た nếu đã xong.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vる／Vたとき"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "toki",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "家に着いたとき、電話が鳴りました。",
+        "hiragana": "いえについたとき、でんわがなりました。",
+        "vi": "Khi tôi về đến nhà thì điện thoại reo."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "condition.to",
+    "pattern": "Vると",
+    "groupKey": "condition",
+    "meaning": "Hễ… thì…",
+    "explanation": "Nêu hệ quả ổn định hoặc tự nhiên. Tránh dùng lời mời làm vế kết quả.",
+    "jlpt": "N5",
+    "categories": [
+      "thể điều kiện"
+    ],
+    "formations": [
+      "Vると"
+    ],
+    "aliases": [
+      "と"
+    ],
+    "keywords": [],
+    "romaji": "to",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "春になると花が咲きます。",
+        "hiragana": "はるになるとはながさきます。",
+        "vi": "Cứ sang xuân là hoa nở."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "condition.ba",
+      "condition.tara",
+      "condition.nara"
+    ],
+    "rows": []
+  },
+  {
+    "key": "kureru",
+    "pattern": "人がNをくれる",
+    "groupKey": "kureru",
+    "meaning": "Cho mình",
+    "explanation": "Chủ thể là người cho, người nhận là mình hoặc người phía mình.",
+    "jlpt": "N5",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "人がNをくれる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kureru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "友達が地図をくれました。",
+        "hiragana": "ともだちがちずをくれました。",
+        "vi": "Bạn đã cho tôi bản đồ."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "ageru",
+      "morau"
+    ],
+    "rows": []
+  },
+  {
+    "key": "favor",
+    "pattern": "Vてくれる",
+    "groupKey": "favor",
+    "meaning": "Làm giúp mình",
+    "explanation": "Nhìn hành động từ phía người hưởng lợi và thường hàm ý biết ơn.",
+    "jlpt": "N5",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "Vてくれる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te kureru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "兄が荷物を運んでくれました。",
+        "hiragana": "あにがにもつをはこんでくれました。",
+        "vi": "Anh đã mang đồ giúp tôi."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "condition.tara",
+    "pattern": "Vたら",
+    "groupKey": "condition",
+    "meaning": "Nếu",
+    "explanation": "Thêm ら sau dạng quá khứ để đặt giả thiết. Có thể dùng lời mời ở vế sau.",
+    "jlpt": "N5",
+    "categories": [
+      "thể điều kiện"
+    ],
+    "formations": [
+      "Vたら"
+    ],
+    "aliases": [
+      "たら"
+    ],
+    "keywords": [],
+    "romaji": "tara",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "時間があったら、遊びに来てください。",
+        "hiragana": "じかんがあったら、あそびにきてください。",
+        "vi": "Nếu rảnh hãy đến chơi."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "condition.to",
+      "condition.ba",
+      "condition.nara"
+    ],
+    "rows": []
+  },
+  {
+    "key": "tara.time",
+    "pattern": "Vたら",
+    "groupKey": "condition",
+    "meaning": "Một khi đã",
+    "explanation": "Dùng cho việc sẽ làm sau khi một mốc trong tương lai hoàn tất.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vたら"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "tara",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "駅に着いたら電話します。",
+        "hiragana": "えきについたらでんわします。",
+        "vi": "Đến ga rồi tôi sẽ gọi."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "temo",
+    "pattern": "Vても",
+    "groupKey": "temo",
+    "meaning": "Dù cho",
+    "explanation": "Cho biết kết quả vẫn không đổi ngay cả khi điều kiện bất lợi xảy ra.",
+    "jlpt": "N5",
+    "categories": [
+      "nhượng bộ"
+    ],
+    "formations": [
+      "Vても"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te mo",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "雨が降っても行きます。",
+        "hiragana": "あめがふってもいきます。",
+        "vi": "Dù mưa tôi vẫn đi."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "explain",
+    "pattern": "～んです",
+    "groupKey": "explain",
+    "meaning": "Giải thích bối cảnh",
+    "explanation": "Dùng khi có hoàn cảnh cần giải thích. Với danh từ và tính từ な hiện tại khẳng định dùng なんです.",
+    "jlpt": "N4",
+    "categories": [
+      "giải thích"
+    ],
+    "formations": [
+      "～んです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "n desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今日は用事があるんです。",
+        "hiragana": "きょうはようじがあるんです。",
+        "vi": "Hôm nay tôi có việc ấy mà."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "advice.ask",
+    "pattern": "Vたらいいですか",
+    "groupKey": "advice",
+    "meaning": "Nên làm thế nào",
+    "explanation": "Đặt từ hỏi trước động từ để xin chỉ dẫn về hành động thích hợp.",
+    "jlpt": "N4",
+    "categories": [
+      "lời khuyên"
+    ],
+    "formations": [
+      "Vたらいいですか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "tara ii desu ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "どこで切符を買ったらいいですか。",
+        "hiragana": "どこできっぷをかったらいいですか。",
+        "vi": "Tôi nên mua vé ở đâu?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "potential",
+    "pattern": "V可能形",
+    "groupKey": "potential",
+    "meaning": "Thể khả năng",
+    "explanation": "Nhóm I đổi sang hàng e rồi thêm る. Nhóm II bỏ る thêm られる. する thành できる.",
+    "jlpt": "N4",
+    "categories": [
+      "khả năng",
+      "chia thể"
+    ],
+    "formations": [
+      "V可能形"
+    ],
+    "aliases": [
+      "可能形",
+      "かのうけい",
+      "話せる"
+    ],
+    "keywords": [],
+    "romaji": "kanoukei",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "妹は漢字が読めます。",
+        "hiragana": "いもうとはかんじがよめます。",
+        "vi": "Em gái tôi đọc được chữ Hán."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書ける"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べられる"
+      },
+      {
+        "label": "III する",
+        "form": "できる"
+      },
+      {
+        "label": "III 来る",
+        "form": "来られる"
+      }
+    ]
+  },
+  {
+    "key": "visible",
+    "pattern": "Nが見える",
+    "groupKey": "visible",
+    "meaning": "Nhìn thấy",
+    "explanation": "Miêu tả vật tự hiện ra trong tầm mắt, khác với có cơ hội xem 見られる.",
+    "jlpt": "N4",
+    "categories": [
+      "khả năng"
+    ],
+    "formations": [
+      "Nが見える"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mieru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "窓から海が見えます。",
+        "hiragana": "まどからうみがみえます。",
+        "vi": "Từ cửa sổ nhìn thấy biển."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "shika",
+    "pattern": "Nしか～ない",
+    "groupKey": "shika",
+    "meaning": "Chỉ có",
+    "explanation": "Đi cùng phủ định để nhấn mạnh giới hạn, thường gợi cảm giác ít.",
+    "jlpt": "N4",
+    "categories": [
+      "giới hạn"
+    ],
+    "formations": [
+      "Nしか～ない"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "shika nai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "百円しかありません。",
+        "hiragana": "ひゃくえんしかありません。",
+        "vi": "Tôi chỉ có một trăm yên."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "dake"
+    ],
+    "rows": []
+  },
+  {
+    "key": "nagara",
+    "pattern": "Vます bỏ ます＋ながら",
+    "groupKey": "nagara",
+    "meaning": "Vừa làm vừa…",
+    "explanation": "Hai hành động cùng chủ thể diễn ra đồng thời. Việc chính đặt sau.",
+    "jlpt": "N4",
+    "categories": [
+      "đồng thời"
+    ],
+    "formations": [
+      "Vます bỏ ます＋ながら"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nagara",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "歌いながら料理します。",
+        "hiragana": "うたいながらりょうりします。",
+        "vi": "Tôi vừa hát vừa nấu ăn."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "teiru.habit",
+    "pattern": "Vている",
+    "groupKey": "teiru",
+    "meaning": "Thói quen",
+    "explanation": "Khi có từ chỉ tần suất, ている có thể diễn tả việc đều đặn trong một giai đoạn.",
+    "jlpt": "N4",
+    "categories": [
+      "thói quen"
+    ],
+    "formations": [
+      "Vている"
+    ],
+    "aliases": [
+      "ています"
+    ],
+    "keywords": [],
+    "romaji": "te iru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "毎朝、公園を走っています。",
+        "hiragana": "まいあさ、こうえんをはしっています。",
+        "vi": "Sáng nào tôi cũng chạy trong công viên."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "shi",
+    "pattern": "普通形し",
+    "groupKey": "shi",
+    "meaning": "Hơn nữa, lại còn",
+    "explanation": "Liệt kê lý do hoặc đặc điểm. Có thể ngầm để lại các lý do khác.",
+    "jlpt": "N4",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "普通形し"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "shi",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この店は安いし、おいしいです。",
+        "hiragana": "このみせはやすいし、おいしいです。",
+        "vi": "Quán này vừa rẻ vừa ngon."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "shimau.regret",
+    "pattern": "Vてしまう",
+    "groupKey": "shimau",
+    "meaning": "Lỡ làm",
+    "explanation": "Đặt sau sự việc ngoài mong muốn để bộc lộ tiếc nuối.",
+    "jlpt": "N4",
+    "categories": [
+      "tiếc nuối"
+    ],
+    "formations": [
+      "Vてしまう"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te shimau",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "鍵をなくしてしまいました。",
+        "hiragana": "かぎをなくしてしまいました。",
+        "vi": "Tôi lỡ làm mất chìa khóa rồi."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "shimau.finish",
+    "pattern": "Vてしまう",
+    "groupKey": "shimau",
+    "meaning": "Làm xong hết",
+    "explanation": "Nhấn mạnh hoàn tất trọn vẹn công việc, không nhất thiết có ý tiếc nuối.",
+    "jlpt": "N4",
+    "categories": [
+      "hoàn tất"
+    ],
+    "formations": [
+      "Vてしまう"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te shimau",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今日中に全部読んでしまいます。",
+        "hiragana": "きょうじゅうにぜんぶよんでしまいます。",
+        "vi": "Tôi sẽ đọc hết trong hôm nay."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tearu",
+    "pattern": "Vてある",
+    "groupKey": "tearu",
+    "meaning": "Trạng thái do ai tạo sẵn",
+    "explanation": "Thường dùng ngoại động từ để nói kết quả còn thấy được của hành động có chủ ý.",
+    "jlpt": "N4",
+    "categories": [
+      "trạng thái"
+    ],
+    "formations": [
+      "Vてある"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te aru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "机に資料が置いてあります。",
+        "hiragana": "つくえにしりょうがおいてあります。",
+        "vi": "Tài liệu đã được đặt sẵn trên bàn."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [
+      "teiru.state",
+      "teoku"
+    ],
+    "rows": []
+  },
+  {
+    "key": "teoku",
+    "pattern": "Vておく",
+    "groupKey": "teoku",
+    "meaning": "Làm trước",
+    "explanation": "Nhấn mạnh chủ thể làm việc cần thiết để chuẩn bị cho lúc sau.",
+    "jlpt": "N4",
+    "categories": [
+      "chuẩn bị"
+    ],
+    "formations": [
+      "Vておく"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te oku",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "旅行の前に切符を買っておきます。",
+        "hiragana": "りょこうのまえにきっぷをかっておきます。",
+        "vi": "Tôi sẽ mua vé trước chuyến đi."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [
+      "teiru.state",
+      "tearu"
+    ],
+    "rows": []
+  },
+  {
+    "key": "volition",
+    "pattern": "V意向形",
+    "groupKey": "volition",
+    "meaning": "Thể ý chí",
+    "explanation": "Nhóm I chuyển sang hàng o rồi thêm う. Nhóm II bỏ る thêm よう. Có thể dùng rủ bạn bè.",
+    "jlpt": "N4",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "V意向形"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ikoukei",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "一緒に帰ろう。",
+        "hiragana": "いっしょにかえろう。",
+        "vi": "Cùng về nhé."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書こう"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べよう"
+      },
+      {
+        "label": "III する",
+        "form": "しよう"
+      },
+      {
+        "label": "III 来る",
+        "form": "来よう"
+      }
+    ]
+  },
+  {
+    "key": "plan",
+    "pattern": "Vる／Vないつもりです",
+    "groupKey": "plan",
+    "meaning": "Định làm",
+    "explanation": "Dùng cho dự định đã hình thành. Đặt phủ định trước つもり nếu định không làm.",
+    "jlpt": "N4",
+    "categories": [
+      "dự định"
+    ],
+    "formations": [
+      "Vる／Vないつもりです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "tsumori",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "来年引っ越すつもりです。",
+        "hiragana": "らいねんひっこすつもりです。",
+        "vi": "Tôi định chuyển nhà năm sau."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "advice",
+    "pattern": "Vたほうがいい",
+    "groupKey": "advice",
+    "meaning": "Nên làm",
+    "explanation": "Khuyên chọn một hành động. Khi khuyên tránh làm dùng Vないほうがいい.",
+    "jlpt": "N4",
+    "categories": [
+      "lời khuyên"
+    ],
+    "formations": [
+      "Vたほうがいい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ta hou ga ii",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "早く寝たほうがいいですよ。",
+        "hiragana": "はやくねたほうがいいですよ。",
+        "vi": "Bạn nên đi ngủ sớm đấy."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "darou",
+    "pattern": "～でしょう",
+    "groupKey": "darou",
+    "meaning": "Có lẽ",
+    "explanation": "Đưa ra dự đoán lịch sự, thường hạ giọng ở cuối khi thông báo.",
+    "jlpt": "N4",
+    "categories": [
+      "phỏng đoán"
+    ],
+    "formations": [
+      "～でしょう"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "deshou",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "午後は雪になるでしょう。",
+        "hiragana": "ごごはゆきになるでしょう。",
+        "vi": "Chiều nay có lẽ sẽ có tuyết."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "kamo",
+    "pattern": "～かもしれない",
+    "groupKey": "kamo",
+    "meaning": "Có thể là",
+    "explanation": "Nêu một khả năng còn chưa chắc. Bỏ だ sau danh từ khẳng định hiện tại.",
+    "jlpt": "N4",
+    "categories": [
+      "phỏng đoán"
+    ],
+    "formations": [
+      "～かもしれない"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kamo shirenai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "電車が遅れるかもしれません。",
+        "hiragana": "でんしゃがおくれるかもしれません。",
+        "vi": "Tàu có thể đến muộn."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "command",
+    "pattern": "V命令形",
+    "groupKey": "command",
+    "meaning": "Thể mệnh lệnh",
+    "explanation": "Dạng mạnh, phù hợp khi cảnh báo khẩn cấp. Nhóm I đổi sang hàng e, nhóm II thay る bằng ろ.",
+    "jlpt": "N4",
+    "categories": [
+      "chia thể"
+    ],
+    "formations": [
+      "V命令形"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "meireikei",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "早く逃げろ！",
+        "hiragana": "はやくにげろ！",
+        "vi": "Mau chạy đi!"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書け"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べろ"
+      },
+      {
+        "label": "III する",
+        "form": "しろ"
+      },
+      {
+        "label": "III 来る",
+        "form": "来い"
+      }
+    ]
+  },
+  {
+    "key": "prohibit",
+    "pattern": "Vるな",
+    "groupKey": "prohibit",
+    "meaning": "Cấm chỉ",
+    "explanation": "Thêm な sau thể từ điển để ra lệnh cấm trực tiếp. Tránh dùng khi cần lịch sự.",
+    "jlpt": "N4",
+    "categories": [
+      "cấm",
+      "chia thể"
+    ],
+    "formations": [
+      "Vるな"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kinshikei",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "ここに入るな。",
+        "hiragana": "ここにはいるな。",
+        "vi": "Cấm vào đây."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書くな"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べるな"
+      },
+      {
+        "label": "III する",
+        "form": "するな"
+      },
+      {
+        "label": "III 来る",
+        "form": "来るな"
+      }
+    ]
+  },
+  {
+    "key": "toori",
+    "pattern": "Vたとおりに",
+    "groupKey": "toori",
+    "meaning": "Đúng như",
+    "explanation": "Lấy việc đã nghe hoặc thấy làm mẫu cho hành động sau. Danh từ dùng のとおりに.",
+    "jlpt": "N4",
+    "categories": [
+      "cách thức"
+    ],
+    "formations": [
+      "Vたとおりに"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "toori ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "習ったとおりに書きました。",
+        "hiragana": "ならったとおりにかきました。",
+        "vi": "Tôi viết đúng như đã học."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "after.ta",
+    "pattern": "Vたあとで",
+    "groupKey": "after",
+    "meaning": "Sau khi",
+    "explanation": "Đặt việc đã hoàn tất trước あとで để xác lập thứ tự, không đòi hỏi hai việc liền nhau.",
+    "jlpt": "N4",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vたあとで"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ta ato de",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "夕食を食べたあとで散歩します。",
+        "hiragana": "ゆうしょくをたべたあとでさんぽします。",
+        "vi": "Tôi đi dạo sau khi ăn tối."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "after.te"
+    ],
+    "rows": []
+  },
+  {
+    "key": "condition.ba",
+    "pattern": "Vば",
+    "groupKey": "condition",
+    "meaning": "Nếu như",
+    "explanation": "Nhóm I chuyển sang hàng e thêm ば, nhóm II thay る bằng れば. Hợp khi nêu điều kiện cần cho kết quả.",
+    "jlpt": "N4",
+    "categories": [
+      "thể điều kiện",
+      "chia thể"
+    ],
+    "formations": [
+      "Vば"
+    ],
+    "aliases": [
+      "ば"
+    ],
+    "keywords": [],
+    "romaji": "ba",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "急げば間に合います。",
+        "hiragana": "いそげばまにあいます。",
+        "vi": "Nếu nhanh thì sẽ kịp."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "condition.to",
+      "condition.tara",
+      "condition.nara"
+    ],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書けば"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べれば"
+      },
+      {
+        "label": "III する",
+        "form": "すれば"
+      },
+      {
+        "label": "III 来る",
+        "form": "来れば"
+      }
+    ]
+  },
+  {
+    "key": "condition.nara",
+    "pattern": "Nなら",
+    "groupKey": "condition",
+    "meaning": "Nếu là",
+    "explanation": "Tiếp nhận một giả thiết hoặc chủ đề vừa được nhắc rồi đưa ra lời khuyên.",
+    "jlpt": "N4",
+    "categories": [
+      "thể điều kiện"
+    ],
+    "formations": [
+      "Nなら"
+    ],
+    "aliases": [
+      "なら"
+    ],
+    "keywords": [],
+    "romaji": "nara",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "温泉なら箱根がおすすめです。",
+        "hiragana": "おんせんならはこねがおすすめです。",
+        "vi": "Nếu là suối nước nóng thì tôi gợi ý Hakone."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "condition.to",
+      "condition.ba",
+      "condition.tara"
+    ],
+    "rows": []
+  },
+  {
+    "key": "you.goal",
+    "pattern": "Vる／Vないように",
+    "groupKey": "you",
+    "meaning": "Để có thể",
+    "explanation": "Đặt trạng thái mong đạt hoặc tránh trước ように. Thường dùng thể khả năng hoặc phủ định.",
+    "jlpt": "N4",
+    "categories": [
+      "mục đích"
+    ],
+    "formations": [
+      "Vる／Vないように"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "you ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "忘れないようにメモします。",
+        "hiragana": "わすれないようにめもします。",
+        "vi": "Tôi ghi chú để khỏi quên."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "tame"
+    ],
+    "rows": []
+  },
+  {
+    "key": "you.change",
+    "pattern": "Vようになる",
+    "groupKey": "you",
+    "meaning": "Trở nên, đã có thể",
+    "explanation": "Đặt động từ khả năng trước ようになる để nói về năng lực mới. Cũng dùng cho thay đổi thói quen.",
+    "jlpt": "N4",
+    "categories": [
+      "thay đổi",
+      "khả năng"
+    ],
+    "formations": [
+      "Vようになる"
+    ],
+    "aliases": [
+      "ようになる",
+      "ようになりました",
+      "yō ni naru"
+    ],
+    "keywords": [],
+    "romaji": "you ni naru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "一人で泳げるようになりました。",
+        "hiragana": "ひとりでおよげるようになりました。",
+        "vi": "Tôi đã có thể tự bơi."
+      }
+    ],
+    "requires": [
+      "potential"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "you.effort",
+    "pattern": "Vようにする",
+    "groupKey": "you",
+    "meaning": "Cố gắng duy trì",
+    "explanation": "Biểu thị chủ ý tạo thói quen. Dạng しています nhấn mạnh nỗ lực đều đặn.",
+    "jlpt": "N4",
+    "categories": [
+      "thói quen"
+    ],
+    "formations": [
+      "Vようにする"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "you ni suru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "毎日歩くようにしています。",
+        "hiragana": "まいにちあるくようにしています。",
+        "vi": "Tôi cố gắng đi bộ mỗi ngày."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "passive",
+    "pattern": "V受身形",
+    "groupKey": "passive",
+    "meaning": "Thể bị động",
+    "explanation": "Đưa người chịu tác động lên làm chủ đề, tác nhân thường đi với に. Nhóm I dùng hàng a và れる.",
+    "jlpt": "N4",
+    "categories": [
+      "bị động",
+      "chia thể"
+    ],
+    "formations": [
+      "V受身形"
+    ],
+    "aliases": [
+      "受身",
+      "うけみ"
+    ],
+    "keywords": [],
+    "romaji": "ukemi",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "私は先生に褒められました。",
+        "hiragana": "わたしはせんせいにほめられました。",
+        "vi": "Tôi được thầy khen."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書かれる"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べられる"
+      },
+      {
+        "label": "III する",
+        "form": "される"
+      },
+      {
+        "label": "III 来る",
+        "form": "来られる"
+      }
+    ]
+  },
+  {
+    "key": "nominal",
+    "pattern": "Vるのは",
+    "groupKey": "nominal",
+    "meaning": "Danh từ hóa việc làm",
+    "explanation": "Biến mệnh đề thành chủ đề để đánh giá. Có thể đổi は thành が theo vị ngữ.",
+    "jlpt": "N4",
+    "categories": [
+      "danh từ hóa"
+    ],
+    "formations": [
+      "Vるのは"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "no wa",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "朝早く起きるのは大変です。",
+        "hiragana": "あさはやくおきるのはたいへんです。",
+        "vi": "Dậy sớm thật vất vả."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "forget",
+    "pattern": "Vるのを忘れる",
+    "groupKey": "forget",
+    "meaning": "Quên làm",
+    "explanation": "Dùng の để biến hành động dự định làm thành tân ngữ của 忘れる.",
+    "jlpt": "N4",
+    "categories": [
+      "danh từ hóa"
+    ],
+    "formations": [
+      "Vるのを忘れる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "no wo wasureru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "窓を閉めるのを忘れました。",
+        "hiragana": "まどをしめるのをわすれました。",
+        "vi": "Tôi quên đóng cửa sổ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "node",
+    "pattern": "～ので",
+    "groupKey": "node",
+    "meaning": "Vì, do",
+    "explanation": "Trình bày lý do như hoàn cảnh nền. Dùng なので sau danh từ hoặc tính từ な khẳng định hiện tại.",
+    "jlpt": "N4",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "～ので"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "node",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "雨が強いので、家にいます。",
+        "hiragana": "あめがつよいので、いえにいます。",
+        "vi": "Vì mưa to nên tôi ở nhà."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "kara"
+    ],
+    "rows": []
+  },
+  {
+    "key": "cause.te",
+    "pattern": "Vて／Aくて",
+    "groupKey": "cause",
+    "meaning": "Vì… nên…",
+    "explanation": "Nối nguyên nhân với cảm xúc hoặc kết quả tự nhiên, tránh lời ra lệnh ở vế sau.",
+    "jlpt": "N4",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "Vて／Aくて"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "友達に会えてうれしいです。",
+        "hiragana": "ともだちにあえてうれしいです。",
+        "vi": "Tôi vui vì gặp được bạn."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "whether",
+    "pattern": "～かどうか",
+    "groupKey": "whether",
+    "meaning": "Có… hay không",
+    "explanation": "Lồng câu hỏi có hoặc không vào câu lớn. Nếu đã có từ hỏi thì thường chỉ dùng か.",
+    "jlpt": "N4",
+    "categories": [
+      "câu hỏi"
+    ],
+    "formations": [
+      "～かどうか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ka dou ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "店が開いているかどうか調べます。",
+        "hiragana": "みせがあいているかどうかしらべます。",
+        "vi": "Tôi sẽ kiểm tra cửa hàng có mở không."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "try",
+    "pattern": "Vてみる",
+    "groupKey": "try",
+    "meaning": "Thử làm",
+    "explanation": "Thực hiện để xem kết quả hoặc trải nghiệm thực tế.",
+    "jlpt": "N4",
+    "categories": [
+      "trải nghiệm"
+    ],
+    "formations": [
+      "Vてみる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te miru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この靴を履いてみます。",
+        "hiragana": "このくつをはいてみます。",
+        "vi": "Tôi sẽ đi thử đôi giày này."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "receive",
+    "pattern": "Vていただく",
+    "groupKey": "receive",
+    "meaning": "Được người trên làm giúp",
+    "explanation": "Hạ mình khi nói về việc mình nhận được sự giúp đỡ từ người cần kính trọng.",
+    "jlpt": "N4",
+    "categories": [
+      "khiêm nhường ngữ",
+      "cho nhận"
+    ],
+    "formations": [
+      "Vていただく"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te itadaku",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "先生に作文を見ていただきました。",
+        "hiragana": "せんせいにさくぶんをみていただきました。",
+        "vi": "Tôi được thầy xem giúp bài văn."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "give",
+    "pattern": "Vてくださる",
+    "groupKey": "give",
+    "meaning": "Người trên làm cho",
+    "explanation": "Đặt người đáng kính làm chủ ngữ, tôn hành động họ làm cho mình.",
+    "jlpt": "N4",
+    "categories": [
+      "kính ngữ",
+      "cho nhận"
+    ],
+    "formations": [
+      "Vてくださる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te kudasaru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "先生が本を貸してくださいました。",
+        "hiragana": "せんせいがほんをかしてくださいました。",
+        "vi": "Thầy đã cho tôi mượn sách."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tame",
+    "pattern": "Vるために",
+    "groupKey": "tame",
+    "meaning": "Để làm",
+    "explanation": "Dùng cho mục tiêu có chủ ý mà chủ thể cố đạt. Danh từ nối bằng のために.",
+    "jlpt": "N4",
+    "categories": [
+      "mục đích"
+    ],
+    "formations": [
+      "Vるために"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "tame ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "家を買うために貯金しています。",
+        "hiragana": "いえをかうためにちょきんしています。",
+        "vi": "Tôi đang tiết kiệm để mua nhà."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "you.goal"
+    ],
+    "rows": []
+  },
+  {
+    "key": "noni.use",
+    "pattern": "Vるのに",
+    "groupKey": "noni",
+    "meaning": "Dùng vào việc",
+    "explanation": "Đánh giá công dụng hoặc nguồn lực cần cho hành động, thường đi với 便利 hoặc 必要.",
+    "jlpt": "N4",
+    "categories": [
+      "mục đích"
+    ],
+    "formations": [
+      "Vるのに"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "no ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この袋は靴を入れるのに便利です。",
+        "hiragana": "このふくろはくつをいれるのにべんりです。",
+        "vi": "Túi này tiện để đựng giày."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "sou.look",
+    "pattern": "～そうです",
+    "groupKey": "sou",
+    "meaning": "Có vẻ, sắp xảy ra",
+    "explanation": "Thân ます hoặc tính từ bỏ い hay な kết hợp そう. Dựa trên dấu hiệu quan sát được. いい thành よさそう.",
+    "jlpt": "N4",
+    "categories": [
+      "phỏng đoán"
+    ],
+    "formations": [
+      "～そうです"
+    ],
+    "aliases": [
+      "そうだ",
+      "そうです",
+      "sō desu"
+    ],
+    "keywords": [],
+    "romaji": "sou desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "空が暗くて、雨が降りそうです。",
+        "hiragana": "そらがくらくて、あめがふりそうです。",
+        "vi": "Trời tối sầm, có vẻ sắp mưa."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "sou.report",
+      "you.infer"
+    ],
+    "rows": []
+  },
+  {
+    "key": "return",
+    "pattern": "Vて来る",
+    "groupKey": "return",
+    "meaning": "Đi làm rồi trở lại",
+    "explanation": "Người nói rời vị trí, làm việc gì đó rồi quay lại điểm xuất phát.",
+    "jlpt": "N4",
+    "categories": [
+      "di chuyển"
+    ],
+    "formations": [
+      "Vて来る"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te kuru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "水を買って来ます。",
+        "hiragana": "みずをかってきます。",
+        "vi": "Tôi đi mua nước rồi về ngay."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "sugi",
+    "pattern": "Vます bỏ ます＋すぎる",
+    "groupKey": "sugi",
+    "meaning": "Quá mức",
+    "explanation": "Nêu mức vượt quá giới hạn mong muốn. Với tính từ い bỏ い cuối.",
+    "jlpt": "N4",
+    "categories": [
+      "mức độ"
+    ],
+    "formations": [
+      "Vます bỏ ます＋すぎる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "sugiru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "昨日は食べすぎました。",
+        "hiragana": "きのうはたべすぎました。",
+        "vi": "Hôm qua tôi ăn quá nhiều."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "easy",
+    "pattern": "Vます bỏ ます＋やすい",
+    "groupKey": "easy",
+    "meaning": "Dễ làm",
+    "explanation": "Đánh giá tính thuận tiện khi thực hiện, chia đuôi như tính từ い.",
+    "jlpt": "N4",
+    "categories": [
+      "mức độ"
+    ],
+    "formations": [
+      "Vます bỏ ます＋やすい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "yasui",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "このペンは書きやすいです。",
+        "hiragana": "このぺんはかきやすいです。",
+        "vi": "Bút này dễ viết."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "hard",
+    "pattern": "Vます bỏ ます＋にくい",
+    "groupKey": "hard",
+    "meaning": "Khó làm",
+    "explanation": "Nêu trở ngại do tính chất của đối tượng hay hoàn cảnh.",
+    "jlpt": "N4",
+    "categories": [
+      "mức độ"
+    ],
+    "formations": [
+      "Vます bỏ ます＋にくい"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nikui",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この字は読みにくいです。",
+        "hiragana": "このじはよみにくいです。",
+        "vi": "Chữ này khó đọc."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "case",
+    "pattern": "～場合は",
+    "groupKey": "case",
+    "meaning": "Trong trường hợp",
+    "explanation": "Nêu tình huống giả định trước chỉ dẫn ứng phó. Sau danh từ dùng の場合.",
+    "jlpt": "N4",
+    "categories": [
+      "tình huống"
+    ],
+    "formations": [
+      "～場合は"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "baai wa",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "地震の場合は階段を使ってください。",
+        "hiragana": "じしんのばあいはかいだんをつかってください。",
+        "vi": "Khi có động đất hãy dùng cầu thang bộ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "noni.contrast",
+    "pattern": "～のに",
+    "groupKey": "noni",
+    "meaning": "Vậy mà",
+    "explanation": "Nối hai sự thật trái với điều chờ đợi, thường có cảm giác bất ngờ hoặc tiếc.",
+    "jlpt": "N4",
+    "categories": [
+      "nghịch ý"
+    ],
+    "formations": [
+      "～のに"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "no ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "早く出たのに遅れました。",
+        "hiragana": "はやくでたのにおくれました。",
+        "vi": "Tôi đã đi sớm vậy mà vẫn trễ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tokoro.before",
+    "pattern": "Vるところです",
+    "groupKey": "tokoro",
+    "meaning": "Sắp làm",
+    "explanation": "Dùng thể từ điển để đặt người nghe ngay trước lúc hành động bắt đầu.",
+    "jlpt": "N4",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vるところです"
+    ],
+    "aliases": [
+      "るところ"
+    ],
+    "keywords": [],
+    "romaji": "ru tokoro desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今から出かけるところです。",
+        "hiragana": "いまからでかけるところです。",
+        "vi": "Tôi sắp ra ngoài."
+      }
+    ],
+    "requires": [
+      "dictionary"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tokoro.during",
+    "pattern": "Vているところです",
+    "groupKey": "tokoro",
+    "meaning": "Đang làm dở",
+    "explanation": "Nhấn mạnh đúng giai đoạn giữa một việc, thường dùng khi bị hỏi hoặc gián đoạn.",
+    "jlpt": "N4",
+    "categories": [
+      "tiếp diễn"
+    ],
+    "formations": [
+      "Vているところです"
+    ],
+    "aliases": [
+      "ているところ"
+    ],
+    "keywords": [],
+    "romaji": "te iru tokoro desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今、荷物をまとめているところです。",
+        "hiragana": "いま、にもつをまとめているところです。",
+        "vi": "Tôi đang thu xếp hành lý."
+      }
+    ],
+    "requires": [
+      "teiru.now"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "tokoro.after",
+    "pattern": "Vたところです",
+    "groupKey": "tokoro",
+    "meaning": "Vừa mới làm xong",
+    "explanation": "Chỉ thời điểm ngay sau khi xong việc, thường đi với たった今.",
+    "jlpt": "N4",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vたところです"
+    ],
+    "aliases": [
+      "たところ"
+    ],
+    "keywords": [],
+    "romaji": "ta tokoro desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今、窓を閉めたところです。",
+        "hiragana": "いま、まどをしめたところです。",
+        "vi": "Tôi vừa đóng cửa sổ xong.",
+        "segments": [
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "窓",
+            "reading": "まど"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "閉",
+            "reading": "し"
+          },
+          {
+            "text": "めたところです。"
+          }
+        ],
+        "grammarHighlight": "閉めたところです"
+      }
+    ],
+    "requires": [
+      "ta"
+    ],
+    "related": [
+      "bakari"
+    ],
+    "rows": []
+  },
+  {
+    "key": "bakari",
+    "pattern": "Vたばかりです",
+    "groupKey": "bakari",
+    "meaning": "Vừa mới làm",
+    "explanation": "Khoảng thời gian được xem là ngắn theo cảm nhận, kể cả khi đã qua vài tuần.",
+    "jlpt": "N4",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Vたばかりです"
+    ],
+    "aliases": [
+      "たばかり",
+      "ばかり"
+    ],
+    "keywords": [],
+    "romaji": "ta bakari desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "先週、仕事を始めたばかりです。",
+        "hiragana": "せんしゅう、しごとをはじめたばかりです。",
+        "vi": "Tôi mới bắt đầu công việc tuần trước."
+      }
+    ],
+    "requires": [
+      "ta"
+    ],
+    "related": [
+      "tokoro.after"
+    ],
+    "rows": []
+  },
+  {
+    "key": "hazu",
+    "pattern": "～はずです",
+    "groupKey": "hazu",
+    "meaning": "Đáng lẽ, chắc là",
+    "explanation": "Suy ra điều được mong đợi dựa trên lịch, thông tin hay lập luận có căn cứ.",
+    "jlpt": "N4",
+    "categories": [
+      "phỏng đoán"
+    ],
+    "formations": [
+      "～はずです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "hazu desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "店はもう開いているはずです。",
+        "hiragana": "みせはもうあいているはずです。",
+        "vi": "Chắc cửa hàng đã mở rồi."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "sou.report",
+    "pattern": "～そうです",
+    "groupKey": "sou",
+    "meaning": "Nghe nói",
+    "explanation": "Đặt cả mệnh đề thể thường trước そうです để truyền đạt thông tin từ nguồn khác. Giữ だ sau danh từ khẳng định.",
+    "jlpt": "N4",
+    "categories": [
+      "truyền đạt thông tin"
+    ],
+    "formations": [
+      "～そうです"
+    ],
+    "aliases": [
+      "そうだ",
+      "そうです",
+      "sō desu"
+    ],
+    "keywords": [],
+    "romaji": "sou desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "予報では明日雪が降るそうです。",
+        "hiragana": "よほうではあしたゆきがふるそうです。",
+        "vi": "Theo dự báo thì nghe nói mai có tuyết."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "sou.look",
+      "you.infer"
+    ],
+    "rows": []
+  },
+  {
+    "key": "you.infer",
+    "pattern": "～ようです",
+    "groupKey": "you",
+    "meaning": "Hình như",
+    "explanation": "Suy luận từ nhiều dữ kiện. Danh từ nối bằng の, tính từ な giữ な.",
+    "jlpt": "N4",
+    "categories": [
+      "phỏng đoán"
+    ],
+    "formations": [
+      "～ようです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "you desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "電気が消えています。留守のようです。",
+        "hiragana": "でんきがきえています。るすのようです。",
+        "vi": "Đèn tắt rồi. Hình như không có ai ở nhà."
+      }
+    ],
+    "requires": [],
+    "related": [
+      "sou.look",
+      "sou.report"
+    ],
+    "rows": []
+  },
+  {
+    "key": "causative.force",
+    "pattern": "V使役形",
+    "groupKey": "causative",
+    "meaning": "Bắt làm",
+    "explanation": "Nhóm I dùng hàng a và せる, nhóm II dùng させる. Người thực hiện ngoại động từ thường đi với に.",
+    "jlpt": "N4",
+    "categories": [
+      "sai khiến",
+      "chia thể"
+    ],
+    "formations": [
+      "V使役形"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "shieki",
+    "notes": [
+      "Mở rộng ngoài trọng tâm bài 48, dạng sai khiến bị động diễn tả bị buộc làm. Ví dụ 書かせられる, 食べさせられる, させられる, 来させられる."
+    ],
+    "examples": [
+      {
+        "jp": "母は弟に部屋を掃除させました。",
+        "hiragana": "はははおとうとにへやをそうじさせました。",
+        "vi": "Mẹ bắt em trai dọn phòng."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [
+      {
+        "label": "I 書く",
+        "form": "書かせる"
+      },
+      {
+        "label": "II 食べる",
+        "form": "食べさせる"
+      },
+      {
+        "label": "III する",
+        "form": "させる"
+      },
+      {
+        "label": "III 来る",
+        "form": "来させる"
+      }
+    ]
+  },
+  {
+    "key": "causative.allow",
+    "pattern": "Vさせてください",
+    "groupKey": "causative",
+    "meaning": "Hãy cho phép tôi",
+    "explanation": "Dùng dạng sai khiến nối てください để xin được tự thực hiện một việc.",
+    "jlpt": "N4",
+    "categories": [
+      "cho phép"
+    ],
+    "formations": [
+      "Vさせてください"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "sasete kudasai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "少し考えさせてください。",
+        "hiragana": "すこしかんがえさせてください。",
+        "vi": "Hãy cho tôi suy nghĩ một chút."
+      }
+    ],
+    "requires": [
+      "causative.force"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "respect",
+    "pattern": "お＋Vます bỏ ます＋になる",
+    "groupKey": "respect",
+    "meaning": "Tôn kính hành động",
+    "explanation": "Nâng hành động của người khác, tránh dùng cho bản thân. Một số động từ có dạng đặc biệt.",
+    "jlpt": "N4",
+    "categories": [
+      "kính ngữ"
+    ],
+    "formations": [
+      "お＋Vます bỏ ます＋になる"
+    ],
+    "aliases": [
+      "敬語",
+      "keigo"
+    ],
+    "keywords": [
+      "kính ngữ",
+      "tôn kính ngữ",
+      "尊敬語"
+    ],
+    "romaji": "o ni naru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "先生はもうお帰りになりました。",
+        "hiragana": "せんせいはもうおかえりになりました。",
+        "vi": "Thầy đã về rồi ạ."
+      }
+    ],
+    "requires": [
+      "masu"
+    ],
+    "related": [],
+    "rows": [
+      {
+        "label": "行く・来る・いる",
+        "form": "いらっしゃる"
+      },
+      {
+        "label": "見る",
+        "form": "ご覧になる"
+      },
+      {
+        "label": "食べる・飲む",
+        "form": "召し上がる"
+      }
+    ]
+  },
+  {
+    "key": "special",
+    "pattern": "いらっしゃる",
+    "groupKey": "special",
+    "meaning": "Đến, đi, ở một cách kính trọng",
+    "explanation": "Thay 行く, 来る hoặc いる khi chủ thể là người được tôn kính. Dạng lịch sự là いらっしゃいます.",
+    "jlpt": "N4",
+    "categories": [
+      "kính ngữ"
+    ],
+    "formations": [
+      "いらっしゃる"
+    ],
+    "aliases": [],
+    "keywords": [
+      "kính ngữ",
+      "tôn kính ngữ",
+      "尊敬語"
+    ],
+    "romaji": "irassharu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "社長は会議室にいらっしゃいます。",
+        "hiragana": "しゃちょうはかいぎしつにいらっしゃいます。",
+        "vi": "Giám đốc đang ở phòng họp ạ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "humble",
+    "pattern": "お＋Vます bỏ ます＋する",
+    "groupKey": "humble",
+    "meaning": "Khiêm nhường về việc mình làm",
+    "explanation": "Hạ hành động của phía mình hướng tới người cần kính trọng. Với nhiều từ Hán dùng ご.",
+    "jlpt": "N4",
+    "categories": [
+      "khiêm nhường ngữ",
+      "kính ngữ"
+    ],
+    "formations": [
+      "お＋Vます bỏ ます＋する"
+    ],
+    "aliases": [
+      "謙譲語"
+    ],
+    "keywords": [],
+    "romaji": "o suru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "私がお荷物をお持ちします。",
+        "hiragana": "わたしがおにもつをおもちします。",
+        "vi": "Để tôi mang hành lý giúp quý khách."
+      }
+    ],
+    "requires": [
+      "masu"
+    ],
+    "related": [],
+    "rows": [
+      {
+        "label": "行く・来る",
+        "form": "参る"
+      },
+      {
+        "label": "見る",
+        "form": "拝見する"
+      },
+      {
+        "label": "食べる・飲む",
+        "form": "いただく"
+      }
+    ]
+  },
+  {
+    "key": "polite",
+    "pattern": "Nでございます",
+    "groupKey": "polite",
+    "meaning": "Là, dạng trang trọng",
+    "explanation": "Dùng thay です trong bối cảnh phục vụ hoặc phát biểu trang trọng.",
+    "jlpt": "N4",
+    "categories": [
+      "lịch sự",
+      "kính ngữ"
+    ],
+    "formations": [
+      "Nでございます"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "de gozaimasu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "こちらが受付でございます。",
+        "hiragana": "こちらがうけつけでございます。",
+        "vi": "Đây là quầy tiếp tân ạ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "question",
+    "pattern": "Sか",
+    "groupKey": "question",
+    "meaning": "Có phải… không?",
+    "explanation": "Thêm か vào cuối câu lịch sự để hỏi xác nhận. Giữ nguyên trật tự câu kể.",
+    "jlpt": "N5",
+    "categories": [
+      "câu hỏi"
+    ],
+    "formations": [
+      "Sか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "田中さんは先生ですか。",
+        "hiragana": "たなかさんはせんせいですか。",
+        "vi": "Anh Tanaka là giáo viên phải không?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "negative",
+    "pattern": "Nではありません",
+    "groupKey": "negative",
+    "meaning": "Không phải là",
+    "explanation": "Phủ định câu danh từ. Trong hội thoại có thể rút では thành じゃ.",
+    "jlpt": "N5",
+    "categories": [
+      "phủ định"
+    ],
+    "formations": [
+      "Nではありません"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "dewa arimasen",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今日は休みではありません。",
+        "hiragana": "きょうはやすみではありません。",
+        "vi": "Hôm nay không phải ngày nghỉ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "kono",
+    "pattern": "この・その・あの＋N",
+    "groupKey": "kono",
+    "meaning": "Này, đó, kia",
+    "explanation": "Cần danh từ đi ngay sau từ chỉ định. Nếu đứng riêng thì dùng これ, それ hoặc あれ.",
+    "jlpt": "N5",
+    "categories": [
+      "chỉ định"
+    ],
+    "formations": [
+      "この・その・あの＋N"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kono",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この席は空いていますか。",
+        "hiragana": "このせきはあいていますか。",
+        "vi": "Ghế này còn trống không?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "choice",
+    "pattern": "Nですか、Nですか",
+    "groupKey": "choice",
+    "meaning": "Là… hay…?",
+    "explanation": "Đưa ra các phương án, người nghe chọn một đáp án thay vì trả lời có hoặc không.",
+    "jlpt": "N5",
+    "categories": [
+      "câu hỏi"
+    ],
+    "formations": [
+      "Nですか、Nですか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "desu ka desu ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "これは塩ですか、砂糖ですか。",
+        "hiragana": "これはしおですか、さとうですか。",
+        "vi": "Đây là muối hay đường?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "origin",
+    "pattern": "NのN",
+    "groupKey": "no",
+    "meaning": "Nguồn gốc",
+    "explanation": "Tên nơi sản xuất hoặc hãng đứng trước の. Hỏi xuất xứ bằng どこの.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "NのN"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "doko no",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "これは日本の車です。",
+        "hiragana": "これはにほんのくるまです。",
+        "vi": "Đây là ô tô Nhật."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "clock",
+    "pattern": "今～時です",
+    "groupKey": "clock",
+    "meaning": "Nói giờ hiện tại",
+    "explanation": "Dùng 時 sau số giờ và 分 sau số phút. Chú ý 四時 đọc là よじ.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "今～時です"
+    ],
+    "aliases": [
+      "今何時ですか"
+    ],
+    "keywords": [],
+    "romaji": "nanji",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "今、四時半です。",
+        "hiragana": "いま、よじはんです。",
+        "vi": "Bây giờ là bốn giờ rưỡi."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "companion",
+    "pattern": "人とV",
+    "groupKey": "companion",
+    "meaning": "Cùng với",
+    "explanation": "Đánh dấu người cùng hành động. Khi làm một mình dùng 一人で.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "人とV"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "to",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "姉と映画を見ます。",
+        "hiragana": "あねとえいがをみます。",
+        "vi": "Tôi xem phim với chị."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "when",
+    "pattern": "いつ",
+    "groupKey": "when",
+    "meaning": "Khi nào",
+    "explanation": "Hỏi thời điểm chưa biết mà không cần thêm に sau いつ.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "いつ"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "itsu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "いつ日本へ行きますか。",
+        "hiragana": "いつにほんへいきますか。",
+        "vi": "Khi nào bạn đi Nhật?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "lets",
+    "pattern": "Vましょう",
+    "groupKey": "lets",
+    "meaning": "Cùng làm nào",
+    "explanation": "Thay ます bằng ましょう để đề xuất hành động chung hoặc nhận lời mời.",
+    "jlpt": "N5",
+    "categories": [
+      "lời mời"
+    ],
+    "formations": [
+      "Vましょう"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mashou",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "少し休みましょう。",
+        "hiragana": "すこしやすみましょう。",
+        "vi": "Cùng nghỉ một chút nhé."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "already",
+    "pattern": "もうVました",
+    "groupKey": "already",
+    "meaning": "Đã làm rồi",
+    "explanation": "Dùng もう với quá khứ để xác nhận việc đã hoàn thành. Nếu chưa thì đáp まだです.",
+    "jlpt": "N5",
+    "categories": [
+      "hoàn tất"
+    ],
+    "formations": [
+      "もうVました"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mou mashita",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "もう昼ご飯を食べましたか。",
+        "hiragana": "もうひるごはんをたべましたか。",
+        "vi": "Bạn ăn trưa rồi à?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "degree",
+    "pattern": "あまり～ない",
+    "groupKey": "degree",
+    "meaning": "Không… lắm",
+    "explanation": "Với nghĩa mức độ thấp, あまり đi cùng dạng phủ định.",
+    "jlpt": "N5",
+    "categories": [
+      "mức độ"
+    ],
+    "formations": [
+      "あまり～ない"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "amari nai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この靴はあまり高くないです。",
+        "hiragana": "このくつはあまりたかくないです。",
+        "vi": "Đôi giày này không đắt lắm."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "why",
+    "pattern": "どうして",
+    "groupKey": "why",
+    "meaning": "Tại sao",
+    "explanation": "Hỏi lý do của tình huống. Khi đáp có thể kết thúc bằng からです.",
+    "jlpt": "N5",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "どうして"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "doushite",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "どうして昨日休みましたか。",
+        "hiragana": "どうしてきのうやすみましたか。",
+        "vi": "Sao hôm qua bạn nghỉ?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "ya",
+    "pattern": "NやN",
+    "groupKey": "ya",
+    "meaning": "Nào là… và…",
+    "explanation": "Nêu vài ví dụ trong một danh sách chưa kể hết. Có thể thêm など sau mục cuối.",
+    "jlpt": "N5",
+    "categories": [
+      "liệt kê"
+    ],
+    "formations": [
+      "NやN"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ya",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "箱に本や写真があります。",
+        "hiragana": "はこにほんやしゃしんがあります。",
+        "vi": "Trong hộp có sách, ảnh và vài thứ khác."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "frequency",
+    "pattern": "Nに～回",
+    "groupKey": "frequency",
+    "meaning": "Tần suất",
+    "explanation": "Đặt chu kỳ trước に và số lần kèm 回 ở sau.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Nに～回"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ni kai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "週に二回泳ぎます。",
+        "hiragana": "しゅうににかいおよぎます。",
+        "vi": "Tôi bơi hai lần mỗi tuần."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "choice.compare",
+    "pattern": "NとNとどちらが",
+    "groupKey": "choice",
+    "meaning": "Bên nào hơn",
+    "explanation": "Nêu hai phương án bằng と rồi hỏi đặc điểm bằng どちらが.",
+    "jlpt": "N5",
+    "categories": [
+      "so sánh"
+    ],
+    "formations": [
+      "NとNとどちらが"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "dochira ga",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "犬と猫とどちらが好きですか。",
+        "hiragana": "いぬとねことどちらがすきですか。",
+        "vi": "Bạn thích chó hay mèo hơn?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "indefinite",
+    "pattern": "何か・どこか",
+    "groupKey": "indefinite",
+    "meaning": "Cái gì đó, nơi nào đó",
+    "explanation": "Gắn か vào từ nghi vấn để chỉ đối tượng hoặc nơi chưa xác định.",
+    "jlpt": "N5",
+    "categories": [
+      "chỉ định"
+    ],
+    "formations": [
+      "何か・どこか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nanika",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "何か飲みたいです。",
+        "hiragana": "なにかのみたいです。",
+        "vi": "Tôi muốn uống gì đó."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "offer",
+    "pattern": "Vましょうか",
+    "groupKey": "offer",
+    "meaning": "Để tôi làm giúp nhé?",
+    "explanation": "Đề nghị giúp khi thấy đối phương cần. Lên giọng để chờ sự đồng ý.",
+    "jlpt": "N5",
+    "categories": [
+      "đề nghị"
+    ],
+    "formations": [
+      "Vましょうか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mashou ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "窓を開けましょうか。",
+        "hiragana": "まどをあけましょうか。",
+        "vi": "Để tôi mở cửa sổ nhé?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "aspect",
+    "pattern": "NはNがA",
+    "groupKey": "aspect",
+    "meaning": "Đặc điểm của một bộ phận",
+    "explanation": "Đưa toàn thể lên làm chủ đề và nêu đặc điểm bộ phận bằng が.",
+    "jlpt": "N5",
+    "categories": [
+      "bổ nghĩa"
+    ],
+    "formations": [
+      "NはNがA"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "wa ga",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "この犬は耳が長いです。",
+        "hiragana": "このいぬはみみがながいです。",
+        "vi": "Con chó này có tai dài."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "deadline",
+    "pattern": "Nまでに",
+    "groupKey": "deadline",
+    "meaning": "Chậm nhất vào",
+    "explanation": "Đặt hạn hoàn tất một hành động. まで không có に thường diễn tả kéo dài đến mốc ấy.",
+    "jlpt": "N5",
+    "categories": [
+      "thời gian"
+    ],
+    "formations": [
+      "Nまでに"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "made ni",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "金曜日までに返してください。",
+        "hiragana": "きんようびまでにかえしてください。",
+        "vi": "Hãy trả chậm nhất vào thứ Sáu."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "hobby",
+    "pattern": "趣味はVることです",
+    "groupKey": "hobby",
+    "meaning": "Sở thích là",
+    "explanation": "Dùng こと để biến hoạt động thành danh ngữ đứng trước です.",
+    "jlpt": "N5",
+    "categories": [
+      "sở thích"
+    ],
+    "formations": [
+      "趣味はVることです"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "shumi wa",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "趣味は花を育てることです。",
+        "hiragana": "しゅみははなをそだてることです。",
+        "vi": "Sở thích của tôi là trồng hoa."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "change",
+    "pattern": "Aくなる／Nになる",
+    "groupKey": "change",
+    "meaning": "Trở thành",
+    "explanation": "Đổi い thành く hoặc nối danh từ và tính từ な với に trước なる để diễn tả thay đổi.",
+    "jlpt": "N5",
+    "categories": [
+      "thay đổi"
+    ],
+    "formations": [
+      "Aくなる／Nになる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "naru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "空が赤くなりました。",
+        "hiragana": "そらがあかくなりました。",
+        "vi": "Bầu trời đã đỏ lên."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "confirm",
+    "pattern": "～でしょう？",
+    "groupKey": "darou",
+    "meaning": "Đúng chứ?",
+    "explanation": "Lên giọng ở cuối để tìm sự đồng tình với điều mình đoán người nghe cũng biết.",
+    "jlpt": "N5",
+    "categories": [
+      "xác nhận"
+    ],
+    "formations": [
+      "～でしょう？"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "deshou",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "明日は休みでしょう？",
+        "hiragana": "あしたはやすみでしょう？",
+        "vi": "Mai được nghỉ đúng không?"
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "path",
+    "pattern": "場所をV",
+    "groupKey": "path",
+    "meaning": "Đi qua",
+    "explanation": "Dùng を đánh dấu tuyến đường hoặc không gian đi qua với động từ di chuyển.",
+    "jlpt": "N5",
+    "categories": [
+      "trợ từ"
+    ],
+    "formations": [
+      "場所をV"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "wo tooru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "橋を渡ります。",
+        "hiragana": "はしをわたります。",
+        "vi": "Tôi đi qua cầu."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "help",
+    "pattern": "Vてあげる",
+    "groupKey": "help",
+    "meaning": "Làm giúp người khác",
+    "explanation": "Nhìn từ bên làm ơn. Nói trực tiếp với người trên có thể tạo cảm giác kể công.",
+    "jlpt": "N5",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "Vてあげる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te ageru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "弟に絵本を読んであげました。",
+        "hiragana": "おとうとにえほんをよんであげました。",
+        "vi": "Tôi đọc truyện tranh cho em trai nghe."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "benefit",
+    "pattern": "Vてもらう",
+    "groupKey": "benefit",
+    "meaning": "Được ai làm giúp",
+    "explanation": "Lấy người hưởng lợi làm chủ thể, người giúp đi với に.",
+    "jlpt": "N5",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "Vてもらう"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te morau",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "友達に自転車を直してもらいました。",
+        "hiragana": "ともだちにじてんしゃをなおしてもらいました。",
+        "vi": "Tôi được bạn sửa xe đạp giúp."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "polite.request",
+    "pattern": "Vていただけませんか",
+    "groupKey": "polite",
+    "meaning": "Có thể vui lòng…?",
+    "explanation": "Hỏi về khả năng được giúp một cách lịch sự, phù hợp khi nhờ người chưa thân.",
+    "jlpt": "N4",
+    "categories": [
+      "yêu cầu"
+    ],
+    "formations": [
+      "Vていただけませんか"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te itadakemasen ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "もう一度説明していただけませんか。",
+        "hiragana": "もういちどせつめいしていただけませんか。",
+        "vi": "Anh có thể giải thích lại giúp tôi không?"
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "audible",
+    "pattern": "Nが聞こえる",
+    "groupKey": "audible",
+    "meaning": "Nghe thấy",
+    "explanation": "Diễn tả âm thanh tự lọt vào tai trong điều kiện hiện tại.",
+    "jlpt": "N4",
+    "categories": [
+      "khả năng"
+    ],
+    "formations": [
+      "Nが聞こえる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "kikoeru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "隣の部屋から音楽が聞こえます。",
+        "hiragana": "となりのへやからおんがくがきこえます。",
+        "vi": "Tôi nghe thấy tiếng nhạc từ phòng bên."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "maintain",
+    "pattern": "Vておく",
+    "groupKey": "teoku",
+    "meaning": "Cứ để như thế",
+    "explanation": "Giữ một trạng thái đang có vì còn cần đến, hay đi cùng そのまま.",
+    "jlpt": "N4",
+    "categories": [
+      "trạng thái"
+    ],
+    "formations": [
+      "Vておく"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "te oku",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "窓はそのまま開けておいてください。",
+        "hiragana": "まどはそのままあけておいてください。",
+        "vi": "Cứ để cửa sổ mở như vậy nhé."
+      }
+    ],
+    "requires": [
+      "te"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "intend",
+    "pattern": "V意向形と思っています",
+    "groupKey": "intend",
+    "meaning": "Đang có ý định",
+    "explanation": "Ý định đã có từ trước và còn được duy trì. Dùng dạng ý chí ngay trước と.",
+    "jlpt": "N4",
+    "categories": [
+      "dự định"
+    ],
+    "formations": [
+      "V意向形と思っています"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "you to omotte imasu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "秋に旅行しようと思っています。",
+        "hiragana": "あきにりょこうしようとおもっています。",
+        "vi": "Tôi đang định đi du lịch vào mùa thu."
+      }
+    ],
+    "requires": [
+      "volition"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "schedule",
+    "pattern": "Vる予定です",
+    "groupKey": "schedule",
+    "meaning": "Theo kế hoạch",
+    "explanation": "Dùng khi đã có lịch dự kiến. Với danh từ thêm の trước 予定.",
+    "jlpt": "N4",
+    "categories": [
+      "dự định"
+    ],
+    "formations": [
+      "Vる予定です"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "yotei desu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "来週出発する予定です。",
+        "hiragana": "らいしゅうしゅっぱつするよていです。",
+        "vi": "Theo kế hoạch tuần sau tôi sẽ khởi hành."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "meaning",
+    "pattern": "～という意味です",
+    "groupKey": "meaning",
+    "meaning": "Có nghĩa là",
+    "explanation": "Dẫn nội dung giải nghĩa cho từ, biển báo hoặc ký hiệu.",
+    "jlpt": "N4",
+    "categories": [
+      "giải thích"
+    ],
+    "formations": [
+      "～という意味です"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "to iu imi",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "赤は止まれという意味です。",
+        "hiragana": "あかはとまれといういみです。",
+        "vi": "Màu đỏ nghĩa là dừng lại."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "without",
+    "pattern": "VないでV",
+    "groupKey": "without",
+    "meaning": "Không làm A mà làm B",
+    "explanation": "Dùng ないで để chỉ hành động bị bỏ qua trong lúc thực hiện việc khác.",
+    "jlpt": "N4",
+    "categories": [
+      "cách thức"
+    ],
+    "formations": [
+      "VないでV"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "nai de",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "朝ご飯を食べないで出かけました。",
+        "hiragana": "あさごはんをたべないででかけました。",
+        "vi": "Tôi ra ngoài mà không ăn sáng."
+      }
+    ],
+    "requires": [
+      "nai"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "passive.loss",
+    "pattern": "人にNをV受身",
+    "groupKey": "passive",
+    "meaning": "Bị tác động gián tiếp",
+    "explanation": "Giữ đồ vật bị tác động với を, đưa người bị ảnh hưởng bất lợi lên làm chủ đề.",
+    "jlpt": "N4",
+    "categories": [
+      "bị động"
+    ],
+    "formations": [
+      "人にNをV受身"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ukemi",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "弟にケーキを食べられました。",
+        "hiragana": "おとうとにけーきをたべられました。",
+        "vi": "Tôi bị em trai ăn mất bánh."
+      }
+    ],
+    "requires": [
+      "passive"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "nominal.like",
+    "pattern": "Vるのが好き",
+    "groupKey": "nominal",
+    "meaning": "Thích làm",
+    "explanation": "Dùng の thay cho danh từ chỉ hoạt động rồi đánh dấu đối tượng sở thích bằng が.",
+    "jlpt": "N4",
+    "categories": [
+      "danh từ hóa"
+    ],
+    "formations": [
+      "Vるのが好き"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "no ga suki",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "私は歩くのが好きです。",
+        "hiragana": "わたしはあるくのがすきです。",
+        "vi": "Tôi thích đi bộ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "de.cause",
+    "pattern": "Nで",
+    "groupKey": "de",
+    "meaning": "Do sự kiện",
+    "explanation": "Đánh dấu nguyên nhân là một sự kiện dẫn đến kết quả ngoài ý muốn.",
+    "jlpt": "N4",
+    "categories": [
+      "nguyên nhân",
+      "trợ từ"
+    ],
+    "formations": [
+      "Nで"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "de",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "台風で電車が止まりました。",
+        "hiragana": "たいふうででんしゃがとまりました。",
+        "vi": "Tàu ngừng chạy do bão."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "indirect",
+    "pattern": "Từ hỏi＋普通形か",
+    "groupKey": "indirect",
+    "meaning": "Câu hỏi gián tiếp",
+    "explanation": "Giữ từ hỏi rồi dùng か để nhúng câu hỏi vào câu kể hoặc yêu cầu.",
+    "jlpt": "N4",
+    "categories": [
+      "câu hỏi"
+    ],
+    "formations": [
+      "Từ hỏi＋普通形か"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ka",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "何時に着くか教えてください。",
+        "hiragana": "なんじにつくかおしえてください。",
+        "vi": "Hãy cho tôi biết mấy giờ bạn đến."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "nominal.sa",
+    "pattern": "Aい bỏ い＋さ",
+    "groupKey": "nominal",
+    "meaning": "Danh từ chỉ mức độ",
+    "explanation": "Thay い cuối bằng さ để gọi tên một đặc tính có thể đo lường. いい thành よさ.",
+    "jlpt": "N4",
+    "categories": [
+      "danh từ hóa"
+    ],
+    "formations": [
+      "Aい bỏ い＋さ"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "sa",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "山の高さを調べます。",
+        "hiragana": "やまのたかさをしらべます。",
+        "vi": "Tôi tra độ cao của ngọn núi."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "yaru",
+    "pattern": "NにNをやる",
+    "groupKey": "yaru",
+    "meaning": "Cho vật nuôi, cây cối",
+    "explanation": "Thường dùng khi cho vật nuôi ăn hoặc tưới cây. Tránh dùng với người cần kính trọng.",
+    "jlpt": "N4",
+    "categories": [
+      "cho nhận"
+    ],
+    "formations": [
+      "NにNをやる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "yaru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "朝、花に水をやります。",
+        "hiragana": "あさ、はなにみずをやります。",
+        "vi": "Buổi sáng tôi tưới hoa."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "make",
+    "pattern": "Aくする／Aにする",
+    "groupKey": "make",
+    "meaning": "Làm cho trở nên",
+    "explanation": "Diễn tả chủ thể chủ động thay đổi đặc tính, khác với なる chỉ sự thay đổi.",
+    "jlpt": "N4",
+    "categories": [
+      "thay đổi"
+    ],
+    "formations": [
+      "Aくする／Aにする"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ku suru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "音を小さくしてください。",
+        "hiragana": "おとをちいさくしてください。",
+        "vi": "Hãy vặn nhỏ âm thanh."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "choose",
+    "pattern": "Nにする",
+    "groupKey": "choose",
+    "meaning": "Chọn",
+    "explanation": "Khi quyết định giữa các phương án, đặt lựa chọn trước にする.",
+    "jlpt": "N4",
+    "categories": [
+      "lựa chọn"
+    ],
+    "formations": [
+      "Nにする"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ni suru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "私は紅茶にします。",
+        "hiragana": "わたしはこうちゃにします。",
+        "vi": "Tôi chọn trà đen."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "sense",
+    "pattern": "Nがする",
+    "groupKey": "sense",
+    "meaning": "Cảm nhận thấy",
+    "explanation": "Dùng với danh từ chỉ âm thanh, mùi hoặc vị mà giác quan nhận được.",
+    "jlpt": "N4",
+    "categories": [
+      "cảm giác"
+    ],
+    "formations": [
+      "Nがする"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "ga suru",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "パンのいい匂いがします。",
+        "hiragana": "ぱんのいいにおいがします。",
+        "vi": "Có mùi bánh mì thơm."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "permission",
+    "pattern": "V使役形",
+    "groupKey": "causative",
+    "meaning": "Cho ai được làm",
+    "explanation": "Dùng dạng sai khiến khi chủ thể cho phép người khác làm điều họ muốn. Ngữ cảnh phân biệt với ép buộc.",
+    "jlpt": "N4",
+    "categories": [
+      "cho phép"
+    ],
+    "formations": [
+      "V使役形"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "shieki",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "母は私を留学させてくれました。",
+        "hiragana": "はははわたしをりゅうがくさせてくれました。",
+        "vi": "Mẹ đã cho phép tôi đi du học."
+      }
+    ],
+    "requires": [
+      "causative.force"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "honor.passive",
+    "pattern": "Vれる／られる",
+    "groupKey": "respect",
+    "meaning": "Tôn kính bằng dạng bị động",
+    "explanation": "Chủ thể là người được tôn trọng và vẫn là người thực hiện hành động. Dựa vào ngữ cảnh để phân biệt với bị động.",
+    "jlpt": "N4",
+    "categories": [
+      "kính ngữ"
+    ],
+    "formations": [
+      "Vれる／られる"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "sonkeigo",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "先生は何時に来られますか。",
+        "hiragana": "せんせいはなんじにこられますか。",
+        "vi": "Mấy giờ thầy đến ạ?"
+      }
+    ],
+    "requires": [
+      "passive"
+    ],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "honor.request",
+    "pattern": "お＋Vます bỏ ます＋ください",
+    "groupKey": "respect",
+    "meaning": "Xin mời quý khách",
+    "explanation": "Mời người nghe thực hiện một hành động bằng cách nói tôn kính. Dùng từ đặc biệt khi cần.",
+    "jlpt": "N4",
+    "categories": [
+      "kính ngữ"
+    ],
+    "formations": [
+      "お＋Vます bỏ ます＋ください"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "o kudasai",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "こちらでお待ちください。",
+        "hiragana": "こちらでおまちください。",
+        "vi": "Xin quý khách chờ ở đây."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  },
+  {
+    "key": "humble.go",
+    "pattern": "参ります",
+    "groupKey": "humble",
+    "meaning": "Đi hoặc đến một cách khiêm nhường",
+    "explanation": "Dùng thay 行きます hoặc 来ます khi trang trọng nói về sự di chuyển của bản thân hoặc phía mình.",
+    "jlpt": "N4",
+    "categories": [
+      "khiêm nhường ngữ"
+    ],
+    "formations": [
+      "参ります"
+    ],
+    "aliases": [],
+    "keywords": [],
+    "romaji": "mairimasu",
+    "notes": [],
+    "examples": [
+      {
+        "jp": "明日、そちらへ参ります。",
+        "hiragana": "あした、そちらへまいります。",
+        "vi": "Ngày mai tôi sẽ tới chỗ anh chị ạ."
+      }
+    ],
+    "requires": [],
+    "related": [],
+    "rows": []
+  }
+]

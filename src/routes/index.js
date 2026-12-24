@@ -3,6 +3,7 @@ import vocabRoutes from "./vocab.routes.js";
 import lessonRoutes from "./lesson.routes.js";
 import cloudinaryRoutes from "./cloudinary.routes.js";
 import grammarRoutes from "./grammar.routes.js";
+import grammarV2Routes from "./grammarV2.routes.js";
 import kanjiRoutes from "./kanji.routes.js";
 import kanjiReviewRoutes from "./kanjiReview.routes.js";
 import kanjiCurriculumRoutes from "./kanjiCurriculum.routes.js";
@@ -22,6 +23,12 @@ const route = (app) => {
   app.use("/api/vocab", vocabRoutes);
   app.use("/api/lessons", lessonRoutes);
   app.use("/api/cloudinary", cloudinaryRoutes);
+  app.use("/api/grammar/v2", grammarV2Routes);
+  app.use("/api/grammar/v2", (err, req, res, next) => {
+    if (err.type === "entity.parse.failed") return errorResponse(res, "Invalid JSON", 400);
+    if (err.type === "entity.too.large") return errorResponse(res, "Request too large", 413);
+    next(err);
+  });
   app.use("/api/grammar", grammarRoutes);
   app.use("/api/kanji", kanjiReviewRoutes);
   app.use("/api/kanji", kanjiRoutes);

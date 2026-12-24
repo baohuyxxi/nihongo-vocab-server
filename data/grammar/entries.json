@@ -1,0 +1,986 @@
+[
+  {
+    "book": "minna-1",
+    "node": "1",
+    "grammar": "wa",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "1",
+    "grammar": "copula",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "1",
+    "grammar": "mo",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "2",
+    "grammar": "kore",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "2",
+    "grammar": "no",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "3",
+    "grammar": "koko",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "3",
+    "grammar": "price",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "4",
+    "grammar": "ni.time",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "4",
+    "grammar": "range",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "4",
+    "grammar": "masu",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "5",
+    "grammar": "e",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "5",
+    "grammar": "de.tool",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "6",
+    "grammar": "wo",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "6",
+    "grammar": "de.place",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "6",
+    "grammar": "invite",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "7",
+    "grammar": "ageru",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "7",
+    "grammar": "morau",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "8",
+    "grammar": "adj.i",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "8",
+    "grammar": "adj.na",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "9",
+    "grammar": "ga.like",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "9",
+    "grammar": "kara",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "10",
+    "grammar": "ga",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "10",
+    "grammar": "ni.place",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "11",
+    "grammar": "count",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "11",
+    "grammar": "dake",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "12",
+    "grammar": "yori",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "12",
+    "grammar": "best",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "13",
+    "grammar": "hoshii",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "13",
+    "grammar": "tai",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "13",
+    "grammar": "ni.goal",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "14",
+    "grammar": "te",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "14",
+    "grammar": "request",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "14",
+    "grammar": "teiru.now",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "15",
+    "grammar": "allow",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "15",
+    "grammar": "forbid",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "15",
+    "grammar": "teiru.state",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "16",
+    "grammar": "after.te",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "16",
+    "grammar": "chain",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "17",
+    "grammar": "nai",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "17",
+    "grammar": "must",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "17",
+    "grammar": "optional",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "17",
+    "grammar": "dont",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "18",
+    "grammar": "dictionary",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "18",
+    "grammar": "can",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "18",
+    "grammar": "before",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "19",
+    "grammar": "ta",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "19",
+    "grammar": "experience",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "19",
+    "grammar": "tari",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "20",
+    "grammar": "plain",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "21",
+    "grammar": "think",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "21",
+    "grammar": "say",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "22",
+    "grammar": "relative",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "23",
+    "grammar": "toki",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "23",
+    "grammar": "condition.to",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "24",
+    "grammar": "kureru",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "24",
+    "grammar": "favor",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "25",
+    "grammar": "condition.tara",
+    "order": 1
+  },
+  {
+    "book": "minna-1",
+    "node": "25",
+    "grammar": "tara.time",
+    "order": 2
+  },
+  {
+    "book": "minna-1",
+    "node": "25",
+    "grammar": "temo",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "26",
+    "grammar": "explain",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "26",
+    "grammar": "advice.ask",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "27",
+    "grammar": "potential",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "27",
+    "grammar": "visible",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "27",
+    "grammar": "shika",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "28",
+    "grammar": "nagara",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "28",
+    "grammar": "teiru.habit",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "28",
+    "grammar": "shi",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "29",
+    "grammar": "shimau.regret",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "29",
+    "grammar": "shimau.finish",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "30",
+    "grammar": "tearu",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "30",
+    "grammar": "teoku",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "31",
+    "grammar": "volition",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "31",
+    "grammar": "plan",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "32",
+    "grammar": "advice",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "32",
+    "grammar": "darou",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "32",
+    "grammar": "kamo",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "33",
+    "grammar": "command",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "33",
+    "grammar": "prohibit",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "34",
+    "grammar": "toori",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "34",
+    "grammar": "after.ta",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "35",
+    "grammar": "condition.ba",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "35",
+    "grammar": "condition.nara",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "36",
+    "grammar": "you.goal",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "36",
+    "grammar": "you.change",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "36",
+    "grammar": "you.effort",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "37",
+    "grammar": "passive",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "38",
+    "grammar": "nominal",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "38",
+    "grammar": "forget",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "39",
+    "grammar": "node",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "39",
+    "grammar": "cause.te",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "40",
+    "grammar": "whether",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "40",
+    "grammar": "try",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "41",
+    "grammar": "receive",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "41",
+    "grammar": "give",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "42",
+    "grammar": "tame",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "42",
+    "grammar": "noni.use",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "43",
+    "grammar": "sou.look",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "43",
+    "grammar": "return",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "44",
+    "grammar": "sugi",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "44",
+    "grammar": "easy",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "44",
+    "grammar": "hard",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "45",
+    "grammar": "case",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "45",
+    "grammar": "noni.contrast",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "46",
+    "grammar": "tokoro.before",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "46",
+    "grammar": "tokoro.during",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "46",
+    "grammar": "tokoro.after",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "46",
+    "grammar": "bakari",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "46",
+    "grammar": "hazu",
+    "order": 5
+  },
+  {
+    "book": "minna-2",
+    "node": "47",
+    "grammar": "sou.report",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "47",
+    "grammar": "you.infer",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "48",
+    "grammar": "causative.force",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "48",
+    "grammar": "causative.allow",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "49",
+    "grammar": "respect",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "49",
+    "grammar": "special",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "50",
+    "grammar": "humble",
+    "order": 1
+  },
+  {
+    "book": "minna-2",
+    "node": "50",
+    "grammar": "polite",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "29",
+    "grammar": "teiru.state",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "7",
+    "grammar": "de.tool",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "30",
+    "grammar": "teiru.state",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "1",
+    "grammar": "question",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "1",
+    "grammar": "negative",
+    "order": 5
+  },
+  {
+    "book": "minna-1",
+    "node": "2",
+    "grammar": "kono",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "2",
+    "grammar": "choice",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "3",
+    "grammar": "origin",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "4",
+    "grammar": "clock",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "5",
+    "grammar": "companion",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "5",
+    "grammar": "when",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "6",
+    "grammar": "lets",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "7",
+    "grammar": "already",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "8",
+    "grammar": "degree",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "9",
+    "grammar": "why",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "10",
+    "grammar": "ya",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "11",
+    "grammar": "frequency",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "12",
+    "grammar": "choice.compare",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "13",
+    "grammar": "indefinite",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "14",
+    "grammar": "offer",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "16",
+    "grammar": "aspect",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "17",
+    "grammar": "deadline",
+    "order": 5
+  },
+  {
+    "book": "minna-1",
+    "node": "18",
+    "grammar": "hobby",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "19",
+    "grammar": "change",
+    "order": 4
+  },
+  {
+    "book": "minna-1",
+    "node": "21",
+    "grammar": "confirm",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "23",
+    "grammar": "path",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "24",
+    "grammar": "help",
+    "order": 3
+  },
+  {
+    "book": "minna-1",
+    "node": "24",
+    "grammar": "benefit",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "26",
+    "grammar": "polite.request",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "27",
+    "grammar": "audible",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "30",
+    "grammar": "maintain",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "31",
+    "grammar": "intend",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "31",
+    "grammar": "schedule",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "33",
+    "grammar": "meaning",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "34",
+    "grammar": "without",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "37",
+    "grammar": "passive.loss",
+    "order": 2
+  },
+  {
+    "book": "minna-2",
+    "node": "38",
+    "grammar": "nominal.like",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "39",
+    "grammar": "de.cause",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "40",
+    "grammar": "indirect",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "40",
+    "grammar": "nominal.sa",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "41",
+    "grammar": "yaru",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "44",
+    "grammar": "make",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "44",
+    "grammar": "choose",
+    "order": 5
+  },
+  {
+    "book": "minna-2",
+    "node": "47",
+    "grammar": "sense",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "48",
+    "grammar": "permission",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "49",
+    "grammar": "honor.passive",
+    "order": 3
+  },
+  {
+    "book": "minna-2",
+    "node": "49",
+    "grammar": "honor.request",
+    "order": 4
+  },
+  {
+    "book": "minna-2",
+    "node": "50",
+    "grammar": "humble.go",
+    "order": 3
+  }
+]

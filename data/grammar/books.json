@@ -1,0 +1,464 @@
+[
+  {
+    "key": "minna-1",
+    "title": "Minna no Nihongo I",
+    "nodes": [
+      {
+        "key": "1",
+        "title": "Bài 1",
+        "path": [],
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "key": "2",
+        "title": "Bài 2",
+        "path": [],
+        "pages": [
+          5,
+          7
+        ]
+      },
+      {
+        "key": "3",
+        "title": "Bài 3",
+        "path": [],
+        "pages": [
+          8,
+          11
+        ]
+      },
+      {
+        "key": "4",
+        "title": "Bài 4",
+        "path": [],
+        "pages": [
+          12,
+          15
+        ]
+      },
+      {
+        "key": "5",
+        "title": "Bài 5",
+        "path": [],
+        "pages": [
+          16,
+          19
+        ]
+      },
+      {
+        "key": "6",
+        "title": "Bài 6",
+        "path": [],
+        "pages": [
+          20,
+          22
+        ]
+      },
+      {
+        "key": "7",
+        "title": "Bài 7",
+        "path": [],
+        "pages": [
+          23,
+          25
+        ]
+      },
+      {
+        "key": "8",
+        "title": "Bài 8",
+        "path": [],
+        "pages": [
+          26,
+          30
+        ]
+      },
+      {
+        "key": "9",
+        "title": "Bài 9",
+        "path": [],
+        "pages": [
+          31,
+          32
+        ]
+      },
+      {
+        "key": "10",
+        "title": "Bài 10",
+        "path": [],
+        "pages": [
+          33,
+          35
+        ]
+      },
+      {
+        "key": "11",
+        "title": "Bài 11",
+        "path": [],
+        "pages": [
+          37,
+          38
+        ]
+      },
+      {
+        "key": "12",
+        "title": "Bài 12",
+        "path": [],
+        "pages": [
+          39,
+          40
+        ]
+      },
+      {
+        "key": "13",
+        "title": "Bài 13",
+        "path": [],
+        "pages": [
+          41,
+          43
+        ]
+      },
+      {
+        "key": "14",
+        "title": "Bài 14",
+        "path": [],
+        "pages": [
+          44,
+          46
+        ]
+      },
+      {
+        "key": "15",
+        "title": "Bài 15",
+        "path": [],
+        "pages": [
+          47,
+          48
+        ]
+      },
+      {
+        "key": "16",
+        "title": "Bài 16",
+        "path": [],
+        "pages": [
+          49,
+          51
+        ]
+      },
+      {
+        "key": "17",
+        "title": "Bài 17",
+        "path": [],
+        "pages": [
+          52,
+          54
+        ]
+      },
+      {
+        "key": "18",
+        "title": "Bài 18",
+        "path": [],
+        "pages": [
+          55,
+          58
+        ]
+      },
+      {
+        "key": "19",
+        "title": "Bài 19",
+        "path": [],
+        "pages": [
+          59,
+          60
+        ]
+      },
+      {
+        "key": "20",
+        "title": "Bài 20",
+        "path": [],
+        "pages": [
+          61,
+          64
+        ]
+      },
+      {
+        "key": "21",
+        "title": "Bài 21",
+        "path": [],
+        "pages": [
+          66,
+          68
+        ]
+      },
+      {
+        "key": "22",
+        "title": "Bài 22",
+        "path": [],
+        "pages": [
+          69,
+          70
+        ]
+      },
+      {
+        "key": "23",
+        "title": "Bài 23",
+        "path": [],
+        "pages": [
+          71,
+          73
+        ]
+      },
+      {
+        "key": "24",
+        "title": "Bài 24",
+        "path": [],
+        "pages": [
+          74,
+          76
+        ]
+      },
+      {
+        "key": "25",
+        "title": "Bài 25",
+        "path": [],
+        "pages": [
+          77,
+          79
+        ]
+      }
+    ]
+  },
+  {
+    "key": "minna-2",
+    "title": "Minna no Nihongo II",
+    "nodes": [
+      {
+        "key": "26",
+        "title": "Bài 26",
+        "path": [],
+        "pages": [
+          80,
+          82
+        ]
+      },
+      {
+        "key": "27",
+        "title": "Bài 27",
+        "path": [],
+        "pages": [
+          83,
+          86
+        ]
+      },
+      {
+        "key": "28",
+        "title": "Bài 28",
+        "path": [],
+        "pages": [
+          87,
+          89
+        ]
+      },
+      {
+        "key": "29",
+        "title": "Bài 29",
+        "path": [],
+        "pages": [
+          90,
+          91
+        ]
+      },
+      {
+        "key": "30",
+        "title": "Bài 30",
+        "path": [],
+        "pages": [
+          92,
+          94
+        ]
+      },
+      {
+        "key": "31",
+        "title": "Bài 31",
+        "path": [],
+        "pages": [
+          96,
+          99
+        ]
+      },
+      {
+        "key": "32",
+        "title": "Bài 32",
+        "path": [],
+        "pages": [
+          100,
+          102
+        ]
+      },
+      {
+        "key": "33",
+        "title": "Bài 33",
+        "path": [],
+        "pages": [
+          103,
+          107
+        ]
+      },
+      {
+        "key": "34",
+        "title": "Bài 34",
+        "path": [],
+        "pages": [
+          108,
+          110
+        ]
+      },
+      {
+        "key": "35",
+        "title": "Bài 35",
+        "path": [],
+        "pages": [
+          111,
+          113
+        ]
+      },
+      {
+        "key": "36",
+        "title": "Bài 36",
+        "path": [],
+        "pages": [
+          114,
+          115
+        ]
+      },
+      {
+        "key": "37",
+        "title": "Bài 37",
+        "path": [],
+        "pages": [
+          116,
+          118
+        ]
+      },
+      {
+        "key": "38",
+        "title": "Bài 38",
+        "path": [],
+        "pages": [
+          119,
+          122
+        ]
+      },
+      {
+        "key": "39",
+        "title": "Bài 39",
+        "path": [],
+        "pages": [
+          123,
+          125
+        ]
+      },
+      {
+        "key": "40",
+        "title": "Bài 40",
+        "path": [],
+        "pages": [
+          126,
+          128
+        ]
+      },
+      {
+        "key": "41",
+        "title": "Bài 41",
+        "path": [],
+        "pages": [
+          130,
+          135
+        ]
+      },
+      {
+        "key": "42",
+        "title": "Bài 42",
+        "path": [],
+        "pages": [
+          136,
+          139
+        ]
+      },
+      {
+        "key": "43",
+        "title": "Bài 43",
+        "path": [],
+        "pages": [
+          140,
+          142
+        ]
+      },
+      {
+        "key": "44",
+        "title": "Bài 44",
+        "path": [],
+        "pages": [
+          143,
+          145
+        ]
+      },
+      {
+        "key": "45",
+        "title": "Bài 45",
+        "path": [],
+        "pages": [
+          146,
+          148
+        ]
+      },
+      {
+        "key": "46",
+        "title": "Bài 46",
+        "path": [],
+        "pages": [
+          149,
+          152
+        ]
+      },
+      {
+        "key": "47",
+        "title": "Bài 47",
+        "path": [],
+        "pages": [
+          153,
+          155
+        ]
+      },
+      {
+        "key": "48",
+        "title": "Bài 48",
+        "path": [],
+        "pages": [
+          156,
+          159
+        ]
+      },
+      {
+        "key": "49",
+        "title": "Bài 49",
+        "path": [],
+        "pages": [
+          161,
+          167
+        ]
+      },
+      {
+        "key": "50",
+        "title": "Bài 50",
+        "path": [],
+        "pages": [
+          168,
+          170
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "key": "subject",
+    "title": "Chủ đề và chủ thể",
+    "contrast": "は đặt khung câu, が xác định ai hoặc cái gì trong khung ấy.",
+    "members": [
+      "wa",
+      "ga"
+    ]
+  },
+  {
+    "key": "place",
+    "title": "Vị trí",
+    "contrast": "に gắn với nơi tồn tại, で gắn với nơi thực hiện hoạt động.",
+    "members": [
+      "ni.place",
+      "de.place"
+    ]
+  },
+  {
+    "key": "reason",
+    "title": "Lý do",
+    "contrast": "から nêu căn cứ người nói chọn, ので thường trình bày hoàn cảnh mềm hơn.",
+    "members": [
+      "kara",
+      "node"
+    ]
+  },
+  {
+    "key": "goal",
+    "title": "Mục đích",
+    "contrast": "ために hướng tới việc chủ động, ように hướng tới trạng thái hay năng lực.",
+    "members": [
+      "tame",
+      "you.goal"
+    ]
+  },
+  {
+    "key": "recent",
+    "title": "Vừa xong",
+    "contrast": "たところ gắn với mốc vừa kết thúc, たばかり theo cảm nhận về khoảng cách thời gian.",
+    "members": [
+      "tokoro.after",
+      "bakari"
+    ]
+  },
+  {
+    "key": "evidence",
+    "title": "Nguồn thông tin",
+    "contrast": "降りそう dựa vào dấu hiệu, 降るそう thuật lại lời nghe, 降るよう là suy luận từ dữ kiện.",
+    "members": [
+      "sou.look",
+      "sou.report",
+      "you.infer"
+    ]
+  },
+  {
+    "key": "if",
+    "title": "Điều kiện",
+    "contrast": "と nêu quy luật, ば đặt điều kiện, たら linh hoạt cả về thời gian, なら tiếp nhận giả thiết.",
+    "members": [
+      "condition.to",
+      "condition.ba",
+      "condition.tara",
+      "condition.nara"
+    ]
+  },
+  {
+    "key": "gift",
+    "title": "Hướng trao nhận",
+    "contrast": "あげる nhìn từ bên cho ra, くれる hướng về phía mình, もらう lấy người nhận làm chủ thể.",
+    "members": [
+      "ageru",
+      "kureru",
+      "morau"
+    ]
+  },
+  {
+    "key": "state",
+    "title": "Trạng thái và chuẩn bị",
+    "contrast": "開いている mô tả trạng thái, 開けてある gợi ý đã mở sẵn, 開けておく nhấn vào hành động chuẩn bị.",
+    "members": [
+      "teiru.state",
+      "tearu",
+      "teoku"
+    ]
+  },
+  {
+    "key": "limit",
+    "title": "Giới hạn",
+    "contrast": "だけ dùng được với khẳng định, しか đi với phủ định.",
+    "members": [
+      "dake",
+      "shika"
+    ]
+  },
+  {
+    "key": "timing",
+    "title": "Trình tự",
+    "contrast": "てから nhấn việc trước là tiền đề, あとで chủ yếu xác định thứ tự.",
+    "members": [
+      "after.te",
+      "after.ta"
+    ]
+  }
+]

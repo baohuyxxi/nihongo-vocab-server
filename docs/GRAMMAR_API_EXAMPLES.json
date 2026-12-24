@@ -1,0 +1,849 @@
+{
+  "version": {
+    "success": true,
+    "message": "Success",
+    "data": {
+      "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc",
+      "schemaVersion": 2
+    }
+  },
+  "stats": {
+    "success": true,
+    "message": "Success",
+    "data": {
+      "items": 161,
+      "books": 2,
+      "entries": 164,
+      "categories": [
+        "bắt buộc",
+        "bị động",
+        "bổ nghĩa",
+        "chia thể",
+        "cho nhận",
+        "cho phép",
+        "chuẩn bị",
+        "chỉ định",
+        "cách thức",
+        "câu hỏi",
+        "cảm giác",
+        "cấm",
+        "danh từ hóa",
+        "di chuyển",
+        "dự định",
+        "giải thích",
+        "giới hạn",
+        "hoàn tất",
+        "khiêm nhường ngữ",
+        "khả năng",
+        "kinh nghiệm",
+        "kính ngữ",
+        "liên kết",
+        "liệt kê",
+        "lịch sự",
+        "lời khuyên",
+        "lời mời",
+        "lựa chọn",
+        "mong muốn",
+        "mục đích",
+        "mức độ",
+        "nghịch ý",
+        "nguyên nhân",
+        "nhượng bộ",
+        "phỏng đoán",
+        "phủ định",
+        "sai khiến",
+        "so sánh",
+        "số lượng",
+        "sở thích",
+        "thay đổi",
+        "thói quen",
+        "thể điều kiện",
+        "thời gian",
+        "tiếc nuối",
+        "tiếp diễn",
+        "truyền đạt",
+        "truyền đạt thông tin",
+        "trạng thái",
+        "trải nghiệm",
+        "trợ từ",
+        "tình huống",
+        "xác nhận",
+        "yêu cầu",
+        "ý kiến",
+        "đề nghị",
+        "địa điểm",
+        "đồng thời"
+      ],
+      "levels": {
+        "N5": 84,
+        "N4": 77,
+        "N3": 0,
+        "N2": 0,
+        "N1": 0
+      }
+    },
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "curricula": {
+    "success": true,
+    "message": "Success",
+    "data": [
+      {
+        "key": "minna-1",
+        "title": "Minna no Nihongo I",
+        "total": 25
+      },
+      {
+        "key": "minna-2",
+        "title": "Minna no Nihongo II",
+        "total": 25
+      }
+    ],
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "curricula/minna-2": {
+    "success": true,
+    "message": "Success",
+    "data": {
+      "key": "minna-2",
+      "nodes": [
+        {
+          "key": "26",
+          "title": "Bài 26",
+          "path": [],
+          "pages": [
+            80,
+            82
+          ],
+          "count": 3
+        },
+        {
+          "key": "27",
+          "title": "Bài 27",
+          "path": [],
+          "pages": [
+            83,
+            86
+          ],
+          "count": 4
+        },
+        {
+          "key": "28",
+          "title": "Bài 28",
+          "path": [],
+          "pages": [
+            87,
+            89
+          ],
+          "count": 3
+        },
+        {
+          "key": "29",
+          "title": "Bài 29",
+          "path": [],
+          "pages": [
+            90,
+            91
+          ],
+          "count": 3
+        },
+        {
+          "key": "30",
+          "title": "Bài 30",
+          "path": [],
+          "pages": [
+            92,
+            94
+          ],
+          "count": 4
+        },
+        {
+          "key": "31",
+          "title": "Bài 31",
+          "path": [],
+          "pages": [
+            96,
+            99
+          ],
+          "count": 4
+        },
+        {
+          "key": "32",
+          "title": "Bài 32",
+          "path": [],
+          "pages": [
+            100,
+            102
+          ],
+          "count": 3
+        },
+        {
+          "key": "33",
+          "title": "Bài 33",
+          "path": [],
+          "pages": [
+            103,
+            107
+          ],
+          "count": 3
+        },
+        {
+          "key": "34",
+          "title": "Bài 34",
+          "path": [],
+          "pages": [
+            108,
+            110
+          ],
+          "count": 3
+        },
+        {
+          "key": "35",
+          "title": "Bài 35",
+          "path": [],
+          "pages": [
+            111,
+            113
+          ],
+          "count": 2
+        },
+        {
+          "key": "36",
+          "title": "Bài 36",
+          "path": [],
+          "pages": [
+            114,
+            115
+          ],
+          "count": 3
+        },
+        {
+          "key": "37",
+          "title": "Bài 37",
+          "path": [],
+          "pages": [
+            116,
+            118
+          ],
+          "count": 2
+        },
+        {
+          "key": "38",
+          "title": "Bài 38",
+          "path": [],
+          "pages": [
+            119,
+            122
+          ],
+          "count": 3
+        },
+        {
+          "key": "39",
+          "title": "Bài 39",
+          "path": [],
+          "pages": [
+            123,
+            125
+          ],
+          "count": 3
+        },
+        {
+          "key": "40",
+          "title": "Bài 40",
+          "path": [],
+          "pages": [
+            126,
+            128
+          ],
+          "count": 4
+        },
+        {
+          "key": "41",
+          "title": "Bài 41",
+          "path": [],
+          "pages": [
+            130,
+            135
+          ],
+          "count": 3
+        },
+        {
+          "key": "42",
+          "title": "Bài 42",
+          "path": [],
+          "pages": [
+            136,
+            139
+          ],
+          "count": 2
+        },
+        {
+          "key": "43",
+          "title": "Bài 43",
+          "path": [],
+          "pages": [
+            140,
+            142
+          ],
+          "count": 2
+        },
+        {
+          "key": "44",
+          "title": "Bài 44",
+          "path": [],
+          "pages": [
+            143,
+            145
+          ],
+          "count": 5
+        },
+        {
+          "key": "45",
+          "title": "Bài 45",
+          "path": [],
+          "pages": [
+            146,
+            148
+          ],
+          "count": 2
+        },
+        {
+          "key": "46",
+          "title": "Bài 46",
+          "path": [],
+          "pages": [
+            149,
+            152
+          ],
+          "count": 5
+        },
+        {
+          "key": "47",
+          "title": "Bài 47",
+          "path": [],
+          "pages": [
+            153,
+            155
+          ],
+          "count": 3
+        },
+        {
+          "key": "48",
+          "title": "Bài 48",
+          "path": [],
+          "pages": [
+            156,
+            159
+          ],
+          "count": 3
+        },
+        {
+          "key": "49",
+          "title": "Bài 49",
+          "path": [],
+          "pages": [
+            161,
+            167
+          ],
+          "count": 4
+        },
+        {
+          "key": "50",
+          "title": "Bài 50",
+          "path": [],
+          "pages": [
+            168,
+            170
+          ],
+          "count": 3
+        }
+      ],
+      "title": "Minna no Nihongo II"
+    },
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "items?book=minna-2&lesson=46&limit=1": {
+    "success": true,
+    "message": "Success",
+    "data": [
+      {
+        "key": "tokoro.before",
+        "pattern": "Vるところです",
+        "meaning": "Sắp làm",
+        "groupKey": "tokoro",
+        "categories": [
+          "thời gian"
+        ],
+        "jlpt": "N4",
+        "locations": [
+          {
+            "node": "46",
+            "book": "minna-2",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc",
+    "total": 5,
+    "page": 1,
+    "limit": 1
+  },
+  "items/tokoro.after": {
+    "success": true,
+    "message": "Success",
+    "data": {
+      "key": "tokoro.after",
+      "aliases": [
+        "たところ"
+      ],
+      "categories": [
+        "thời gian"
+      ],
+      "examples": [
+        {
+          "jp": "今、窓を閉めたところです。",
+          "vi": "Tôi vừa đóng cửa sổ xong.",
+          "hiragana": "いま、まどをしめたところです。",
+          "grammarHighlight": "閉めたところです",
+          "segments": [
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "閉",
+              "reading": "し"
+            },
+            {
+              "text": "めたところです。"
+            }
+          ]
+        }
+      ],
+      "explanation": "Chỉ thời điểm ngay sau khi xong việc, thường đi với たった今.",
+      "formations": [
+        "Vたところです"
+      ],
+      "groupKey": "tokoro",
+      "jlpt": "N4",
+      "keywords": [],
+      "meaning": "Vừa mới làm xong",
+      "notes": [],
+      "pattern": "Vたところです",
+      "related": [
+        {
+          "key": "bakari",
+          "pattern": "Vたばかりです",
+          "meaning": "Vừa mới làm",
+          "groupKey": "bakari",
+          "categories": [
+            "thời gian"
+          ],
+          "jlpt": "N4",
+          "locations": [
+            {
+              "node": "46",
+              "book": "minna-2",
+              "order": 4
+            }
+          ]
+        }
+      ],
+      "requires": [
+        {
+          "key": "ta",
+          "pattern": "Vた",
+          "meaning": "Thể た",
+          "groupKey": "ta",
+          "categories": [
+            "chia thể"
+          ],
+          "jlpt": "N5",
+          "locations": [
+            {
+              "node": "19",
+              "book": "minna-1",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "romaji": "ta tokoro desu",
+      "rows": [],
+      "locations": [
+        {
+          "node": "46",
+          "book": "minna-2",
+          "order": 3
+        }
+      ],
+      "siblings": [
+        {
+          "key": "tokoro.before",
+          "pattern": "Vるところです",
+          "meaning": "Sắp làm",
+          "groupKey": "tokoro",
+          "categories": [
+            "thời gian"
+          ],
+          "jlpt": "N4",
+          "locations": [
+            {
+              "node": "46",
+              "book": "minna-2",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "key": "tokoro.during",
+          "pattern": "Vているところです",
+          "meaning": "Đang làm dở",
+          "groupKey": "tokoro",
+          "categories": [
+            "tiếp diễn"
+          ],
+          "jlpt": "N4",
+          "locations": [
+            {
+              "node": "46",
+              "book": "minna-2",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "key": "recent",
+          "contrast": "たところ gắn với mốc vừa kết thúc, たばかり theo cảm nhận về khoảng cách thời gian.",
+          "members": [
+            "tokoro.after",
+            "bakari"
+          ],
+          "title": "Vừa xong"
+        }
+      ]
+    },
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "search?q=雨が降りそうです。&limit=1": {
+    "success": true,
+    "message": "Success",
+    "data": [
+      {
+        "key": "sou.look",
+        "pattern": "～そうです",
+        "meaning": "Có vẻ, sắp xảy ra",
+        "groupKey": "sou",
+        "categories": [
+          "phỏng đoán"
+        ],
+        "jlpt": "N4",
+        "locations": [
+          {
+            "node": "43",
+            "book": "minna-2",
+            "order": 1
+          }
+        ],
+        "type": "sentence",
+        "matched": "りそうです",
+        "score": 95
+      }
+    ],
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc",
+    "total": 1,
+    "page": 1,
+    "limit": 1
+  },
+  "suggest?q=nakereba&limit=1": {
+    "success": true,
+    "message": "Success",
+    "data": [
+      {
+        "key": "must",
+        "pattern": "Vなければなりません",
+        "meaning": "Phải làm"
+      }
+    ],
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc",
+    "total": 1,
+    "page": 1,
+    "limit": 1
+  },
+  "comparisons": {
+    "success": true,
+    "message": "Success",
+    "data": [
+      {
+        "key": "evidence",
+        "contrast": "降りそう dựa vào dấu hiệu, 降るそう thuật lại lời nghe, 降るよう là suy luận từ dữ kiện.",
+        "members": [
+          "sou.look",
+          "sou.report",
+          "you.infer"
+        ],
+        "title": "Nguồn thông tin"
+      },
+      {
+        "key": "gift",
+        "contrast": "あげる nhìn từ bên cho ra, くれる hướng về phía mình, もらう lấy người nhận làm chủ thể.",
+        "members": [
+          "ageru",
+          "kureru",
+          "morau"
+        ],
+        "title": "Hướng trao nhận"
+      },
+      {
+        "key": "goal",
+        "contrast": "ために hướng tới việc chủ động, ように hướng tới trạng thái hay năng lực.",
+        "members": [
+          "tame",
+          "you.goal"
+        ],
+        "title": "Mục đích"
+      },
+      {
+        "key": "if",
+        "contrast": "と nêu quy luật, ば đặt điều kiện, たら linh hoạt cả về thời gian, なら tiếp nhận giả thiết.",
+        "members": [
+          "condition.to",
+          "condition.ba",
+          "condition.tara",
+          "condition.nara"
+        ],
+        "title": "Điều kiện"
+      },
+      {
+        "key": "limit",
+        "contrast": "だけ dùng được với khẳng định, しか đi với phủ định.",
+        "members": [
+          "dake",
+          "shika"
+        ],
+        "title": "Giới hạn"
+      },
+      {
+        "key": "place",
+        "contrast": "に gắn với nơi tồn tại, で gắn với nơi thực hiện hoạt động.",
+        "members": [
+          "ni.place",
+          "de.place"
+        ],
+        "title": "Vị trí"
+      },
+      {
+        "key": "reason",
+        "contrast": "から nêu căn cứ người nói chọn, ので thường trình bày hoàn cảnh mềm hơn.",
+        "members": [
+          "kara",
+          "node"
+        ],
+        "title": "Lý do"
+      },
+      {
+        "key": "recent",
+        "contrast": "たところ gắn với mốc vừa kết thúc, たばかり theo cảm nhận về khoảng cách thời gian.",
+        "members": [
+          "tokoro.after",
+          "bakari"
+        ],
+        "title": "Vừa xong"
+      },
+      {
+        "key": "state",
+        "contrast": "開いている mô tả trạng thái, 開けてある gợi ý đã mở sẵn, 開けておく nhấn vào hành động chuẩn bị.",
+        "members": [
+          "teiru.state",
+          "tearu",
+          "teoku"
+        ],
+        "title": "Trạng thái và chuẩn bị"
+      },
+      {
+        "key": "subject",
+        "contrast": "は đặt khung câu, が xác định ai hoặc cái gì trong khung ấy.",
+        "members": [
+          "wa",
+          "ga"
+        ],
+        "title": "Chủ đề và chủ thể"
+      },
+      {
+        "key": "timing",
+        "contrast": "てから nhấn việc trước là tiền đề, あとで chủ yếu xác định thứ tự.",
+        "members": [
+          "after.te",
+          "after.ta"
+        ],
+        "title": "Trình tự"
+      }
+    ],
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "comparisons/recent": {
+    "success": true,
+    "message": "Success",
+    "data": {
+      "key": "recent",
+      "contrast": "たところ gắn với mốc vừa kết thúc, たばかり theo cảm nhận về khoảng cách thời gian.",
+      "members": [
+        {
+          "key": "tokoro.after",
+          "aliases": [
+            "たところ"
+          ],
+          "categories": [
+            "thời gian"
+          ],
+          "examples": [
+            {
+              "jp": "今、窓を閉めたところです。",
+              "vi": "Tôi vừa đóng cửa sổ xong.",
+              "hiragana": "いま、まどをしめたところです。",
+              "grammarHighlight": "閉めたところです",
+              "segments": [
+                {
+                  "text": "今",
+                  "reading": "いま"
+                },
+                {
+                  "text": "、"
+                },
+                {
+                  "text": "窓",
+                  "reading": "まど"
+                },
+                {
+                  "text": "を"
+                },
+                {
+                  "text": "閉",
+                  "reading": "し"
+                },
+                {
+                  "text": "めたところです。"
+                }
+              ]
+            }
+          ],
+          "explanation": "Chỉ thời điểm ngay sau khi xong việc, thường đi với たった今.",
+          "formations": [
+            "Vたところです"
+          ],
+          "groupKey": "tokoro",
+          "jlpt": "N4",
+          "keywords": [],
+          "meaning": "Vừa mới làm xong",
+          "notes": [],
+          "pattern": "Vたところです",
+          "related": [
+            "bakari"
+          ],
+          "requires": [
+            "ta"
+          ],
+          "romaji": "ta tokoro desu",
+          "rows": []
+        },
+        {
+          "key": "bakari",
+          "aliases": [
+            "たばかり",
+            "ばかり"
+          ],
+          "categories": [
+            "thời gian"
+          ],
+          "examples": [
+            {
+              "jp": "先週、仕事を始めたばかりです。",
+              "vi": "Tôi mới bắt đầu công việc tuần trước.",
+              "hiragana": "せんしゅう、しごとをはじめたばかりです。"
+            }
+          ],
+          "explanation": "Khoảng thời gian được xem là ngắn theo cảm nhận, kể cả khi đã qua vài tuần.",
+          "formations": [
+            "Vたばかりです"
+          ],
+          "groupKey": "bakari",
+          "jlpt": "N4",
+          "keywords": [],
+          "meaning": "Vừa mới làm",
+          "notes": [],
+          "pattern": "Vたばかりです",
+          "related": [
+            "tokoro.after"
+          ],
+          "requires": [
+            "ta"
+          ],
+          "romaji": "ta bakari desu",
+          "rows": []
+        }
+      ],
+      "title": "Vừa xong"
+    },
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "index": {
+    "success": true,
+    "message": "Success",
+    "data": [
+      {
+        "key": "adj.i",
+        "pattern": "Aい＋N",
+        "meaning": "Tính từ đuôi い",
+        "groupKey": "adj",
+        "categories": [
+          "chia thể"
+        ],
+        "jlpt": "N5",
+        "locations": [
+          {
+            "node": "8",
+            "book": "minna-1",
+            "order": 1
+          }
+        ],
+        "terms": {
+          "pattern": [
+            "aいn"
+          ],
+          "alias": [
+            "いn",
+            "ikeiyoushi"
+          ],
+          "keyword": [],
+          "category": [
+            "chiathe",
+            "adj",
+            "n5",
+            "bai8"
+          ],
+          "meaning": [
+            "tinhtuduoiい"
+          ]
+        }
+      }
+    ],
+    "version": "bf6a18b337239d09e5d927d15f69ee6605039cce3dc059ae1eba7c67b8b70bcc"
+  },
+  "items/missing": {
+    "success": false,
+    "message": "Not found"
+  }
+}
