@@ -10,9 +10,9 @@ Nguồn chuẩn nằm trong data/grammar. Bốn file JSON UTF-8 đều là mản
 ## Sách và bài mới
 
 1. Chọn mã sách có ấn bản. Thêm node theo thứ tự. Nếu chỉ thêm bài vào sách cũ, giữ tất cả node khác. Sách N3/N2/N1 dùng cùng cấu trúc. Gán nhãn theo từng nghĩa và duyệt riêng.
-2. Tìm key hiện có trước khi biên soạn lại. Nếu trùng nghĩa chỉ thêm entry. Nếu khác sắc thái và điều kiện dùng, tạo mục riêng và liên kết bằng groupKey. Soạn câu mới, bản dịch và nghĩa tiếng Việt. Tự học có thể thêm item chưa gắn bài.
-3. Chạy validation rồi dry run. Với dữ liệu hoàn toàn mới có phụ thuộc chéo, nhập toàn bộ cùng lúc. Phạm vi hẹp yêu cầu các khóa ngoài phạm vi đã tồn tại. Scope bài dùng cả --book và --lesson, cập nhật node và item thuộc bài đó. Một item dùng chung thay đổi ở mọi sách. Nhóm so sánh được nhập qua lần toàn bộ hoặc admin.
-4. So khớp DB và số thay đổi dự kiến trước khi apply. Chạy audit sau cập nhật. CLI đọc cả bộ nguồn, kiểm tra Minna 1–50 như regression riêng. Đồng bộ thay đổi từ admin về JSON trước lần import tiếp theo vì cùng key sẽ bị cập nhật theo file.
+2. Tìm key hiện có trước khi biên soạn lại. Nếu trùng nghĩa thường chỉ thêm entry. Riêng n3-notes giữ key độc lập theo sách, kể cả mẫu đã có ở Minna. Nếu khác sắc thái và điều kiện dùng, tạo mục riêng và liên kết bằng groupKey. Soạn câu mới, bản dịch và nghĩa tiếng Việt. Tự học có thể thêm item chưa gắn bài.
+3. Chạy validation rồi dry run. Với dữ liệu hoàn toàn mới có phụ thuộc chéo, nhập toàn bộ cùng lúc. Phạm vi hẹp yêu cầu các khóa ngoài phạm vi đã tồn tại. Scope bài dùng cả --book và --lesson, cập nhật node và item thuộc bài đó. Một item dùng chung thay đổi ở mọi sách. Import cả sách cũng nhập nhóm so sánh có key bắt đầu bằng mã sách kèm dấu chấm và toàn bộ thành viên thuộc sách. Nhóm khác dùng import toàn bộ hoặc admin.
+4. So khớp DB và số thay đổi dự kiến trước khi apply. Chạy audit sau cập nhật. CLI đọc cả bộ nguồn. Test hồi quy kiểm tra Minna riêng. Đồng bộ thay đổi từ admin về JSON trước lần import tiếp theo vì cùng key sẽ bị cập nhật theo file.
 
 ```sh
 node src/scripts/grammarV2.js
@@ -24,4 +24,4 @@ node src/scripts/grammarV2.js --apply
 node src/scripts/grammarV2.js --audit
 ```
 
-Không cờ là offline. --backup chỉ ghi file cục bộ. --apply hỗ trợ hai cờ phạm vi như dry run, tự sao lưu V1 và tạo index V2 trước transaction. --audit đọc lại V2, đối chiếu hash, replay dry run và index. CLI chỉ chấp nhận nihongo_vocab. Các phép merge không xóa hàng khi bỏ khỏi JSON. Thay đổi key, chuyển sang node khác kèm xóa vị trí cũ hoặc thu hồi nội dung cần quy trình riêng, không tự động xóa. Sao lưu V1 không thay thế backup V2 trước khi sửa hàng loạt. Lưu riêng JSON và version đã duyệt.
+Không cờ là offline. --backup sao lưu V1. Dùng --backup-v2 để lưu dữ liệu và index của cả năm collection V2 vào backups/grammar. --apply hỗ trợ hai cờ phạm vi như dry run, tự sao lưu V2 và tạo index V2 trước transaction. --audit đọc lại V2, đối chiếu hash, replay dry run và index. CLI chỉ chấp nhận nihongo_vocab. Các phép merge không xóa hàng khi bỏ khỏi JSON. Thay đổi key, chuyển sang node khác kèm xóa vị trí cũ hoặc thu hồi nội dung cần quy trình riêng, không tự động xóa. Sao lưu V1 không thay thế backup V2 trước khi sửa hàng loạt. Lưu riêng JSON và version đã duyệt.

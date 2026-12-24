@@ -460,5 +460,65 @@
         ]
       }
     ]
+  },
+  {
+    "key": "n3-notes",
+    "title": "Sổ tay ngữ pháp N3",
+    "nodes": [
+      {
+        "key": "1",
+        "title": "Bài 1 — Mục đích, điều kiện và thời điểm",
+        "path": [],
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "key": "2",
+        "title": "Bài 2 — Văn nói, đặc trưng và trọng tâm",
+        "path": [],
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "key": "3",
+        "title": "Bài 3 — Chủ đề, đối tượng và sự thay đổi",
+        "path": [],
+        "pages": [
+          7,
+          9
+        ]
+      },
+      {
+        "key": "4",
+        "title": "Bài 4 — Phương tiện, nguyên nhân và kết quả",
+        "path": [],
+        "pages": [
+          10,
+          12
+        ]
+      },
+      {
+        "key": "5",
+        "title": "Bài 5 — Biểu hiện và giai đoạn hành động",
+        "path": [],
+        "pages": [
+          13,
+          15
+        ]
+      },
+      {
+        "key": "6",
+        "title": "Bài 6 — Phỏng đoán, cảm thán và điều kiện",
+        "path": [],
+        "pages": [
+          16,
+          17
+        ]
+      }
+    ]
   }
 ]

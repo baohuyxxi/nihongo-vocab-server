@@ -12,11 +12,81 @@ import { search, buildIndex } from "../src/services/grammarSearch.js";
 
 const data = Object.fromEntries(groups.map(n => [n, JSON.parse(readFileSync("data/grammar/" + n + ".json"))]));
 const index = buildIndex(data);
+const n3Cases = [
+  ["okage de","okage-de"], ["nhờ có","okage-de"], ["tuy theo","ni-yotte.variation"],
+  ["オカゲデ","okage-de"], ["お陰で","okage-de"], ["Vる ＋ ようにする","you-ni.effort"],
+  ["雨がやみそうにない","sou-ni-nai"], ["日本語について調べています","ni-tsuite"],
+  ["練習すればするほど上手になります","ba-hodo"], ["友達のおかげで合格できました","okage-de"],
+  ["人によって考え方が違う","ni-yotte.variation"], ["地震によって家が壊れた","ni-yotte.cause"],
+  ["指示に従ってください","ni-shitagatte.follow"], ["成長するにしたがって変わる","ni-shitagatte.change"]
+];
+
+test("N3 lessons, readings, comparisons and sentence senses", () => {
+  const items = data.items.filter(i => i.key.startsWith("n3-notes."));
+  const entries = data.entries.filter(e => e.book === "n3-notes");
+  const lessons = data.books.find(b => b.key === "n3-notes").nodes;
+  assert.deepEqual(lessons.slice(0,6).map(n => entries.filter(e => e.node === n.key).length),[9,6,7,7,7,6]);
+  const keys = new Set(entries.filter(e => +e.node <= 6).map(e => e.grammar));
+  assert.equal(keys.size,42);
+  assert.equal(data.comparisons.filter(c => c.key.startsWith("n3-notes.") && c.members.every(k => keys.has(k))).length,10);
+  assert.equal(search(index,"日本語について調べています")[0].key,"n3-notes.ni-tsuite");
+  const ix = index.filter(x => x.preview.locations.some(l => l.book === "n3-notes"));
+  for (const item of items.filter(i => keys.has(i.key))) {
+    assert.equal(item.jlpt,"N3");
+    assert.equal(item.examples.length,2);
+    for (const e of item.examples) {
+      assert(e.segments.length && e.hiragana && e.vi);
+      assert.equal(search(ix,e.jp,"sentence")[0]?.key,item.key,e.jp);
+    }
+  }
+  for (const [q,key] of n3Cases) assert.equal(search(ix,q)[0]?.key,"n3-notes."+key,q);
+  assert.equal(search(ix,"にしたがって","exact").length,2);
+  assert.throws(() => merge(data,{items:[items[0],items[0]]}),/Duplicate/);
+  assert.throws(() => merge(data,{items:[{...items[0],related:["missing"]}]}),/invalid relation/);
+});
+
+test("N3 HTTP curriculum, filtering, search and suggestions", async t => {
+  let store = { read: async () => data, versionOf: async () => "fixture" };
+  if (process.env.GRAMMAR_LIVE_READ === "1") {
+    const { default: dotenv } = await import("dotenv");
+    dotenv.config({quiet:true});
+    await mongoose.connect(process.env.MONGO_URI,{autoIndex:false,autoCreate:false});
+    t.after(() => mongoose.disconnect());
+    assert.equal(mongoose.connection.name,"nihongo_vocab");
+    store = undefined;
+  }
+  const app = express();
+  app.use("/api/grammar/v2",createGrammarRouter(store));
+  const server = app.listen(0,"127.0.0.1");
+  t.after(() => server.close());
+  await once(server,"listening");
+  const get = async path => {
+    const response = await fetch("http://127.0.0.1:"+server.address().port+"/api/grammar/v2"+path);
+    assert.equal(response.status,200,path);
+    return (await response.json()).data;
+  };
+  const entries = data.entries.filter(e => e.book === "n3-notes");
+  assert.equal((await get("/stats")).levels.N3,data.items.filter(i=>i.jlpt==="N3").length);
+  const book = await get("/curricula/n3-notes");
+  assert.equal((await get("/curricula")).find(b=>b.key===book.key).total,book.nodes.length);
+  for (const node of book.nodes) {
+    const rows = await get("/items?book=n3-notes&jlpt=N3&limit=100&lesson="+node.key);
+    assert.equal(rows.length,node.count);
+    assert.deepEqual(rows.map(i=>i.key),entries.filter(e=>e.node===node.key).sort((a,b)=>a.order-b.order).map(e=>e.grammar));
+  }
+  assert.equal((await get("/comparisons")).length,data.comparisons.length);
+  for (const [q,key] of n3Cases) {
+    const query = "?book=n3-notes&jlpt=N3&q="+encodeURIComponent(q);
+    for (const path of ["/search","/suggest"]) assert.equal((await get(path+query))[0]?.key,"n3-notes."+key,q);
+  }
+  assert.equal((await get("/search?book=n3-notes&lesson=4&q=にしたがって")).length,0);
+  assert.equal((await get("/search?book=n3-notes&lesson=3&q=にしたがって&mode=exact")).length,2);
+});
 test("Grammar integrity, references and idempotent merge", () => {
   const first = merge(empty(),data);
   assert.deepEqual(first.warnings,[]);
   assert.deepEqual(merge(first.next,data),first);
-  assert.equal(data.books.flatMap(b => b.nodes).length,50);
+  assert.equal(data.books.filter(b => b.key.startsWith("minna-")).flatMap(b => b.nodes).length,50);
   const patch = { items: [{ ...data.items[0], meaning:"Changed" }] };
   const updated = merge(first.next,patch);
   assert.notEqual(first.version,updated.version);
@@ -39,10 +109,11 @@ test("Grammar publish dry-run, scoped replay, order swap and rejected stale writ
   // No connection or MongoDB operations. Only the five V2 models have a write adapter.
   const db = mongoose.connection;
   assert.equal(db.readyState,0);
-  await assert.rejects(publish(data), /Unexpected database/);
   const oldName = db.name;
-  db.name = "nihongo_vocab";
   t.after(() => { db.name = oldName; });
+  db.name = "wrong_database";
+  await assert.rejects(publish(data), /Unexpected database/);
+  db.name = "nihongo_vocab";
   const session = {};
   t.mock.method(db,"transaction",fn => fn(session));
   let version = "empty", writes = 0;
@@ -135,8 +206,8 @@ test("Grammar routes, cache and admin access", async t => {
     assert.equal(response.status,status,url);
     if (status !== 304) return response.json();
   }
-  assert.equal((await get("/stats")).data.books,2);
-  assert.equal((await get("/curricula")).data.length,2);
+  assert.equal((await get("/stats")).data.books,data.books.length);
+  assert.equal((await get("/curricula")).data.length,data.books.length);
   assert.equal((await get("/curricula/minna-2")).data.nodes.length,25);
   assert.equal((await get("/items?lesson=46&book=minna-2&jlpt=N4&limit=2&page=2")).data[0].key,"tokoro.after");
   assert.equal((await get("/items?category=thời%20gian&lesson=46")).total,3);
