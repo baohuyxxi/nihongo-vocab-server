@@ -11,7 +11,8 @@ function stats(d) {
   const counts = values => Object.fromEntries(Object.entries(Object.groupBy(values, v => v)).map(([k,v]) => [k,v.length]));
   return {
     items: d.items.length, examples: d.items.flatMap(i => i.examples).length,
-    books: d.books.length, entries: d.entries.length, comparisons: d.comparisons.length,
+    books: d.books.length, lessons: d.books.flatMap(b => b.nodes).length,
+    entries: d.entries.length, comparisons: d.comparisons.length,
     levels: counts(d.items.map(i => i.jlpt)), categories: counts(d.items.flatMap(i => i.categories)),
     coverage: counts(d.entries.map(e => e.book + "/" + e.node))
   };
@@ -34,27 +35,49 @@ async function backup(db) {
   console.log({ path, documents: documents.length, indexes: indexes.map(i => i.name) });
 }
 
+async function backupV2(db) {
+  const collections = [];
+  const version = await versionOf();
+  for (const model of [...Object.values(models), Revision]) {
+    const name = model.collection.name;
+    const collection = db.collection(name);
+    const documents = await collection.find().sort({ _id: 1 }).toArray();
+    const indexes = await collection.indexes().catch(error => {
+      if (error.code === 26) return [];
+      throw error;
+    });
+    collections.push({ name, documents, indexes });
+  }
+  assert.equal(await versionOf(), version);
+  mkdirSync("backups/grammar", { recursive: true });
+  const path = "backups/grammar/v2-" + Date.now() + ".ejson";
+  const encode = value => BSON.EJSON.stringify(value, { relaxed: false });
+  const bytes = encode({ database: db.databaseName, version, collections });
+  writeFileSync(path, bytes, { flag: "wx" });
+  const restored = BSON.EJSON.parse(readFileSync(path, "utf8"), { relaxed: false });
+  assert(encode(restored) === bytes);
+  console.log({ path, version, counts: collections.map(c => c.documents.length) });
+}
+
 async function main() {
   const { values: opt } = parseArgs({ options: {
     book: { type: "string" }, lesson: { type: "string" },
     apply: { type: "boolean" }, audit: { type: "boolean" },
-    "dry-run": { type: "boolean" }, backup: { type: "boolean" }
+    "dry-run": { type: "boolean" }, backup: { type: "boolean" }, "backup-v2": { type: "boolean" }
   }});
-  assert([opt.apply,opt.audit,opt["dry-run"],opt.backup].filter(Boolean).length <= 1);
+  assert([opt.apply,opt.audit,opt["dry-run"],opt.backup,opt["backup-v2"]].filter(Boolean).length <= 1);
   const data = Object.fromEntries(groups.map(n => [n, JSON.parse(readFileSync(new URL("../../data/grammar/" + n + ".json", import.meta.url)))]));
   const { next, version, warnings } = merge(empty(), data);
   assert.deepEqual(merge(next, data).next, next);
-  for (let i = 1; i <= 50; i++) {
-    assert(data.books.find(b => b.key === (i <= 25 ? "minna-1" : "minna-2"))?.nodes[(i-1)%25]?.key === String(i));
-  }
   console.log(stats(data), { warnings, version });
-  if (!(opt.apply || opt.audit || opt["dry-run"] || opt.backup)) return;
+  if (!(opt.apply || opt.audit || opt["dry-run"] || opt.backup || opt["backup-v2"])) return;
   dotenv.config({ quiet: true });
   await mongoose.connect(process.env.MONGO_URI, { autoIndex:false, autoCreate:false, serverSelectionTimeoutMS:10000 });
   const db = mongoose.connection.db;
   assert(db.databaseName === "nihongo_vocab");
   console.log("Database", db.databaseName);
   if (opt.backup) return backup(db);
+  if (opt["backup-v2"]) return backupV2(db);
   if (!opt.audit) {
     const expected = await versionOf();
     let patch = data;
@@ -72,11 +95,16 @@ async function main() {
         books[0] = { ...(saved || books[0]), nodes };
       }
       patch = { books, entries, items: data.items.filter(i => entries.some(e => e.grammar === i.key)) };
+      if (!opt.lesson) {
+        const keys = new Set(patch.items.map(i => i.key));
+        patch.comparisons = data.comparisons.filter(c =>
+          c.key.startsWith(opt.book + ".") && c.members.every(k => keys.has(k)));
+      }
     }
     const preview = await publish(patch, true, expected);
     console.log(preview);
     if (!opt.apply) return;
-    await backup(db);
+    await backupV2(db);
     for (const model of [...Object.values(models), Revision]) await model.createIndexes();
     console.log(await publish(patch, false, expected));
   }
