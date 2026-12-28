@@ -13,6 +13,14 @@ import { YASASHI } from "../services/yasashiKanji.service.js";
 
 const root = new URL("../../data/imports/yasashi-kanji/", import.meta.url);
 const key = v => JSON.stringify([v.word, v.hiragana, v.meaning]);
+// Manually compared chapter 3 glosses. Only reuse an exact existing sense.
+const chapter3Glosses = new Map([
+  ["箱","はこ","hộp, thùng","cái hộp"],
+  ["常識","じょうしき","lẽ thường, kiến thức thông thường","kiến thức thông thường; lẽ thường"],
+  ["非常に","ひじょうに","vô cùng, rất","rất, cực kỳ"],
+  ["向かう","むかう","đi về phía, hướng tới","hướng đến"],
+  ["表情","ひょうじょう","biểu cảm, nét mặt","nét mặt, biểu cảm"],
+].map(([word,hiragana,meaning,old])=>[key({word,hiragana,meaning}),key({word,hiragana,meaning:old})]));
 const text = s => typeof s === "string" && s.trim() && !s.includes("�");
 const position = n => Number.isInteger(n) && n > 0 && n < 100;
 
@@ -117,6 +125,7 @@ export async function plan(books, session = null) {
       for (const v of k.vocabulary) {
         const {word,hiragana,meaning,hanViet,examples}=v;
         let doc=vocab.get(key(v));
+        if (!doc && chapter===3) doc=vocab.get(chapter3Glosses.get(key(v)));
         if (!doc) {
           if (words.some(w=>w.word===word)) conflicts.add(word+".reading/meaning");
           const _id=new mongoose.Types.ObjectId(createHash("sha256").update(YASASHI+key(v)).digest("hex").slice(0,24));

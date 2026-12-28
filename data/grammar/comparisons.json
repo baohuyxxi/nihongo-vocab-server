@@ -102,5 +102,108 @@
       "after.te",
       "after.ta"
     ]
+  },
+  {
+    "key": "n3-notes.compare.you-ni",
+    "title": "ように: mục đích, cố gắng và thói quen",
+    "contrast": "ように nêu kết quả mong muốn; ようにする nêu nỗ lực điều chỉnh; ようにしている nhấn mạnh nỗ lực được duy trì.",
+    "members": [
+      "n3-notes.you-ni.purpose",
+      "n3-notes.you-ni.effort",
+      "n3-notes.you-ni.habit"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.recent",
+    "title": "Các thời điểm với ところ và ばかり",
+    "contrast": "Vるところ: ngay trước; Vているところ: đang diễn ra; Vたところ: ngay sau; Vたばかり: cảm nhận sự việc mới xảy ra.",
+    "members": [
+      "n3-notes.tokoro.before",
+      "n3-notes.tokoro.during",
+      "n3-notes.tokoro.after",
+      "n3-notes.ta-bakari"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.tte",
+    "title": "Bốn cách dùng って và という",
+    "contrast": "って có thể nêu chủ đề, truyền tin ở cuối câu, trích dẫn trước động từ hoặc giới thiệu tên gọi. Dựa vào vị trí và ngữ cảnh để phân biệt.",
+    "members": [
+      "n3-notes.tte.topic",
+      "n3-notes.tte.hearsay",
+      "n3-notes.tte.quote",
+      "n3-notes.to-iu.name"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.ni-perspective",
+    "title": "にとって và に対して",
+    "contrast": "にとって nêu lập trường đánh giá; に対して chỉ đối tượng tác động hoặc đối chiếu hai sự việc.",
+    "members": [
+      "n3-notes.ni-totte",
+      "n3-notes.ni-taishite.target",
+      "n3-notes.ni-taishite.contrast"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.ni-shitagatte",
+    "title": "Hai cách dùng に従って",
+    "contrast": "Với quy tắc hoặc chỉ thị: làm theo. Với tiến trình thay đổi: sự thay đổi này kéo theo sự thay đổi tương ứng.",
+    "members": [
+      "n3-notes.ni-shitagatte.follow",
+      "n3-notes.ni-shitagatte.change"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.ni-yotte",
+    "title": "によって: phương tiện, nguyên nhân và khác biệt",
+    "contrast": "Chọn nghĩa theo N và vế sau: phương tiện thực hiện, nguyên nhân kết quả hoặc yếu tố làm kết quả thay đổi. ことによって còn danh từ hóa hành động.",
+    "members": [
+      "n3-notes.ni-yotte.method",
+      "n3-notes.ni-yotte.cause",
+      "n3-notes.ni-yotte.variation",
+      "n3-notes.koto-de"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.cause",
+    "title": "Nguyên nhân và căn cứ",
+    "contrast": "おかげで chỉ nguyên nhân tích cực; せいで chỉ nguyên nhân bất lợi; ことから nêu căn cứ hoặc nguồn gốc; によって nêu nguyên nhân khách quan.",
+    "members": [
+      "n3-notes.okage-de",
+      "n3-notes.sei-de",
+      "n3-notes.koto-kara",
+      "n3-notes.ni-yotte.cause"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.verb-stem",
+    "title": "Động từ ghép chỉ giai đoạn",
+    "contrast": "始める: bắt đầu; 終わる: hoàn tất; 続ける: tiếp diễn; 直す: thực hiện lại để sửa hoặc cải thiện.",
+    "members": [
+      "n3-notes.verb-stem.hajimeru",
+      "n3-notes.verb-stem.owaru",
+      "n3-notes.verb-stem.tsuzukeru",
+      "n3-notes.verb-stem.naosu"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.darou",
+    "title": "だろう và だろうか",
+    "contrast": "だろう nêu suy đoán; だろうか đặt câu hỏi hoặc tự hỏi về khả năng đó.",
+    "members": [
+      "n3-notes.darou.prediction",
+      "n3-notes.darou.question"
+    ]
+  },
+  {
+    "key": "n3-notes.compare.purpose",
+    "title": "ように, には và といけないから",
+    "contrast": "ように nhấn kết quả mong muốn; には nêu điều kiện để đạt mục tiêu; といけないから nêu sự việc muốn phòng tránh.",
+    "members": [
+      "n3-notes.you-ni.purpose",
+      "n3-notes.ru-ni-wa",
+      "n3-notes.to-ikenai-kara"
+    ]
   }
 ]

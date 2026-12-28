@@ -5062,5 +5062,4321 @@
     "requires": [],
     "related": [],
     "rows": []
+  },
+  {
+    "key": "n3-notes.ba-hodo",
+    "pattern": "～ば～ほど",
+    "groupKey": "n3-notes.ba-hodo",
+    "jlpt": "N3",
+    "meaning": "Càng… càng…",
+    "explanation": "Diễn tả hai mức độ biến đổi tương ứng: khi mức độ của vế trước tăng, mức độ của vế sau cũng thay đổi.",
+    "romaji": "ba hodo",
+    "categories": [
+      "mức độ",
+      "điều kiện"
+    ],
+    "formations": [
+      "Vば ＋ Vる ＋ ほど",
+      "Aい (bỏ い) ＋ ければ ＋ Aい ＋ ほど",
+      "Aな (bỏ な) ＋ なら ＋ Aな ＋ ほど"
+    ],
+    "aliases": [
+      "ばほど",
+      "ならほど",
+      "ければほど",
+      "VばVるほど"
+    ],
+    "keywords": [
+      "càng càng",
+      "mức độ",
+      "tăng dần"
+    ],
+    "notes": [
+      "Tính từ な có thể dùng dạng であれば～なほど. Không áp dụng máy móc cho mọi danh từ.",
+      "Lặp lại cùng một động từ hoặc tính từ ở hai vế. Với する, dùng すればするほど."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "練習すればするほど、上手になります。",
+        "hiragana": "れんしゅうすればするほど、じょうずになります。",
+        "vi": "Càng luyện tập càng giỏi.",
+        "grammarHighlight": "すればするほど",
+        "segments": [
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "すればするほど、"
+          },
+          {
+            "text": "上手",
+            "reading": "じょうず"
+          },
+          {
+            "text": "になります。"
+          }
+        ]
+      },
+      {
+        "jp": "説明は簡単なら簡単なほど分かりやすいです。",
+        "hiragana": "せつめいはかんたんならかんたんなほどわかりやすいです。",
+        "vi": "Giải thích càng đơn giản càng dễ hiểu.",
+        "grammarHighlight": "簡単なら簡単なほど",
+        "segments": [
+          {
+            "text": "説明",
+            "reading": "せつめい"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "簡単",
+            "reading": "かんたん"
+          },
+          {
+            "text": "なら"
+          },
+          {
+            "text": "簡単",
+            "reading": "かんたん"
+          },
+          {
+            "text": "なほど"
+          },
+          {
+            "text": "分",
+            "reading": "わ"
+          },
+          {
+            "text": "かりやすいです。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.you-nara",
+    "pattern": "～ようなら",
+    "groupKey": "n3-notes.you-nara",
+    "jlpt": "N3",
+    "meaning": "Nếu có vẻ…; nếu tình hình như vậy thì…",
+    "explanation": "Nêu giả định dựa trên một dấu hiệu hoặc tình hình; vế sau thường là phương án xử lý, đề nghị hoặc quyết định.",
+    "romaji": "you nara",
+    "categories": [
+      "điều kiện"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ ようなら",
+      "Aな ＋ なようなら",
+      "N ＋ のようなら"
+    ],
+    "aliases": [
+      "ようなら",
+      "ようだったら"
+    ],
+    "keywords": [
+      "nếu tình hình",
+      "giả định",
+      "có vẻ"
+    ],
+    "notes": [
+      "Khác với なら đơn thuần: ようなら chú ý đến tình trạng được nhận định."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "明日も雨が続くようなら、試合を中止します。",
+        "hiragana": "あしたもあめがつづくようなら、しあいをちゅうしします。",
+        "vi": "Nếu ngày mai mưa vẫn tiếp diễn thì sẽ hủy trận đấu.",
+        "grammarHighlight": "続くようなら",
+        "segments": [
+          {
+            "text": "明日",
+            "reading": "あした"
+          },
+          {
+            "text": "も"
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "続",
+            "reading": "つづ"
+          },
+          {
+            "text": "くようなら、"
+          },
+          {
+            "text": "試合",
+            "reading": "しあい"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "中止",
+            "reading": "ちゅうし"
+          },
+          {
+            "text": "します。"
+          }
+        ]
+      },
+      {
+        "jp": "難しいようなら、先生に聞いてください。",
+        "hiragana": "むずかしいようなら、せんせいにきいてください。",
+        "vi": "Nếu thấy khó, hãy hỏi giáo viên.",
+        "grammarHighlight": "難しいようなら",
+        "segments": [
+          {
+            "text": "難",
+            "reading": "むずか"
+          },
+          {
+            "text": "しいようなら、"
+          },
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "聞",
+            "reading": "き"
+          },
+          {
+            "text": "いてください。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.you-ni.purpose",
+    "pattern": "～ように／～ないように",
+    "groupKey": "n3-notes.you-ni",
+    "jlpt": "N3",
+    "meaning": "Để có thể…; để không…",
+    "explanation": "Vế trước chỉ trạng thái hoặc kết quả mong đạt; vế sau là hành động nhằm đạt kết quả đó.",
+    "romaji": "you ni / nai you ni",
+    "categories": [
+      "mục đích"
+    ],
+    "formations": [
+      "Vる (thường là khả năng hoặc không chủ ý) ＋ ように",
+      "Vない ＋ ように"
+    ],
+    "aliases": [
+      "ように",
+      "ないように",
+      "you ni",
+      "nai you ni"
+    ],
+    "keywords": [
+      "để có thể",
+      "để không",
+      "mục đích"
+    ],
+    "notes": [
+      "Chủ ngữ hai vế có thể khác nhau. Phân biệt ために: thường nêu mục đích của hành động có chủ ý."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.you-ni.effort",
+      "n3-notes.you-ni.habit",
+      "n3-notes.ru-ni-wa",
+      "n3-notes.to-ikenai-kara"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "忘れないように、予定を書いておきます。",
+        "hiragana": "わすれないように、よていをかいておきます。",
+        "vi": "Tôi ghi lịch lại để không quên.",
+        "grammarHighlight": "忘れないように",
+        "segments": [
+          {
+            "text": "忘",
+            "reading": "わす"
+          },
+          {
+            "text": "れないように、"
+          },
+          {
+            "text": "予定",
+            "reading": "よてい"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "書",
+            "reading": "か"
+          },
+          {
+            "text": "いておきます。"
+          }
+        ]
+      },
+      {
+        "jp": "みんなが分かるように、ゆっくり説明します。",
+        "hiragana": "みんながわかるように、ゆっくりせつめいします。",
+        "vi": "Tôi giải thích chậm để mọi người đều hiểu.",
+        "grammarHighlight": "分かるように",
+        "segments": [
+          {
+            "text": "みんなが"
+          },
+          {
+            "text": "分",
+            "reading": "わ"
+          },
+          {
+            "text": "かるように、ゆっくり"
+          },
+          {
+            "text": "説明",
+            "reading": "せつめい"
+          },
+          {
+            "text": "します。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.you-ni.effort",
+    "pattern": "～ようにする",
+    "groupKey": "n3-notes.you-ni",
+    "jlpt": "N3",
+    "meaning": "Cố gắng làm…; cố gắng không làm…",
+    "explanation": "Diễn tả ý thức chủ động điều chỉnh hành vi, cố gắng để thực hiện hoặc tránh một việc.",
+    "romaji": "you ni suru",
+    "categories": [
+      "ý chí",
+      "thói quen"
+    ],
+    "formations": [
+      "Vる ＋ ようにする",
+      "Vない ＋ ようにする"
+    ],
+    "aliases": [
+      "ようにする",
+      "ようにします",
+      "ようにしてください",
+      "ようにしましょう"
+    ],
+    "keywords": [
+      "cố gắng",
+      "quyết tâm",
+      "thay đổi hành vi"
+    ],
+    "notes": [
+      "～ようにしてください: nhắc nhở; ～ようにしましょう: đề nghị cùng thực hiện."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.you-ni.purpose",
+      "n3-notes.you-ni.habit"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "これから早く提出するようにします。",
+        "hiragana": "これからはやくていしゅつするようにします。",
+        "vi": "Từ nay tôi sẽ cố gắng nộp bài sớm.",
+        "grammarHighlight": "提出するようにします",
+        "segments": [
+          {
+            "text": "これから"
+          },
+          {
+            "text": "早",
+            "reading": "はや"
+          },
+          {
+            "text": "く"
+          },
+          {
+            "text": "提出",
+            "reading": "ていしゅつ"
+          },
+          {
+            "text": "するようにします。"
+          }
+        ]
+      },
+      {
+        "jp": "授業に遅れないようにしてください。",
+        "hiragana": "じゅぎょうにおくれないようにしてください。",
+        "vi": "Hãy cố gắng không đến lớp muộn.",
+        "grammarHighlight": "遅れないようにしてください",
+        "segments": [
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "遅",
+            "reading": "おく"
+          },
+          {
+            "text": "れないようにしてください。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.you-ni.habit",
+    "pattern": "～ようにしている",
+    "groupKey": "n3-notes.you-ni",
+    "jlpt": "N3",
+    "meaning": "Luôn cố gắng; duy trì thói quen…",
+    "explanation": "Nêu một việc người nói đang chủ động duy trì như một thói quen hoặc nguyên tắc.",
+    "romaji": "you ni shite iru",
+    "categories": [
+      "thói quen"
+    ],
+    "formations": [
+      "Vる ＋ ようにしている",
+      "Vない ＋ ようにしている"
+    ],
+    "aliases": [
+      "ようにしている",
+      "ようにしています"
+    ],
+    "keywords": [
+      "duy trì",
+      "thói quen",
+      "luôn cố gắng"
+    ],
+    "notes": [
+      "Thường đi cùng 毎日, いつも, できるだけ. Khác ようにする ở việc nhấn mạnh sự duy trì."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.you-ni.purpose",
+      "n3-notes.you-ni.effort"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "毎日、日本語の文章を読むようにしています。",
+        "hiragana": "まいにち、にほんごのぶんしょうをよむようにしています。",
+        "vi": "Tôi cố gắng đọc văn bản tiếng Nhật mỗi ngày.",
+        "grammarHighlight": "読むようにしています",
+        "segments": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "日本語",
+            "reading": "にほんご"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "文章",
+            "reading": "ぶんしょう"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "読",
+            "reading": "よ"
+          },
+          {
+            "text": "むようにしています。"
+          }
+        ]
+      },
+      {
+        "jp": "大事な書類をなくさないようにしています。",
+        "hiragana": "だいじなしょるいをなくさないようにしています。",
+        "vi": "Tôi luôn chú ý để không làm mất giấy tờ quan trọng.",
+        "grammarHighlight": "なくさないようにしています",
+        "segments": [
+          {
+            "text": "大事",
+            "reading": "だいじ"
+          },
+          {
+            "text": "な"
+          },
+          {
+            "text": "書類",
+            "reading": "しょるい"
+          },
+          {
+            "text": "をなくさないようにしています。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.tokoro.before",
+    "pattern": "Vるところだ",
+    "groupKey": "n3-notes.tokoro",
+    "jlpt": "N3",
+    "meaning": "Sắp làm; đang chuẩn bị làm",
+    "explanation": "Diễn tả thời điểm ngay trước khi bắt đầu một hành động.",
+    "romaji": "tokoro da",
+    "categories": [
+      "thời điểm"
+    ],
+    "formations": [
+      "Vる ＋ ところだ／です"
+    ],
+    "aliases": [
+      "るところ",
+      "ところです"
+    ],
+    "keywords": [
+      "sắp",
+      "chuẩn bị",
+      "ngay trước"
+    ],
+    "notes": [
+      "Thường có 今, これから. Không nhất thiết nói về kế hoạch xa."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tokoro.during",
+      "n3-notes.tokoro.after",
+      "n3-notes.ta-bakari"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "今から出かけるところです。",
+        "hiragana": "いまからでかけるところです。",
+        "vi": "Bây giờ tôi chuẩn bị ra ngoài.",
+        "grammarHighlight": "出かけるところです",
+        "segments": [
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "から"
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "かけるところです。"
+          }
+        ]
+      },
+      {
+        "jp": "ちょうど電話するところだった。",
+        "hiragana": "ちょうどでんわするところだった。",
+        "vi": "Tôi vừa định gọi điện.",
+        "grammarHighlight": "電話するところだった",
+        "segments": [
+          {
+            "text": "ちょうど"
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "するところだった。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.tokoro.during",
+    "pattern": "Vているところだ",
+    "groupKey": "n3-notes.tokoro",
+    "jlpt": "N3",
+    "meaning": "Đang làm đúng lúc này",
+    "explanation": "Nhấn mạnh hành động đang diễn ra tại thời điểm được nói đến.",
+    "romaji": "te iru tokoro da",
+    "categories": [
+      "thời điểm"
+    ],
+    "formations": [
+      "Vている ＋ ところだ／です"
+    ],
+    "aliases": [
+      "ているところ",
+      "てるところ",
+      "ところです"
+    ],
+    "keywords": [
+      "đang làm",
+      "đúng lúc",
+      "đang diễn ra"
+    ],
+    "notes": [
+      "Phân biệt Vている thông thường: ところ nhấn vào giai đoạn của hành động."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tokoro.before",
+      "n3-notes.tokoro.after",
+      "n3-notes.ta-bakari"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "今、宿題をしているところです。",
+        "hiragana": "いま、しゅくだいをしているところです。",
+        "vi": "Bây giờ tôi đang làm bài tập.",
+        "grammarHighlight": "しているところです",
+        "segments": [
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "宿題",
+            "reading": "しゅくだい"
+          },
+          {
+            "text": "をしているところです。"
+          }
+        ]
+      },
+      {
+        "jp": "資料を確認しているところなので、少し待ってください。",
+        "hiragana": "しりょうをかくにんしているところなので、すこしまってください。",
+        "vi": "Tôi đang kiểm tra tài liệu, xin hãy đợi một chút.",
+        "grammarHighlight": "確認しているところ",
+        "segments": [
+          {
+            "text": "資料",
+            "reading": "しりょう"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "しているところなので、"
+          },
+          {
+            "text": "少",
+            "reading": "すこ"
+          },
+          {
+            "text": "し"
+          },
+          {
+            "text": "待",
+            "reading": "ま"
+          },
+          {
+            "text": "ってください。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.tokoro.after",
+    "pattern": "Vたところだ",
+    "groupKey": "n3-notes.tokoro",
+    "jlpt": "N3",
+    "meaning": "Vừa mới làm xong",
+    "explanation": "Diễn tả thời điểm ngay sau khi hành động kết thúc, khoảng thời gian rất gần hiện tại hoặc mốc được nói đến.",
+    "romaji": "ta tokoro da",
+    "categories": [
+      "thời điểm"
+    ],
+    "formations": [
+      "Vた ＋ ところだ／です"
+    ],
+    "aliases": [
+      "たところ",
+      "たところです"
+    ],
+    "keywords": [
+      "vừa mới xong",
+      "ngay sau",
+      "thời điểm"
+    ],
+    "notes": [
+      "So với Vたばかり, Vたところ nhấn mạnh thời điểm vừa kết thúc thực tế."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tokoro.before",
+      "n3-notes.tokoro.during",
+      "n3-notes.ta-bakari"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "たった今、授業が終わったところです。",
+        "hiragana": "たったいま、じゅぎょうがおわったところです。",
+        "vi": "Lớp học vừa mới kết thúc ngay lúc này.",
+        "grammarHighlight": "終わったところです",
+        "segments": [
+          {
+            "text": "たった"
+          },
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わったところです。"
+          }
+        ]
+      },
+      {
+        "jp": "駅に着いたところなので、すぐ行きます。",
+        "hiragana": "えきについたところなので、すぐいきます。",
+        "vi": "Tôi vừa đến ga, sẽ tới ngay.",
+        "grammarHighlight": "着いたところ",
+        "segments": [
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "着",
+            "reading": "つ"
+          },
+          {
+            "text": "いたところなので、すぐ"
+          },
+          {
+            "text": "行",
+            "reading": "い"
+          },
+          {
+            "text": "きます。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ta-bakari",
+    "pattern": "～たばかりだ",
+    "groupKey": "n3-notes.ta-bakari",
+    "jlpt": "N3",
+    "meaning": "Vừa mới…; mới… chưa lâu",
+    "explanation": "Người nói cảm thấy thời gian kể từ khi việc xảy ra còn ngắn; có thể đã qua một khoảng thời gian nhất định.",
+    "romaji": "ta bakari da",
+    "categories": [
+      "thời điểm"
+    ],
+    "formations": [
+      "Vた ＋ ばかりだ／です",
+      "Vた ＋ ばかりの ＋ N"
+    ],
+    "aliases": [
+      "たばかり",
+      "たばかりです",
+      "たばかりの"
+    ],
+    "keywords": [
+      "vừa mới",
+      "chưa lâu",
+      "mới xong"
+    ],
+    "notes": [
+      "Hay đi cùng なのに, なので. Khác Vたところ ở sắc thái cảm nhận thời gian."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tokoro.before",
+      "n3-notes.tokoro.during",
+      "n3-notes.tokoro.after"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "先月、日本に来たばかりです。",
+        "hiragana": "せんげつ、にほんにきたばかりです。",
+        "vi": "Tôi mới đến Nhật tháng trước.",
+        "grammarHighlight": "来たばかりです",
+        "segments": [
+          {
+            "text": "先月",
+            "reading": "せんげつ"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "日本",
+            "reading": "にほん"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "来",
+            "reading": "き"
+          },
+          {
+            "text": "たばかりです。"
+          }
+        ]
+      },
+      {
+        "jp": "買ったばかりの本をなくしてしまいました。",
+        "hiragana": "かったばかりのほんをなくしてしまいました。",
+        "vi": "Tôi làm mất cuốn sách vừa mới mua.",
+        "grammarHighlight": "買ったばかりの",
+        "segments": [
+          {
+            "text": "買",
+            "reading": "か"
+          },
+          {
+            "text": "ったばかりの"
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "をなくしてしまいました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.tte.topic",
+    "pattern": "Nって",
+    "groupKey": "n3-notes.tte",
+    "jlpt": "N3",
+    "meaning": "Nói về N thì…",
+    "explanation": "Đưa chủ đề vào cuộc trò chuyện; tương tự は trong văn nói thân mật.",
+    "romaji": "tte",
+    "categories": [
+      "chủ đề",
+      "văn nói"
+    ],
+    "formations": [
+      "N ＋ って",
+      "Vる ＋ こと ＋ って"
+    ],
+    "aliases": [
+      "って",
+      "ことって"
+    ],
+    "keywords": [
+      "nói về",
+      "chủ đề",
+      "văn nói"
+    ],
+    "notes": [
+      "Không phù hợp văn bản trang trọng. Đừng nhầm với って cuối câu truyền tin."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tte.hearsay",
+      "n3-notes.tte.quote",
+      "n3-notes.to-iu.name"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "日本語って、面白いですね。",
+        "hiragana": "にほんごって、おもしろいですね。",
+        "vi": "Tiếng Nhật ấy, thú vị nhỉ.",
+        "grammarHighlight": "日本語って",
+        "segments": [
+          {
+            "text": "日本語",
+            "reading": "にほんご"
+          },
+          {
+            "text": "って、"
+          },
+          {
+            "text": "面白",
+            "reading": "おもしろ"
+          },
+          {
+            "text": "いですね。"
+          }
+        ]
+      },
+      {
+        "jp": "一人で暮らすことって、大変ですか。",
+        "hiragana": "ひとりでくらすことって、たいへんですか。",
+        "vi": "Sống một mình có vất vả không?",
+        "grammarHighlight": "ことって",
+        "segments": [
+          {
+            "text": "一人",
+            "reading": "ひとり"
+          },
+          {
+            "text": "で"
+          },
+          {
+            "text": "暮",
+            "reading": "く"
+          },
+          {
+            "text": "らすことって、"
+          },
+          {
+            "text": "大変",
+            "reading": "たいへん"
+          },
+          {
+            "text": "ですか。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.tte.hearsay",
+    "pattern": "～って（伝聞）",
+    "groupKey": "n3-notes.tte",
+    "jlpt": "N3",
+    "meaning": "Nghe nói là…; họ bảo rằng…",
+    "explanation": "Truyền lại thông tin nghe từ người khác. Thường xuất hiện cuối câu trong hội thoại.",
+    "romaji": "tte",
+    "categories": [
+      "truyền đạt",
+      "văn nói"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ って",
+      "N／Aな ＋ だって (khẳng định hiện tại)",
+      "～んだって／～なんだって"
+    ],
+    "aliases": [
+      "って",
+      "だって",
+      "んだって",
+      "なんだって",
+      "～んだって／～なんだって"
+    ],
+    "keywords": [
+      "nghe nói",
+      "thông báo",
+      "truyền tin"
+    ],
+    "notes": [
+      "Tương đương ～そうだ (truyền đạt) ở nhiều ngữ cảnh, nhưng thân mật hơn."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tte.topic",
+      "n3-notes.tte.quote",
+      "n3-notes.to-iu.name"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "明日は休みだって。",
+        "hiragana": "あしたはやすみだって。",
+        "vi": "Nghe nói ngày mai được nghỉ.",
+        "grammarHighlight": "休みだって",
+        "segments": [
+          {
+            "text": "明日",
+            "reading": "あした"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "休",
+            "reading": "やす"
+          },
+          {
+            "text": "みだって。"
+          }
+        ]
+      },
+      {
+        "jp": "田中さん、来週帰るんだって。",
+        "hiragana": "たなかさん、らいしゅうかえるんだって。",
+        "vi": "Nghe nói anh Tanaka tuần sau sẽ về.",
+        "grammarHighlight": "帰るんだって",
+        "segments": [
+          {
+            "text": "田中",
+            "reading": "たなか"
+          },
+          {
+            "text": "さん、"
+          },
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "帰",
+            "reading": "かえ"
+          },
+          {
+            "text": "るんだって。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.tte.quote",
+    "pattern": "～って（引用）",
+    "groupKey": "n3-notes.tte",
+    "jlpt": "N3",
+    "meaning": "Rằng…; là… (trích lời hoặc suy nghĩ)",
+    "explanation": "Dùng って thay cho trợ từ trích dẫn と trong giao tiếp thông thường.",
+    "romaji": "tte",
+    "categories": [
+      "trích dẫn",
+      "văn nói"
+    ],
+    "formations": [
+      "Mệnh đề trích dẫn ＋ って ＋ 言う／聞く／思う",
+      "～っていう ＋ N"
+    ],
+    "aliases": [
+      "って言う",
+      "って聞く",
+      "って思う",
+      "っていう",
+      "って",
+      "っていった",
+      "っておもう"
+    ],
+    "keywords": [
+      "trích dẫn",
+      "nói rằng",
+      "nghĩ rằng"
+    ],
+    "notes": [
+      "何て？／何って？ có thể dùng khi hỏi lại nội dung đã nói; phân biệt なんて biểu cảm ở ngữ cảnh khác."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tte.topic",
+      "n3-notes.tte.hearsay",
+      "n3-notes.to-iu.name"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "友達が「また来る」って言っていた。",
+        "hiragana": "ともだちが「またくる」っていっていた。",
+        "vi": "Bạn tôi nói rằng sẽ lại đến.",
+        "grammarHighlight": "って言っていた",
+        "segments": [
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "が「また"
+          },
+          {
+            "text": "来",
+            "reading": "く"
+          },
+          {
+            "text": "る」って"
+          },
+          {
+            "text": "言",
+            "reading": "い"
+          },
+          {
+            "text": "っていた。"
+          }
+        ]
+      },
+      {
+        "jp": "私もそれがいいって思う。",
+        "hiragana": "わたしもそれがいいっておもう。",
+        "vi": "Tôi cũng nghĩ như thế là tốt.",
+        "grammarHighlight": "って思う",
+        "segments": [
+          {
+            "text": "私",
+            "reading": "わたし"
+          },
+          {
+            "text": "もそれがいいって"
+          },
+          {
+            "text": "思",
+            "reading": "おも"
+          },
+          {
+            "text": "う。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.to-iu.name",
+    "pattern": "N1という／っていう／って N2",
+    "groupKey": "n3-notes.to-iu",
+    "jlpt": "N3",
+    "meaning": "N2 có tên là N1; N2 gọi là N1",
+    "explanation": "Giới thiệu tên một người, vật, địa điểm hoặc khái niệm mà người nghe có thể chưa biết.",
+    "romaji": "to iu / tte iu / tte",
+    "categories": [
+      "định danh",
+      "văn nói"
+    ],
+    "formations": [
+      "N1 (tên gọi) ＋ という ＋ N2",
+      "N1 ＋ っていう／って ＋ N2"
+    ],
+    "aliases": [
+      "という",
+      "っていう",
+      "って",
+      "to iu",
+      "tte iu",
+      "tte"
+    ],
+    "keywords": [
+      "gọi là",
+      "tên là",
+      "giới thiệu tên"
+    ],
+    "notes": [
+      "という trung tính; っていう và って thường xuất hiện trong văn nói."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.tte.topic",
+      "n3-notes.tte.hearsay",
+      "n3-notes.tte.quote"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "さくらという店で会いましょう。",
+        "hiragana": "さくらというみせであいましょう。",
+        "vi": "Hãy gặp nhau ở cửa hàng tên Sakura.",
+        "grammarHighlight": "という店",
+        "segments": [
+          {
+            "text": "さくらという"
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "で"
+          },
+          {
+            "text": "会",
+            "reading": "あ"
+          },
+          {
+            "text": "いましょう。"
+          }
+        ]
+      },
+      {
+        "jp": "上野っていう駅で降りてください。",
+        "hiragana": "うえのっていうえきでおりてください。",
+        "vi": "Hãy xuống ở ga tên Ueno.",
+        "grammarHighlight": "っていう駅",
+        "segments": [
+          {
+            "text": "上野",
+            "reading": "うえの"
+          },
+          {
+            "text": "っていう"
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "で"
+          },
+          {
+            "text": "降",
+            "reading": "お"
+          },
+          {
+            "text": "りてください。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.rashii.typical",
+    "pattern": "Nらしい",
+    "groupKey": "n3-notes.rashii",
+    "jlpt": "N3",
+    "meaning": "Đúng chất N; ra dáng N",
+    "explanation": "Diễn tả đặc điểm điển hình, phù hợp với bản chất hoặc hình ảnh thường gắn với N.",
+    "romaji": "rashii",
+    "categories": [
+      "đặc trưng"
+    ],
+    "formations": [
+      "N ＋ らしい",
+      "N ＋ らしい ＋ N2",
+      "N ＋ らしくない／らしく ＋ V"
+    ],
+    "aliases": [
+      "らしい",
+      "らしくない",
+      "らしく"
+    ],
+    "keywords": [
+      "đúng chất",
+      "ra dáng",
+      "đặc trưng"
+    ],
+    "notes": [
+      "Chia như tính từ い. Phân biệt ～らしい mang nghĩa phỏng đoán/nghe nói."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "今日は春らしい暖かい日ですね。",
+        "hiragana": "きょうははるらしいあたたかいひですね。",
+        "vi": "Hôm nay ấm áp đúng chất mùa xuân nhỉ.",
+        "grammarHighlight": "春らしい",
+        "segments": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "春",
+            "reading": "はる"
+          },
+          {
+            "text": "らしい"
+          },
+          {
+            "text": "暖",
+            "reading": "あたた"
+          },
+          {
+            "text": "かい"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "ですね。"
+          }
+        ]
+      },
+      {
+        "jp": "最後まで諦めないのは、彼らしい。",
+        "hiragana": "さいごまであきらめないのは、かれらしい。",
+        "vi": "Không bỏ cuộc đến cuối thật đúng tính cách của anh ấy.",
+        "grammarHighlight": "彼らしい",
+        "segments": [
+          {
+            "text": "最後",
+            "reading": "さいご"
+          },
+          {
+            "text": "まで"
+          },
+          {
+            "text": "諦",
+            "reading": "あきら"
+          },
+          {
+            "text": "めないのは、"
+          },
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "らしい。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.wo-chuushin-ni",
+    "pattern": "Nを中心に／を中心として",
+    "groupKey": "n3-notes.wo-chuushin-ni",
+    "jlpt": "N3",
+    "meaning": "Lấy N làm trung tâm; chủ yếu là N",
+    "explanation": "Chỉ phần trọng tâm hoặc phạm vi chính của hoạt động, tổ chức hay sự việc.",
+    "romaji": "wo chuushin ni",
+    "categories": [
+      "trọng tâm"
+    ],
+    "formations": [
+      "N ＋ を中心に／を中心として ＋ V",
+      "N1 ＋ を中心とした／を中心にした ＋ N2"
+    ],
+    "aliases": [
+      "を中心に",
+      "を中心として",
+      "を中心とした",
+      "を中心にした",
+      "をちゅうしんに",
+      "Nを中心に／として",
+      "をちゅうしんとして",
+      "o chuushin ni"
+    ],
+    "keywords": [
+      "trung tâm",
+      "chủ yếu",
+      "trọng tâm"
+    ],
+    "notes": [
+      "中心 (ちゅうしん) là trung tâm. Có thể nói về vị trí hoặc nội dung."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "会話を中心に日本語を勉強しています。",
+        "hiragana": "かいわをちゅうしんににほんごをべんきょうしています。",
+        "vi": "Tôi học tiếng Nhật chủ yếu tập trung vào hội thoại.",
+        "grammarHighlight": "を中心に",
+        "segments": [
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "中心",
+            "reading": "ちゅうしん"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "日本語",
+            "reading": "にほんご"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "しています。"
+          }
+        ]
+      },
+      {
+        "jp": "学生を中心とした研究会ができました。",
+        "hiragana": "がくせいをちゅうしんとしたけんきゅうかいができました。",
+        "vi": "Một nhóm nghiên cứu lấy sinh viên làm nòng cốt đã được thành lập.",
+        "grammarHighlight": "を中心とした",
+        "segments": [
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "中心",
+            "reading": "ちゅうしん"
+          },
+          {
+            "text": "とした"
+          },
+          {
+            "text": "研究会",
+            "reading": "けんきゅうかい"
+          },
+          {
+            "text": "ができました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-tsuite",
+    "pattern": "Nについて",
+    "groupKey": "n3-notes.ni-tsuite",
+    "jlpt": "N3",
+    "meaning": "Về N; liên quan đến N",
+    "explanation": "Nêu đề tài của lời nói, suy nghĩ, việc tìm hiểu, thảo luận hoặc viết.",
+    "romaji": "ni tsuite",
+    "categories": [
+      "chủ đề"
+    ],
+    "formations": [
+      "N ＋ について ＋ V",
+      "N1 ＋ についての ＋ N2"
+    ],
+    "aliases": [
+      "について",
+      "についての"
+    ],
+    "keywords": [
+      "về",
+      "chủ đề",
+      "liên quan"
+    ],
+    "notes": [
+      "Thường đi với 話す, 調べる, 考える, 書く. Khi bổ nghĩa danh từ dùng についての."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "日本の文化について調べています。",
+        "hiragana": "にほんのぶんかについてしらべています。",
+        "vi": "Tôi đang tìm hiểu về văn hóa Nhật Bản.",
+        "grammarHighlight": "について",
+        "segments": [
+          {
+            "text": "日本",
+            "reading": "にほん"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "について"
+          },
+          {
+            "text": "調",
+            "reading": "しら"
+          },
+          {
+            "text": "べています。"
+          }
+        ]
+      },
+      {
+        "jp": "環境問題についての発表を準備します。",
+        "hiragana": "かんきょうもんだいについてのはっぴょうをじゅんびします。",
+        "vi": "Tôi chuẩn bị bài thuyết trình về vấn đề môi trường.",
+        "grammarHighlight": "についての",
+        "segments": [
+          {
+            "text": "環境問題",
+            "reading": "かんきょうもんだい"
+          },
+          {
+            "text": "についての"
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "します。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-oite",
+    "pattern": "Nにおいて／における",
+    "groupKey": "n3-notes.ni-oite",
+    "jlpt": "N3",
+    "meaning": "Ở; tại; trong N",
+    "explanation": "Chỉ địa điểm, thời kỳ, lĩnh vực hoặc hoàn cảnh diễn ra sự việc, với sắc thái trang trọng.",
+    "romaji": "ni oite",
+    "categories": [
+      "phạm vi",
+      "văn viết"
+    ],
+    "formations": [
+      "N ＋ において（は／も）",
+      "N1 ＋ における ＋ N2"
+    ],
+    "aliases": [
+      "において",
+      "に於いて",
+      "における",
+      "に於ける"
+    ],
+    "keywords": [
+      "tại",
+      "trong",
+      "lĩnh vực",
+      "phạm vi"
+    ],
+    "notes": [
+      "Gần với で chỉ phạm vi nhưng không thay được mọi cách dùng で. における bổ nghĩa danh từ."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "大会は市民会館において行われます。",
+        "hiragana": "たいかいはしみんかいかんにおいておこなわれます。",
+        "vi": "Đại hội được tổ chức tại hội trường thành phố.",
+        "grammarHighlight": "において",
+        "segments": [
+          {
+            "text": "大会",
+            "reading": "たいかい"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "市民会館",
+            "reading": "しみんかいかん"
+          },
+          {
+            "text": "において"
+          },
+          {
+            "text": "行",
+            "reading": "おこな"
+          },
+          {
+            "text": "われます。"
+          }
+        ]
+      },
+      {
+        "jp": "教育における技術の役割を考えます。",
+        "hiragana": "きょういくにおけるぎじゅつのやくわりをかんがえます。",
+        "vi": "Chúng ta xem xét vai trò của công nghệ trong giáo dục.",
+        "grammarHighlight": "における",
+        "segments": [
+          {
+            "text": "教育",
+            "reading": "きょういく"
+          },
+          {
+            "text": "における"
+          },
+          {
+            "text": "技術",
+            "reading": "ぎじゅつ"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "役割",
+            "reading": "やくわり"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "考",
+            "reading": "かんが"
+          },
+          {
+            "text": "えます。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-totte",
+    "pattern": "Nにとって",
+    "groupKey": "n3-notes.ni-totte",
+    "jlpt": "N3",
+    "meaning": "Đối với N thì…",
+    "explanation": "Nêu lập trường của một người hoặc tổ chức để đánh giá sự vật, sự việc.",
+    "romaji": "ni totte",
+    "categories": [
+      "góc nhìn",
+      "đánh giá"
+    ],
+    "formations": [
+      "N ＋ にとって（は／も） ＋ nhận xét",
+      "N1 ＋ にとっての ＋ N2"
+    ],
+    "aliases": [
+      "にとって",
+      "にとっては",
+      "にとっての"
+    ],
+    "keywords": [
+      "đối với",
+      "lập trường",
+      "góc nhìn",
+      "đánh giá"
+    ],
+    "notes": [
+      "Vế sau hay là 大切だ, 必要だ, 重要だ. Khác に対して chỉ đối tượng hướng tới."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-taishite.target",
+      "n3-notes.ni-taishite.contrast"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "私にとって、家族は大切な存在です。",
+        "hiragana": "わたしにとって、かぞくはたいせつなそんざいです。",
+        "vi": "Đối với tôi, gia đình là một sự hiện diện quý giá.",
+        "grammarHighlight": "にとって",
+        "segments": [
+          {
+            "text": "私",
+            "reading": "わたし"
+          },
+          {
+            "text": "にとって、"
+          },
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "な"
+          },
+          {
+            "text": "存在",
+            "reading": "そんざい"
+          },
+          {
+            "text": "です。"
+          }
+        ]
+      },
+      {
+        "jp": "それは学生にとっての大きな機会です。",
+        "hiragana": "それはがくせいにとってのおおきなきかいです。",
+        "vi": "Đó là cơ hội lớn đối với sinh viên.",
+        "grammarHighlight": "にとっての",
+        "segments": [
+          {
+            "text": "それは"
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "にとっての"
+          },
+          {
+            "text": "大",
+            "reading": "おお"
+          },
+          {
+            "text": "きな"
+          },
+          {
+            "text": "機会",
+            "reading": "きかい"
+          },
+          {
+            "text": "です。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-taishite.target",
+    "pattern": "Nに対して",
+    "groupKey": "n3-notes.ni-taishite",
+    "jlpt": "N3",
+    "meaning": "Đối với N; hướng tới N",
+    "explanation": "Nêu đối tượng mà hành động, thái độ, cảm xúc hoặc ý kiến hướng tới.",
+    "romaji": "ni taishite",
+    "categories": [
+      "đối tượng"
+    ],
+    "formations": [
+      "N ＋ に対して ＋ hành động／thái độ",
+      "N1 ＋ に対する ＋ N2"
+    ],
+    "aliases": [
+      "に対して",
+      "にたいして",
+      "に対する",
+      "にたいする"
+    ],
+    "keywords": [
+      "đối với",
+      "hướng tới",
+      "đối tượng"
+    ],
+    "notes": [
+      "に対する đứng trước danh từ. Phân biệt cách dùng đối lập ở mục tiếp theo."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-totte",
+      "n3-notes.ni-taishite.contrast"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "住民は新しい計画に対して意見を述べました。",
+        "hiragana": "じゅうみんはあたらしいけいかくにたいしていけんをのべました。",
+        "vi": "Người dân đã trình bày ý kiến đối với kế hoạch mới.",
+        "grammarHighlight": "に対して",
+        "segments": [
+          {
+            "text": "住民",
+            "reading": "じゅうみん"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "新",
+            "reading": "あたら"
+          },
+          {
+            "text": "しい"
+          },
+          {
+            "text": "計画",
+            "reading": "けいかく"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "対",
+            "reading": "たい"
+          },
+          {
+            "text": "して"
+          },
+          {
+            "text": "意見",
+            "reading": "いけん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "述",
+            "reading": "の"
+          },
+          {
+            "text": "べました。"
+          }
+        ]
+      },
+      {
+        "jp": "先生に対する感謝の気持ちを伝えました。",
+        "hiragana": "せんせいにたいするかんしゃのきもちをつたえました。",
+        "vi": "Tôi bày tỏ lòng biết ơn đối với giáo viên.",
+        "grammarHighlight": "に対する",
+        "segments": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "対",
+            "reading": "たい"
+          },
+          {
+            "text": "する"
+          },
+          {
+            "text": "感謝",
+            "reading": "かんしゃ"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "気持",
+            "reading": "きも"
+          },
+          {
+            "text": "ちを"
+          },
+          {
+            "text": "伝",
+            "reading": "つた"
+          },
+          {
+            "text": "えました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-taishite.contrast",
+    "pattern": "～のに対して",
+    "groupKey": "n3-notes.ni-taishite",
+    "jlpt": "N3",
+    "meaning": "Trái với A thì B; trong khi A thì B",
+    "explanation": "Đặt hai sự việc cạnh nhau để làm nổi bật sự khác biệt hoặc tương phản.",
+    "romaji": "no ni taishite",
+    "categories": [
+      "so sánh",
+      "đối lập"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ のに対して",
+      "Aな／N ＋ なのに対して",
+      "N ＋ に対して (đối chiếu danh từ)"
+    ],
+    "aliases": [
+      "のに対して",
+      "のにたいして",
+      "なのに対して",
+      "に対して",
+      "にたいして"
+    ],
+    "keywords": [
+      "trái với",
+      "trong khi",
+      "đối lập",
+      "so sánh"
+    ],
+    "notes": [
+      "Không phải 逆接 のに thông thường; cả hai vế đều là nội dung được đối chiếu."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-totte",
+      "n3-notes.ni-taishite.target"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "兄は静かなのに対して、弟はよく話します。",
+        "hiragana": "あにはしずかなのにたいして、おとうとはよくはなします。",
+        "vi": "Trong khi anh trai trầm tính, em trai lại nói nhiều.",
+        "grammarHighlight": "なのに対して",
+        "segments": [
+          {
+            "text": "兄",
+            "reading": "あに"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "静",
+            "reading": "しず"
+          },
+          {
+            "text": "かなのに"
+          },
+          {
+            "text": "対",
+            "reading": "たい"
+          },
+          {
+            "text": "して、"
+          },
+          {
+            "text": "弟",
+            "reading": "おとうと"
+          },
+          {
+            "text": "はよく"
+          },
+          {
+            "text": "話",
+            "reading": "はな"
+          },
+          {
+            "text": "します。"
+          }
+        ]
+      },
+      {
+        "jp": "去年は雨が多かったのに対して、今年は少ないです。",
+        "hiragana": "きょねんはあめがおおかったのにたいして、ことしはすくないです。",
+        "vi": "Trái với năm ngoái mưa nhiều, năm nay mưa ít.",
+        "grammarHighlight": "のに対して",
+        "segments": [
+          {
+            "text": "去年",
+            "reading": "きょねん"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "多",
+            "reading": "おお"
+          },
+          {
+            "text": "かったのに"
+          },
+          {
+            "text": "対",
+            "reading": "たい"
+          },
+          {
+            "text": "して、"
+          },
+          {
+            "text": "今年",
+            "reading": "ことし"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "少",
+            "reading": "すく"
+          },
+          {
+            "text": "ないです。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-shitagatte.follow",
+    "pattern": "Nに従って",
+    "groupKey": "n3-notes.ni-shitagatte",
+    "jlpt": "N3",
+    "meaning": "Theo N; tuân theo N",
+    "explanation": "Thực hiện một hành động dựa trên quy tắc, chỉ thị, hướng dẫn hoặc mệnh lệnh đã có.",
+    "romaji": "ni shitagatte",
+    "categories": [
+      "tuân theo"
+    ],
+    "formations": [
+      "N (quy định／chỉ dẫn) ＋ に従って ＋ V"
+    ],
+    "aliases": [
+      "に従って",
+      "にしたがって",
+      "に従い"
+    ],
+    "keywords": [
+      "tuân theo",
+      "làm theo",
+      "chỉ dẫn",
+      "quy định"
+    ],
+    "notes": [
+      "従う (したがう) nghĩa là tuân theo. Không nhầm với cách dùng thay đổi tương ứng."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-shitagatte.change"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "説明書に従って、機械を操作してください。",
+        "hiragana": "せつめいしょにしたがって、きかいをそうさしてください。",
+        "vi": "Hãy vận hành máy theo hướng dẫn sử dụng.",
+        "grammarHighlight": "に従って",
+        "segments": [
+          {
+            "text": "説明書",
+            "reading": "せつめいしょ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "従",
+            "reading": "したが"
+          },
+          {
+            "text": "って、"
+          },
+          {
+            "text": "機械",
+            "reading": "きかい"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "操作",
+            "reading": "そうさ"
+          },
+          {
+            "text": "してください。"
+          }
+        ]
+      },
+      {
+        "jp": "学校の規則に従って行動します。",
+        "hiragana": "がっこうのきそくにしたがってこうどうします。",
+        "vi": "Tôi hành động theo nội quy nhà trường.",
+        "grammarHighlight": "に従って",
+        "segments": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "規則",
+            "reading": "きそく"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "従",
+            "reading": "したが"
+          },
+          {
+            "text": "って"
+          },
+          {
+            "text": "行動",
+            "reading": "こうどう"
+          },
+          {
+            "text": "します。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-shitagatte.change",
+    "pattern": "～に従って（変化）",
+    "groupKey": "n3-notes.ni-shitagatte",
+    "jlpt": "N3",
+    "meaning": "Càng… càng…; cùng với sự thay đổi của…",
+    "explanation": "Khi một sự thay đổi tiến triển, sự thay đổi khác cũng diễn ra tương ứng.",
+    "romaji": "ni shitagatte",
+    "categories": [
+      "thay đổi",
+      "mức độ"
+    ],
+    "formations": [
+      "Vる ＋ に従って",
+      "N (sự thay đổi) ＋ に従って"
+    ],
+    "aliases": [
+      "に従って",
+      "にしたがって",
+      "に従い"
+    ],
+    "keywords": [
+      "thay đổi",
+      "càng càng",
+      "cùng với",
+      "tương ứng"
+    ],
+    "notes": [
+      "Gần ～につれて; に従って thường có sắc thái trang trọng hoặc diễn giải."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-shitagatte.follow"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "経験を積むに従って、自信がついてきました。",
+        "hiragana": "けいけんをつむにしたがって、じしんがついてきました。",
+        "vi": "Càng tích lũy kinh nghiệm, tôi càng tự tin hơn.",
+        "grammarHighlight": "に従って",
+        "segments": [
+          {
+            "text": "経験",
+            "reading": "けいけん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "積",
+            "reading": "つ"
+          },
+          {
+            "text": "むに"
+          },
+          {
+            "text": "従",
+            "reading": "したが"
+          },
+          {
+            "text": "って、"
+          },
+          {
+            "text": "自信",
+            "reading": "じしん"
+          },
+          {
+            "text": "がついてきました。"
+          }
+        ]
+      },
+      {
+        "jp": "気温が上がるに従って、冷たい飲み物がよく売れます。",
+        "hiragana": "きおんがあがるにしたがって、つめたいのみものがよくうれます。",
+        "vi": "Nhiệt độ càng tăng, đồ uống lạnh càng bán chạy.",
+        "grammarHighlight": "に従って",
+        "segments": [
+          {
+            "text": "気温",
+            "reading": "きおん"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "上",
+            "reading": "あ"
+          },
+          {
+            "text": "がるに"
+          },
+          {
+            "text": "従",
+            "reading": "したが"
+          },
+          {
+            "text": "って、"
+          },
+          {
+            "text": "冷",
+            "reading": "つめ"
+          },
+          {
+            "text": "たい"
+          },
+          {
+            "text": "飲",
+            "reading": "の"
+          },
+          {
+            "text": "み"
+          },
+          {
+            "text": "物",
+            "reading": "もの"
+          },
+          {
+            "text": "がよく"
+          },
+          {
+            "text": "売",
+            "reading": "う"
+          },
+          {
+            "text": "れます。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-yotte.method",
+    "pattern": "Nによって（手段）",
+    "groupKey": "n3-notes.ni-yotte",
+    "jlpt": "N3",
+    "meaning": "Bằng; thông qua N",
+    "explanation": "Chỉ phương pháp, phương tiện hoặc cơ chế tạo ra kết quả.",
+    "romaji": "ni yotte",
+    "categories": [
+      "phương tiện",
+      "văn viết"
+    ],
+    "formations": [
+      "N ＋ によって／により ＋ V",
+      "N1 ＋ による ＋ N2"
+    ],
+    "aliases": [
+      "によって",
+      "により",
+      "による"
+    ],
+    "keywords": [
+      "bằng",
+      "thông qua",
+      "phương tiện",
+      "cách thức"
+    ],
+    "notes": [
+      "により trang trọng hơn; không dùng thay で với mọi công cụ thông thường như đũa, bút."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-yotte.cause",
+      "n3-notes.ni-yotte.variation",
+      "n3-notes.koto-de"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "調査によって、原因が明らかになりました。",
+        "hiragana": "ちょうさによって、げんいんがあきらかになりました。",
+        "vi": "Thông qua khảo sát, nguyên nhân đã được làm rõ.",
+        "grammarHighlight": "によって",
+        "segments": [
+          {
+            "text": "調査",
+            "reading": "ちょうさ"
+          },
+          {
+            "text": "によって、"
+          },
+          {
+            "text": "原因",
+            "reading": "げんいん"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "明",
+            "reading": "あき"
+          },
+          {
+            "text": "らかになりました。"
+          }
+        ]
+      },
+      {
+        "jp": "インターネットによる情報収集は便利です。",
+        "hiragana": "いんたーねっとによるじょうほうしゅうしゅうはべんりです。",
+        "vi": "Việc thu thập thông tin qua Internet rất tiện lợi.",
+        "grammarHighlight": "による",
+        "segments": [
+          {
+            "text": "インターネット",
+            "reading": "いんたーねっと"
+          },
+          {
+            "text": "による"
+          },
+          {
+            "text": "情報収集",
+            "reading": "じょうほうしゅうしゅう"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "便利",
+            "reading": "べんり"
+          },
+          {
+            "text": "です。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-yotte.cause",
+    "pattern": "～によって（原因）",
+    "groupKey": "n3-notes.ni-yotte",
+    "jlpt": "N3",
+    "meaning": "Do; vì… mà…",
+    "explanation": "Nêu nguyên nhân khách quan dẫn đến một sự việc hoặc kết quả.",
+    "romaji": "ni yotte",
+    "categories": [
+      "nguyên nhân",
+      "văn viết"
+    ],
+    "formations": [
+      "N ＋ によって／により",
+      "V (thể thường) ＋ ことによって／ことにより"
+    ],
+    "aliases": [
+      "によって",
+      "により",
+      "ことによって",
+      "ことにより"
+    ],
+    "keywords": [
+      "nguyên nhân",
+      "do",
+      "vì",
+      "kết quả"
+    ],
+    "notes": [
+      "Thường dùng trong diễn giải, thông báo, văn viết. により là dạng trang trọng."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-yotte.method",
+      "n3-notes.ni-yotte.variation",
+      "n3-notes.koto-de",
+      "n3-notes.okage-de",
+      "n3-notes.sei-de",
+      "n3-notes.koto-kara"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "大雨によって、電車が遅れました。",
+        "hiragana": "おおあめによって、でんしゃがおくれました。",
+        "vi": "Do mưa lớn, tàu điện bị trễ.",
+        "grammarHighlight": "によって",
+        "segments": [
+          {
+            "text": "大雨",
+            "reading": "おおあめ"
+          },
+          {
+            "text": "によって、"
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "遅",
+            "reading": "おく"
+          },
+          {
+            "text": "れました。"
+          }
+        ]
+      },
+      {
+        "jp": "環境が変わったことにより、生活も変わりました。",
+        "hiragana": "かんきょうがかわったことにより、せいかつもかわりました。",
+        "vi": "Do môi trường thay đổi, cuộc sống cũng thay đổi.",
+        "grammarHighlight": "ことにより",
+        "segments": [
+          {
+            "text": "環境",
+            "reading": "かんきょう"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "変",
+            "reading": "か"
+          },
+          {
+            "text": "わったことにより、"
+          },
+          {
+            "text": "生活",
+            "reading": "せいかつ"
+          },
+          {
+            "text": "も"
+          },
+          {
+            "text": "変",
+            "reading": "か"
+          },
+          {
+            "text": "わりました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ni-yotte.variation",
+    "pattern": "Nによって／によっては",
+    "groupKey": "n3-notes.ni-yotte",
+    "jlpt": "N3",
+    "meaning": "Tùy theo N; có trường hợp…",
+    "explanation": "Chỉ sự khác biệt phụ thuộc vào người, nơi chốn, điều kiện hoặc trường hợp.",
+    "romaji": "ni yotte / ni yotte wa",
+    "categories": [
+      "khác biệt",
+      "điều kiện"
+    ],
+    "formations": [
+      "N ＋ によって ＋ 違う／異なる／さまざまだ",
+      "N ＋ によっては ＋ trường hợp cụ thể"
+    ],
+    "aliases": [
+      "によって",
+      "によっては",
+      "ni yotte",
+      "ni yotte wa"
+    ],
+    "keywords": [
+      "tùy theo",
+      "khác nhau",
+      "có trường hợp"
+    ],
+    "notes": [
+      "によっては nhấn mạnh một trường hợp trong số nhiều trường hợp có thể xảy ra."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-yotte.method",
+      "n3-notes.ni-yotte.cause",
+      "n3-notes.koto-de"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "国によって、食事の習慣が違います。",
+        "hiragana": "くにによって、しょくじのしゅうかんがちがいます。",
+        "vi": "Tùy từng quốc gia mà thói quen ăn uống khác nhau.",
+        "grammarHighlight": "によって",
+        "segments": [
+          {
+            "text": "国",
+            "reading": "くに"
+          },
+          {
+            "text": "によって、"
+          },
+          {
+            "text": "食事",
+            "reading": "しょくじ"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "習慣",
+            "reading": "しゅうかん"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "違",
+            "reading": "ちが"
+          },
+          {
+            "text": "います。"
+          }
+        ]
+      },
+      {
+        "jp": "店によっては、日曜日も営業しています。",
+        "hiragana": "みせによっては、にちようびもえいぎょうしています。",
+        "vi": "Có những cửa hàng vẫn mở cửa vào Chủ nhật.",
+        "grammarHighlight": "によっては",
+        "segments": [
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "によっては、"
+          },
+          {
+            "text": "日曜日",
+            "reading": "にちようび"
+          },
+          {
+            "text": "も"
+          },
+          {
+            "text": "営業",
+            "reading": "えいぎょう"
+          },
+          {
+            "text": "しています。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.koto-de",
+    "pattern": "～ことで／ことによって",
+    "groupKey": "n3-notes.koto-de",
+    "jlpt": "N3",
+    "meaning": "Bằng việc…; nhờ việc…; do việc…",
+    "explanation": "Danh từ hóa hành động để chỉ phương thức hoặc sự kiện làm phát sinh kết quả.",
+    "romaji": "koto de / koto ni yotte",
+    "categories": [
+      "phương tiện",
+      "nguyên nhân"
+    ],
+    "formations": [
+      "Vる／Vた ＋ ことで ＋ kết quả",
+      "Vる／Vた ＋ ことによって ＋ kết quả"
+    ],
+    "aliases": [
+      "ことで",
+      "ことによって",
+      "ことにより",
+      "koto de",
+      "koto ni yotte"
+    ],
+    "keywords": [
+      "bằng việc",
+      "nhờ việc",
+      "do việc",
+      "phương pháp"
+    ],
+    "notes": [
+      "ことによって có xu hướng trang trọng hơn. Vた thường nêu sự kiện đã xảy ra."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.ni-yotte.method",
+      "n3-notes.ni-yotte.cause",
+      "n3-notes.ni-yotte.variation"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "毎日文章を書くことで、表現が豊かになります。",
+        "hiragana": "まいにちぶんしょうをかくことで、ひょうげんがゆたかになります。",
+        "vi": "Bằng việc viết mỗi ngày, cách diễn đạt trở nên phong phú.",
+        "grammarHighlight": "書くことで",
+        "segments": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "文章",
+            "reading": "ぶんしょう"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "書",
+            "reading": "か"
+          },
+          {
+            "text": "くことで、"
+          },
+          {
+            "text": "表現",
+            "reading": "ひょうげん"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "豊",
+            "reading": "ゆた"
+          },
+          {
+            "text": "かになります。"
+          }
+        ]
+      },
+      {
+        "jp": "話し合うことによって、お互いの考えが分かりました。",
+        "hiragana": "はなしあうことによって、おたがいのかんがえがわかりました。",
+        "vi": "Nhờ trao đổi, chúng tôi hiểu được suy nghĩ của nhau.",
+        "grammarHighlight": "ことによって",
+        "segments": [
+          {
+            "text": "話",
+            "reading": "はな"
+          },
+          {
+            "text": "し"
+          },
+          {
+            "text": "合",
+            "reading": "あ"
+          },
+          {
+            "text": "うことによって、お"
+          },
+          {
+            "text": "互",
+            "reading": "たが"
+          },
+          {
+            "text": "いの"
+          },
+          {
+            "text": "考",
+            "reading": "かんが"
+          },
+          {
+            "text": "えが"
+          },
+          {
+            "text": "分",
+            "reading": "わ"
+          },
+          {
+            "text": "かりました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.okage-de",
+    "pattern": "～おかげで／おかげだ",
+    "groupKey": "n3-notes.okage-de",
+    "jlpt": "N3",
+    "meaning": "Nhờ… (thường dẫn đến kết quả tốt)",
+    "explanation": "Chỉ nguyên nhân mang lại kết quả thuận lợi, thường thể hiện sự biết ơn hoặc đánh giá tích cực.",
+    "romaji": "okage de",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ おかげで／おかげだ",
+      "N ＋ のおかげで",
+      "Aな ＋ なおかげで"
+    ],
+    "aliases": [
+      "おかげで",
+      "おかげだ",
+      "お陰で",
+      "お陰だ"
+    ],
+    "keywords": [
+      "nhờ",
+      "nhờ có",
+      "kết quả tốt",
+      "biết ơn"
+    ],
+    "notes": [
+      "Đôi khi dùng mỉa mai; trong học cơ bản nên nắm nghĩa tích cực trước."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.sei-de",
+      "n3-notes.koto-kara",
+      "n3-notes.ni-yotte.cause"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "友達が手伝ってくれたおかげで、準備が間に合いました。",
+        "hiragana": "ともだちがてつだってくれたおかげで、じゅんびがまにあいました。",
+        "vi": "Nhờ bạn giúp mà tôi chuẩn bị kịp.",
+        "grammarHighlight": "おかげで",
+        "segments": [
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "手伝",
+            "reading": "てつだ"
+          },
+          {
+            "text": "ってくれたおかげで、"
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "間",
+            "reading": "ま"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "合",
+            "reading": "あ"
+          },
+          {
+            "text": "いました。"
+          }
+        ]
+      },
+      {
+        "jp": "合格できたのは先生のおかげです。",
+        "hiragana": "ごうかくできたのはせんせいのおかげです。",
+        "vi": "Tôi đỗ được là nhờ giáo viên.",
+        "grammarHighlight": "のおかげです",
+        "segments": [
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "できたのは"
+          },
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "のおかげです。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.sei-de",
+    "pattern": "～せいで／せいだ",
+    "groupKey": "n3-notes.sei-de",
+    "jlpt": "N3",
+    "meaning": "Tại…; do… (kết quả không mong muốn)",
+    "explanation": "Chỉ nguyên nhân gây kết quả bất lợi, thường mang sắc thái quy trách nhiệm hoặc than phiền.",
+    "romaji": "sei de",
+    "categories": [
+      "nguyên nhân"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ せいで／せいだ",
+      "N ＋ のせいで",
+      "Aな ＋ なせいで"
+    ],
+    "aliases": [
+      "せいで",
+      "せいだ",
+      "せいか"
+    ],
+    "keywords": [
+      "tại vì",
+      "kết quả xấu",
+      "trách móc",
+      "nguyên nhân"
+    ],
+    "notes": [
+      "Phân biệt おかげで chỉ kết quả tốt. せいか là phỏng đoán nguyên nhân."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.okage-de",
+      "n3-notes.koto-kara",
+      "n3-notes.ni-yotte.cause"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "雨のせいで、予定が変わりました。",
+        "hiragana": "あめのせいで、よていがかわりました。",
+        "vi": "Tại trời mưa nên lịch trình đã thay đổi.",
+        "grammarHighlight": "のせいで",
+        "segments": [
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "のせいで、"
+          },
+          {
+            "text": "予定",
+            "reading": "よてい"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "変",
+            "reading": "か"
+          },
+          {
+            "text": "わりました。"
+          }
+        ]
+      },
+      {
+        "jp": "電車が遅れたせいで、会議に間に合いませんでした。",
+        "hiragana": "でんしゃがおくれたせいで、かいぎにまにあいませんでした。",
+        "vi": "Do tàu bị trễ, tôi không đến kịp cuộc họp.",
+        "grammarHighlight": "せいで",
+        "segments": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "遅",
+            "reading": "おく"
+          },
+          {
+            "text": "れたせいで、"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "間",
+            "reading": "ま"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "合",
+            "reading": "あ"
+          },
+          {
+            "text": "いませんでした。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.koto-kara",
+    "pattern": "～ことから",
+    "groupKey": "n3-notes.koto-kara",
+    "jlpt": "N3",
+    "meaning": "Từ việc…; vì… nên…",
+    "explanation": "Nêu sự thật hoặc dấu hiệu làm căn cứ suy luận, giải thích lý do hoặc nguồn gốc tên gọi.",
+    "romaji": "koto kara",
+    "categories": [
+      "nguyên nhân",
+      "suy luận"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ ことから",
+      "Aな ＋ な／である ＋ ことから",
+      "N ＋ である ＋ ことから"
+    ],
+    "aliases": [
+      "ことから"
+    ],
+    "keywords": [
+      "căn cứ",
+      "suy luận",
+      "nguồn gốc",
+      "vì"
+    ],
+    "notes": [
+      "Thường gặp với ～と分かる, ～と考えられる, ～と呼ばれる."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.okage-de",
+      "n3-notes.sei-de",
+      "n3-notes.ni-yotte.cause"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "平均点が低いことから、試験は難しかったと考えられます。",
+        "hiragana": "へいきんてんがひくいことから、しけんはむずかしかったとかんがえられます。",
+        "vi": "Từ điểm trung bình thấp, có thể suy ra bài thi khó.",
+        "grammarHighlight": "ことから",
+        "segments": [
+          {
+            "text": "平均点",
+            "reading": "へいきんてん"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "低",
+            "reading": "ひく"
+          },
+          {
+            "text": "いことから、"
+          },
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "難",
+            "reading": "むずか"
+          },
+          {
+            "text": "しかったと"
+          },
+          {
+            "text": "考",
+            "reading": "かんが"
+          },
+          {
+            "text": "えられます。"
+          }
+        ]
+      },
+      {
+        "jp": "形が星に似ていることから、その名前がつきました。",
+        "hiragana": "かたちがほしににていることから、そのなまえがつきました。",
+        "vi": "Vì có hình giống ngôi sao nên nó được đặt tên như vậy.",
+        "grammarHighlight": "ことから",
+        "segments": [
+          {
+            "text": "形",
+            "reading": "かたち"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "星",
+            "reading": "ほし"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "似",
+            "reading": "に"
+          },
+          {
+            "text": "ていることから、その"
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "がつきました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.sou-ni-nai",
+    "pattern": "Vそうにない／そうもない",
+    "groupKey": "n3-notes.sou-ni-nai",
+    "jlpt": "N3",
+    "meaning": "Khó mà…; chẳng có vẻ gì sẽ…",
+    "explanation": "Dựa vào tình hình để nhận định một hành động hoặc thay đổi khó xảy ra.",
+    "romaji": "sou ni nai",
+    "categories": [
+      "phỏng đoán",
+      "phủ định"
+    ],
+    "formations": [
+      "Vます (bỏ ます) ＋ そうにない",
+      "Vます (bỏ ます) ＋ そうもない／そうにもない"
+    ],
+    "aliases": [
+      "そうにない",
+      "そうもない",
+      "そうにもない",
+      "そうにありません",
+      "sou mo nai"
+    ],
+    "keywords": [
+      "khó mà",
+      "không có vẻ",
+      "khả năng thấp"
+    ],
+    "notes": [
+      "そうもない／そうにもない thường nhấn mạnh hơn. Là phủ định của そうだ dạng biểu hiện, không phải dạng nghe nói."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "雨はまだやみそうにありません。",
+        "hiragana": "あめはまだやみそうにありません。",
+        "vi": "Mưa vẫn chưa có vẻ sẽ tạnh.",
+        "grammarHighlight": "やみそうにありません",
+        "segments": [
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "はまだやみそうにありません。"
+          }
+        ]
+      },
+      {
+        "jp": "今日中には仕事が終わりそうもない。",
+        "hiragana": "きょうじゅうにはしごとがおわりそうもない。",
+        "vi": "Có lẽ công việc khó hoàn thành trong hôm nay.",
+        "grammarHighlight": "終わりそうもない",
+        "segments": [
+          {
+            "text": "今日中",
+            "reading": "きょうじゅう"
+          },
+          {
+            "text": "には"
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わりそうもない。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.garu",
+    "pattern": "～がる／～がっている",
+    "groupKey": "n3-notes.garu",
+    "jlpt": "N3",
+    "meaning": "Tỏ ra…; có vẻ muốn…",
+    "explanation": "Diễn tả cảm xúc, cảm giác hoặc mong muốn thể hiện qua biểu hiện quan sát được, thường của người khác.",
+    "romaji": "garu / gatte iru",
+    "categories": [
+      "cảm xúc",
+      "biểu hiện"
+    ],
+    "formations": [
+      "Aい (bỏ い) ＋ がる",
+      "Một số Aな (bỏ な) ＋ がる",
+      "Vたい (bỏ い) ＋ がる"
+    ],
+    "aliases": [
+      "がる",
+      "がっている",
+      "たがる",
+      "たがっている",
+      "garu",
+      "gatte iru"
+    ],
+    "keywords": [
+      "tỏ ra",
+      "mong muốn",
+      "cảm xúc",
+      "người khác"
+    ],
+    "notes": [
+      "～がっている thường dùng khi quan sát biểu hiện hiện tại. Không ghép tùy ý với mọi tính từ."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "弟は新しい本を読みたがっています。",
+        "hiragana": "おとうとはあたらしいほんをよみたがっています。",
+        "vi": "Em trai tỏ ra muốn đọc cuốn sách mới.",
+        "grammarHighlight": "読みたがっています",
+        "segments": [
+          {
+            "text": "弟",
+            "reading": "おとうと"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "新",
+            "reading": "あたら"
+          },
+          {
+            "text": "しい"
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "読",
+            "reading": "よ"
+          },
+          {
+            "text": "みたがっています。"
+          }
+        ]
+      },
+      {
+        "jp": "子どもは大きな音を怖がっていました。",
+        "hiragana": "こどもはおおきなおとをこわがっていました。",
+        "vi": "Đứa trẻ tỏ ra sợ tiếng động lớn.",
+        "grammarHighlight": "怖がっていました",
+        "segments": [
+          {
+            "text": "子",
+            "reading": "こ"
+          },
+          {
+            "text": "どもは"
+          },
+          {
+            "text": "大",
+            "reading": "おお"
+          },
+          {
+            "text": "きな"
+          },
+          {
+            "text": "音",
+            "reading": "おと"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "怖",
+            "reading": "こわ"
+          },
+          {
+            "text": "がっていました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.verb-stem.hajimeru",
+    "pattern": "Vます＋始める",
+    "groupKey": "n3-notes.verb-stem",
+    "jlpt": "N3",
+    "meaning": "Bắt đầu làm…",
+    "explanation": "Chỉ lúc bắt đầu một hành động, thói quen hoặc hiện tượng diễn ra trong một khoảng thời gian.",
+    "romaji": "hajimeru",
+    "categories": [
+      "giai đoạn hành động"
+    ],
+    "formations": [
+      "Vます (bỏ ます) ＋ 始める"
+    ],
+    "aliases": [
+      "始める",
+      "はじめる",
+      "始めた",
+      "はじめた"
+    ],
+    "keywords": [
+      "bắt đầu",
+      "khởi đầu"
+    ],
+    "notes": [
+      "Có thể dùng cho hiện tượng tự nhiên như 降り始める; khác ～出す thường nhấn mạnh đột ngột."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.verb-stem.owaru",
+      "n3-notes.verb-stem.tsuzukeru",
+      "n3-notes.verb-stem.naosu"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "先週、新しい本を読み始めました。",
+        "hiragana": "せんしゅう、あたらしいほんをよみはじめました。",
+        "vi": "Tuần trước tôi bắt đầu đọc cuốn sách mới.",
+        "grammarHighlight": "読み始めました",
+        "segments": [
+          {
+            "text": "先週",
+            "reading": "せんしゅう"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "新",
+            "reading": "あたら"
+          },
+          {
+            "text": "しい"
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "読",
+            "reading": "よ"
+          },
+          {
+            "text": "み"
+          },
+          {
+            "text": "始",
+            "reading": "はじ"
+          },
+          {
+            "text": "めました。"
+          }
+        ]
+      },
+      {
+        "jp": "夜になって、雪が降り始めました。",
+        "hiragana": "よるになって、ゆきがふりはじめました。",
+        "vi": "Đến tối, tuyết bắt đầu rơi.",
+        "grammarHighlight": "降り始めました",
+        "segments": [
+          {
+            "text": "夜",
+            "reading": "よる"
+          },
+          {
+            "text": "になって、"
+          },
+          {
+            "text": "雪",
+            "reading": "ゆき"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "降",
+            "reading": "ふ"
+          },
+          {
+            "text": "り"
+          },
+          {
+            "text": "始",
+            "reading": "はじ"
+          },
+          {
+            "text": "めました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.verb-stem.owaru",
+    "pattern": "Vます＋終わる",
+    "groupKey": "n3-notes.verb-stem",
+    "jlpt": "N3",
+    "meaning": "Làm xong; hoàn thành…",
+    "explanation": "Chỉ thời điểm kết thúc trọn vẹn một hành động có quá trình.",
+    "romaji": "owaru",
+    "categories": [
+      "giai đoạn hành động"
+    ],
+    "formations": [
+      "Vます (bỏ ます) ＋ 終わる"
+    ],
+    "aliases": [
+      "終わる",
+      "おわる",
+      "終わった",
+      "おわった"
+    ],
+    "keywords": [
+      "làm xong",
+      "kết thúc",
+      "hoàn thành"
+    ],
+    "notes": [
+      "Hay dùng với hành động có thể hoàn tất như 読む, 書く, 食べる. Với hiện tượng khác cần chọn cách diễn đạt tự nhiên."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.verb-stem.hajimeru",
+      "n3-notes.verb-stem.tsuzukeru",
+      "n3-notes.verb-stem.naosu"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "本を読み終わったら、貸してください。",
+        "hiragana": "ほんをよみおわったら、かしてください。",
+        "vi": "Khi đọc xong sách, hãy cho tôi mượn.",
+        "grammarHighlight": "読み終わったら",
+        "segments": [
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "読",
+            "reading": "よ"
+          },
+          {
+            "text": "み"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わったら、"
+          },
+          {
+            "text": "貸",
+            "reading": "か"
+          },
+          {
+            "text": "してください。"
+          }
+        ]
+      },
+      {
+        "jp": "宿題を書き終わりました。",
+        "hiragana": "しゅくだいをかきおわりました。",
+        "vi": "Tôi đã viết xong bài tập.",
+        "grammarHighlight": "書き終わりました",
+        "segments": [
+          {
+            "text": "宿題",
+            "reading": "しゅくだい"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "書",
+            "reading": "か"
+          },
+          {
+            "text": "き"
+          },
+          {
+            "text": "終",
+            "reading": "お"
+          },
+          {
+            "text": "わりました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.verb-stem.tsuzukeru",
+    "pattern": "Vます＋続ける",
+    "groupKey": "n3-notes.verb-stem",
+    "jlpt": "N3",
+    "meaning": "Tiếp tục làm…; làm liên tục…",
+    "explanation": "Chỉ hành động, thói quen hoặc hiện tượng được duy trì qua thời gian.",
+    "romaji": "tsuzukeru",
+    "categories": [
+      "giai đoạn hành động"
+    ],
+    "formations": [
+      "Vます (bỏ ます) ＋ 続ける"
+    ],
+    "aliases": [
+      "続ける",
+      "つづける",
+      "続けた",
+      "つづけた"
+    ],
+    "keywords": [
+      "tiếp tục",
+      "duy trì",
+      "liên tục"
+    ],
+    "notes": [
+      "Dùng được cho cả hành động có chủ ý và sự việc tiếp diễn như 降り続ける."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.verb-stem.hajimeru",
+      "n3-notes.verb-stem.owaru",
+      "n3-notes.verb-stem.naosu"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "彼は毎日練習し続けました。",
+        "hiragana": "かれはまいにちれんしゅうしつづけました。",
+        "vi": "Anh ấy tiếp tục luyện tập mỗi ngày.",
+        "grammarHighlight": "練習し続けました",
+        "segments": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "し"
+          },
+          {
+            "text": "続",
+            "reading": "つづ"
+          },
+          {
+            "text": "けました。"
+          }
+        ]
+      },
+      {
+        "jp": "雨は一晩中降り続けました。",
+        "hiragana": "あめはひとばんじゅうふりつづけました。",
+        "vi": "Mưa rơi liên tục suốt đêm.",
+        "grammarHighlight": "降り続けました",
+        "segments": [
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "一晩中",
+            "reading": "ひとばんじゅう"
+          },
+          {
+            "text": "降",
+            "reading": "ふ"
+          },
+          {
+            "text": "り"
+          },
+          {
+            "text": "続",
+            "reading": "つづ"
+          },
+          {
+            "text": "けました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.verb-stem.naosu",
+    "pattern": "Vます＋直す",
+    "groupKey": "n3-notes.verb-stem",
+    "jlpt": "N3",
+    "meaning": "Làm lại cho đúng hoặc tốt hơn",
+    "explanation": "Thực hiện lại hành động để chỉnh sửa kết quả trước hoặc cải thiện điều chưa đạt.",
+    "romaji": "naosu",
+    "categories": [
+      "giai đoạn hành động"
+    ],
+    "formations": [
+      "Vます (bỏ ます) ＋ 直す"
+    ],
+    "aliases": [
+      "直す",
+      "なおす",
+      "直した",
+      "なおした"
+    ],
+    "keywords": [
+      "làm lại",
+      "sửa lại",
+      "chỉnh sửa"
+    ],
+    "notes": [
+      "Ví dụ động từ ghép: 書き直す, やり直す, 見直す. Không đồng nghĩa với lặp lại đơn thuần."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.verb-stem.hajimeru",
+      "n3-notes.verb-stem.owaru",
+      "n3-notes.verb-stem.tsuzukeru"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "間違いがあったので、文章を書き直しました。",
+        "hiragana": "まちがいがあったので、ぶんしょうをかきなおしました。",
+        "vi": "Vì có lỗi nên tôi viết lại đoạn văn.",
+        "grammarHighlight": "書き直しました",
+        "segments": [
+          {
+            "text": "間違",
+            "reading": "まちが"
+          },
+          {
+            "text": "いがあったので、"
+          },
+          {
+            "text": "文章",
+            "reading": "ぶんしょう"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "書",
+            "reading": "か"
+          },
+          {
+            "text": "き"
+          },
+          {
+            "text": "直",
+            "reading": "なお"
+          },
+          {
+            "text": "しました。"
+          }
+        ]
+      },
+      {
+        "jp": "もう一度、計画を立て直しましょう。",
+        "hiragana": "もういちど、けいかくをたてなおしましょう。",
+        "vi": "Hãy lập lại kế hoạch một lần nữa.",
+        "grammarHighlight": "立て直しましょう",
+        "segments": [
+          {
+            "text": "もう"
+          },
+          {
+            "text": "一度",
+            "reading": "いちど"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "計画",
+            "reading": "けいかく"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "立",
+            "reading": "た"
+          },
+          {
+            "text": "て"
+          },
+          {
+            "text": "直",
+            "reading": "なお"
+          },
+          {
+            "text": "しましょう。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.to-shite",
+    "pattern": "Nとして（は／も）",
+    "groupKey": "n3-notes.to-shite",
+    "jlpt": "N3",
+    "meaning": "Với tư cách N; trong vai trò N",
+    "explanation": "Nêu tư cách, chức danh, vai trò hoặc công dụng của sự vật và người.",
+    "romaji": "to shite",
+    "categories": [
+      "vai trò"
+    ],
+    "formations": [
+      "N ＋ として ＋ V",
+      "N1 ＋ としての ＋ N2",
+      "N ＋ としては／としても"
+    ],
+    "aliases": [
+      "として",
+      "としては",
+      "としても",
+      "としての"
+    ],
+    "keywords": [
+      "tư cách",
+      "vai trò",
+      "chức danh"
+    ],
+    "notes": [
+      "としては nhấn lập trường theo vai trò; としても có thể nghĩa là cả trong vai trò đó, tùy ngữ cảnh.",
+      "としての bổ nghĩa cho danh từ. Trong 学生としても, も nhấn mạnh vai trò. Phân biệt với giả định 行くとしても (dù có đi)."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "彼女は通訳として働いています。",
+        "hiragana": "かのじょはつうやくとしてはたらいています。",
+        "vi": "Cô ấy làm việc với tư cách phiên dịch viên.",
+        "grammarHighlight": "として",
+        "segments": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "通訳",
+            "reading": "つうやく"
+          },
+          {
+            "text": "として"
+          },
+          {
+            "text": "働",
+            "reading": "はたら"
+          },
+          {
+            "text": "いています。"
+          }
+        ]
+      },
+      {
+        "jp": "親としては、子どもの意見を尊重したいです。",
+        "hiragana": "おやとしては、こどものいけんをそんちょうしたいです。",
+        "vi": "Với tư cách phụ huynh, tôi muốn tôn trọng ý kiến của con.",
+        "grammarHighlight": "としては",
+        "segments": [
+          {
+            "text": "親",
+            "reading": "おや"
+          },
+          {
+            "text": "としては、"
+          },
+          {
+            "text": "子",
+            "reading": "こ"
+          },
+          {
+            "text": "どもの"
+          },
+          {
+            "text": "意見",
+            "reading": "いけん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "尊重",
+            "reading": "そんちょう"
+          },
+          {
+            "text": "したいです。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.te-mo-okashikunai",
+    "pattern": "～てもおかしくない",
+    "groupKey": "n3-notes.te-mo-okashikunai",
+    "jlpt": "N3",
+    "meaning": "Có… cũng không có gì lạ",
+    "explanation": "Diễn tả một tình huống có thể xảy ra và không đáng ngạc nhiên, xét theo hoàn cảnh hiện tại.",
+    "romaji": "te mo okashikunai",
+    "categories": [
+      "phỏng đoán",
+      "khả năng"
+    ],
+    "formations": [
+      "Vて／Aくて ＋ もおかしくない",
+      "N／Aな ＋ でもおかしくない",
+      "～ても不思議ではない"
+    ],
+    "aliases": [
+      "てもおかしくない",
+      "でもおかしくない",
+      "ても不思議ではない",
+      "てもふしぎではない",
+      "～ても不思議ではない"
+    ],
+    "keywords": [
+      "không có gì lạ",
+      "không ngạc nhiên",
+      "có thể xảy ra"
+    ],
+    "notes": [
+      "Không khẳng định việc chắc chắn sẽ xảy ra. 不思議 (ふしぎ) là điều kỳ lạ."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "空が暗いので、雨が降ってもおかしくない。",
+        "hiragana": "そらがくらいので、あめがふってもおかしくない。",
+        "vi": "Trời âm u nên có mưa cũng không có gì lạ.",
+        "grammarHighlight": "降ってもおかしくない",
+        "segments": [
+          {
+            "text": "空",
+            "reading": "そら"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "暗",
+            "reading": "くら"
+          },
+          {
+            "text": "いので、"
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "降",
+            "reading": "ふ"
+          },
+          {
+            "text": "ってもおかしくない。"
+          }
+        ]
+      },
+      {
+        "jp": "これだけ練習したのだから、合格しても不思議ではない。",
+        "hiragana": "これだけれんしゅうしたのだから、ごうかくしてもふしぎではない。",
+        "vi": "Đã luyện tập đến mức này thì đỗ cũng không có gì lạ.",
+        "grammarHighlight": "合格しても不思議ではない",
+        "segments": [
+          {
+            "text": "これだけ"
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "したのだから、"
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "しても"
+          },
+          {
+            "text": "不思議",
+            "reading": "ふしぎ"
+          },
+          {
+            "text": "ではない。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.koto-ka",
+    "pattern": "どんなに～ことか",
+    "groupKey": "n3-notes.koto-ka",
+    "jlpt": "N3",
+    "meaning": "Biết bao…; vô cùng…; đến nhường nào…",
+    "explanation": "Nhấn mạnh cảm xúc hoặc mức độ khó diễn tả hết bằng lời; mang tính cảm thán.",
+    "romaji": "donna ni koto ka",
+    "categories": [
+      "cảm thán",
+      "mức độ"
+    ],
+    "formations": [
+      "どんなに／どれほど／なんと ＋ V／Aい (thể thường) ＋ ことか",
+      "どんなに／なんと ＋ Aな ＋ なことか"
+    ],
+    "aliases": [
+      "どんなにことか",
+      "どれほどことか",
+      "なんとことか",
+      "ことか"
+    ],
+    "keywords": [
+      "biết bao",
+      "vô cùng",
+      "cảm thán",
+      "nhường nào"
+    ],
+    "notes": [
+      "Thường dùng trong văn biểu cảm, không phải câu hỏi thông tin thông thường."
+    ],
+    "requires": [],
+    "related": [],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "山から見た景色は、なんと美しいことか。",
+        "hiragana": "やまからみたけしきは、なんとうつくしいことか。",
+        "vi": "Phong cảnh nhìn từ núi đẹp biết bao!",
+        "grammarHighlight": "美しいことか",
+        "segments": [
+          {
+            "text": "山",
+            "reading": "やま"
+          },
+          {
+            "text": "から"
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "た"
+          },
+          {
+            "text": "景色",
+            "reading": "けしき"
+          },
+          {
+            "text": "は、なんと"
+          },
+          {
+            "text": "美",
+            "reading": "うつく"
+          },
+          {
+            "text": "しいことか。"
+          }
+        ]
+      },
+      {
+        "jp": "この日をどれほど待っていたことか。",
+        "hiragana": "このひをどれほどまっていたことか。",
+        "vi": "Tôi đã mong chờ ngày này biết bao!",
+        "grammarHighlight": "待っていたことか",
+        "segments": [
+          {
+            "text": "この"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "をどれほど"
+          },
+          {
+            "text": "待",
+            "reading": "ま"
+          },
+          {
+            "text": "っていたことか。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.darou.prediction",
+    "pattern": "～だろう",
+    "groupKey": "n3-notes.darou",
+    "jlpt": "N3",
+    "meaning": "Có lẽ…; chắc là…",
+    "explanation": "Đưa ra suy đoán hoặc nhận định của người nói dựa vào tình hình hay suy nghĩ.",
+    "romaji": "darou",
+    "categories": [
+      "phỏng đoán"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ だろう",
+      "N／Aな ＋ だろう (khẳng định hiện tại)"
+    ],
+    "aliases": [
+      "だろう",
+      "でしょう"
+    ],
+    "keywords": [
+      "có lẽ",
+      "chắc là",
+      "suy đoán"
+    ],
+    "notes": [
+      "Thường đi với たぶん, きっと. でしょう là dạng lịch sự hơn; không dùng để trực tiếp tuyên bố ý định cá nhân."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.darou.question"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "明日はたぶん晴れるだろう。",
+        "hiragana": "あしたはたぶんはれるだろう。",
+        "vi": "Có lẽ ngày mai trời sẽ nắng.",
+        "grammarHighlight": "晴れるだろう",
+        "segments": [
+          {
+            "text": "明日",
+            "reading": "あした"
+          },
+          {
+            "text": "はたぶん"
+          },
+          {
+            "text": "晴",
+            "reading": "は"
+          },
+          {
+            "text": "れるだろう。"
+          }
+        ]
+      },
+      {
+        "jp": "この問題は難しいだろう。",
+        "hiragana": "このもんだいはむずかしいだろう。",
+        "vi": "Câu hỏi này có lẽ khó.",
+        "grammarHighlight": "難しいだろう",
+        "segments": [
+          {
+            "text": "この"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "難",
+            "reading": "むずか"
+          },
+          {
+            "text": "しいだろう。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.darou.question",
+    "pattern": "～だろうか",
+    "groupKey": "n3-notes.darou",
+    "jlpt": "N3",
+    "meaning": "Liệu có… không nhỉ?",
+    "explanation": "Thể hiện băn khoăn, nghi ngờ, tự hỏi hoặc đặt vấn đề cần suy nghĩ.",
+    "romaji": "darou ka",
+    "categories": [
+      "nghi vấn",
+      "phỏng đoán"
+    ],
+    "formations": [
+      "V／Aい (thể thường) ＋ だろうか",
+      "N／Aな ＋ だろうか (khẳng định hiện tại)"
+    ],
+    "aliases": [
+      "だろうか",
+      "でしょうか"
+    ],
+    "keywords": [
+      "liệu có",
+      "không nhỉ",
+      "băn khoăn",
+      "nghi vấn"
+    ],
+    "notes": [
+      "でしょうか lịch sự hơn trong câu hỏi trực tiếp; だろうか thường gặp khi tự hỏi hoặc trong văn viết."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.darou.prediction"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "この方法で本当にできるだろうか。",
+        "hiragana": "このほうほうでほんとうにできるだろうか。",
+        "vi": "Liệu với phương pháp này có thực sự làm được không nhỉ?",
+        "grammarHighlight": "できるだろうか",
+        "segments": [
+          {
+            "text": "この"
+          },
+          {
+            "text": "方法",
+            "reading": "ほうほう"
+          },
+          {
+            "text": "で"
+          },
+          {
+            "text": "本当",
+            "reading": "ほんとう"
+          },
+          {
+            "text": "にできるだろうか。"
+          }
+        ]
+      },
+      {
+        "jp": "明日は雨が降るだろうか。",
+        "hiragana": "あしたはあめがふるだろうか。",
+        "vi": "Liệu ngày mai có mưa không nhỉ?",
+        "grammarHighlight": "降るだろうか",
+        "segments": [
+          {
+            "text": "明日",
+            "reading": "あした"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "降",
+            "reading": "ふ"
+          },
+          {
+            "text": "るだろうか。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.ru-ni-wa",
+    "pattern": "Vるには",
+    "groupKey": "n3-notes.ru-ni-wa",
+    "jlpt": "N3",
+    "meaning": "Để làm V thì… (cần điều kiện)",
+    "explanation": "Nêu mục tiêu rồi nói điều kiện cần thiết, thời gian, công sức hoặc đánh giá liên quan đến việc đạt mục tiêu.",
+    "romaji": "ru ni wa",
+    "categories": [
+      "điều kiện",
+      "mục đích"
+    ],
+    "formations": [
+      "Vる ＋ には ＋ điều kiện／thời gian／chi phí／đánh giá"
+    ],
+    "aliases": [
+      "るには",
+      "には"
+    ],
+    "keywords": [
+      "để làm thì",
+      "điều kiện cần",
+      "mất bao lâu"
+    ],
+    "notes": [
+      "Khác ために, vế sau của には thường là điều kiện hoặc nhận xét chứ không chỉ là hành động hướng đích."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.you-ni.purpose",
+      "n3-notes.to-ikenai-kara"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "日本語が上手になるには、毎日の練習が必要です。",
+        "hiragana": "にほんごがじょうずになるには、まいにちのれんしゅうがひつようです。",
+        "vi": "Để giỏi tiếng Nhật thì cần luyện tập mỗi ngày.",
+        "grammarHighlight": "なるには",
+        "segments": [
+          {
+            "text": "日本語",
+            "reading": "にほんご"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "上手",
+            "reading": "じょうず"
+          },
+          {
+            "text": "になるには、"
+          },
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "必要",
+            "reading": "ひつよう"
+          },
+          {
+            "text": "です。"
+          }
+        ]
+      },
+      {
+        "jp": "ここで写真を撮るには、許可が必要です。",
+        "hiragana": "ここでしゃしんをとるには、きょかがひつようです。",
+        "vi": "Để chụp ảnh ở đây thì cần có sự cho phép.",
+        "grammarHighlight": "撮るには",
+        "segments": [
+          {
+            "text": "ここで"
+          },
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "撮",
+            "reading": "と"
+          },
+          {
+            "text": "るには、"
+          },
+          {
+            "text": "許可",
+            "reading": "きょか"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "必要",
+            "reading": "ひつよう"
+          },
+          {
+            "text": "です。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "n3-notes.to-ikenai-kara",
+    "pattern": "～といけないから／ので",
+    "groupKey": "n3-notes.to-ikenai-kara",
+    "jlpt": "N3",
+    "meaning": "Vì sợ/lỡ… thì không hay, nên…",
+    "explanation": "Nêu tình huống không mong muốn có thể xảy ra, rồi nói biện pháp để phòng ngừa.",
+    "romaji": "to ikenai kara / node",
+    "categories": [
+      "phòng ngừa",
+      "nguyên nhân"
+    ],
+    "formations": [
+      "Vる／Vない ＋ といけないから ＋ biện pháp",
+      "Vる／Vない ＋ といけないので ＋ biện pháp"
+    ],
+    "aliases": [
+      "といけないから",
+      "といけないので",
+      "といけない",
+      "to ikenai kara",
+      "node"
+    ],
+    "keywords": [
+      "vì sợ",
+      "lỡ",
+      "đề phòng",
+      "phòng ngừa"
+    ],
+    "notes": [
+      "Khác Vないといけない với nghĩa phải làm: ở đây から／ので dẫn sang biện pháp phòng ngừa."
+    ],
+    "requires": [],
+    "related": [
+      "n3-notes.you-ni.purpose",
+      "n3-notes.ru-ni-wa"
+    ],
+    "rows": [],
+    "examples": [
+      {
+        "jp": "雨が降るといけないから、傘を持っていきます。",
+        "hiragana": "あめがふるといけないから、かさをもっていきます。",
+        "vi": "Đề phòng trời mưa, tôi sẽ mang ô theo.",
+        "grammarHighlight": "降るといけないから",
+        "segments": [
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "降",
+            "reading": "ふ"
+          },
+          {
+            "text": "るといけないから、"
+          },
+          {
+            "text": "傘",
+            "reading": "かさ"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "持",
+            "reading": "も"
+          },
+          {
+            "text": "っていきます。"
+          }
+        ]
+      },
+      {
+        "jp": "忘れるといけないので、名前を書いておきます。",
+        "hiragana": "わすれるといけないので、なまえをかいておきます。",
+        "vi": "Vì sợ quên nên tôi ghi tên trước.",
+        "grammarHighlight": "忘れるといけないので",
+        "segments": [
+          {
+            "text": "忘",
+            "reading": "わす"
+          },
+          {
+            "text": "れるといけないので、"
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を"
+          },
+          {
+            "text": "書",
+            "reading": "か"
+          },
+          {
+            "text": "いておきます。"
+          }
+        ]
+      }
+    ]
   }
 ]

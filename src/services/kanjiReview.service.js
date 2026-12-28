@@ -1,3 +1,4 @@
+import { writingScope, writingSession, recordWriting } from "./kanjiWriting.service.js";
 
 import { YASASHI, parsePairs, relatedWords } from "./yasashiKanji.service.js";
 import mongoose from "mongoose";
@@ -145,14 +146,15 @@ export const parseReviewScope = (query = {}) => {
     "days"
   );
 
-  const contentType = yasashi ? "vocabulary" : query.contentType || "both";
+  const writing = yasashi && query.mode === "writing";
+  const contentType = writing ? "kanji" : yasashi ? "vocabulary" : query.contentType || "both";
   const mode = query.mode || "flashcard";
 
   if (!["kanji", "vocabulary", "both"].includes(contentType)) {
     fail("Invalid contentType");
   }
 
-  if (!["flashcard", "quiz", "typing"].includes(mode)) {
+  if (!writing && !["flashcard", "quiz", "typing"].includes(mode)) {
     fail("Invalid mode");
   }
 
@@ -167,7 +169,7 @@ export const parseReviewScope = (query = {}) => {
     directions.push("kanji");
   }
 
-  if (directions.some((v) => !VALID_DIRECTIONS.includes(v))) {
+  if (!writing && directions.some((v) => !VALID_DIRECTIONS.includes(v))) {
     fail("Invalid review direction");
   }
 
@@ -190,6 +192,7 @@ export const parseReviewScope = (query = {}) => {
   return {
     curriculum,
     ...(yasashi && { selections: parsePairs(query) }),
+    ...(writing && writingScope(query)),
     weeks,
     days,
     contentType,
@@ -743,14 +746,18 @@ export const createReviewSession = async (
   query = {}
 ) => {
   const yasashi = str(query.curriculum) === YASASHI;
+  if (query.mode === "writing" && Object.hasOwn(query, "reviewId") && !query.reviewId) {
+    fail("Invalid reviewId");
+  }
   const implicitScope = !query.curriculum && query.week == null && query.weeks == null;
   if (query.reviewId && (yasashi || implicitScope)) {
     const id = objectId(query.reviewId);
-    if (!id) fail("Invalid reviewId");
+    if (!id || typeof query.reviewId !== "string") fail("Invalid reviewId");
     const saved = await KanjiReviewHistory.findById(id).lean();
     if (!saved) fail("Review session not found", 404);
     if (saved.curriculum !== YASASHI) fail(yasashi ? "Review session scope mismatch" : "weeks is required");
-    const original = parseReviewScope(saved);
+    const original = parseReviewScope(saved.mode === "writing"
+      ? { ...saved, kanjiIds: saved.kanjiIds.map(String) } : saved);
     const input = yasashi ? query : { ...original, ...query, curriculum: YASASHI };
     if (!yasashi && !query.selections && (query.chapter != null || query.lesson != null)) {
       delete input.selections;
@@ -758,9 +765,11 @@ export const createReviewSession = async (
     if (JSON.stringify(parseReviewScope(input)) !== JSON.stringify(original)) {
       fail("Review session scope mismatch");
     }
+    if (original.mode === "writing") return writingSession(original, saved);
     return yasashiSession(original, saved);
   }
   const scope = parseReviewScope(query);
+  if (scope.mode === "writing") return writingSession(scope, null, query.clientId);
   if (scope.curriculum === YASASHI) return yasashiSession(scope);
 
   const selectedItems =
@@ -939,6 +948,7 @@ export const completeReviewSession = async (
   }
 
   if (history.curriculum === YASASHI && history.expiresAt <= new Date()) fail("Session expired", 410);
+  if (history.mode === "writing") return recordWriting(history, payload);
   const item = normalizeSelection({ ...payload, direction: history.curriculum === YASASHI
     ? payload.direction || (history.directions.length === 1 && history.directions[0]) : undefined });
 

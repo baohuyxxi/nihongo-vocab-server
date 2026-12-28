@@ -1,0 +1,872 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 3,
+  "lesson": 3,
+  "pages": 16,
+  "source": "N3 Chuong 3.3.pdf",
+  "sha256": "0755d540747f1dc0ebeedf335c06bea0afffedb02fefcdaa648bcfbad72a2db1",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "十",
+      "description": "Cả ba chữ đều có 十 ở phía dưới",
+      "kanji": [
+        {
+          "character": "支",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "CHI"
+          ],
+          "meanings": [
+            "chống đỡ; chi nhánh"
+          ],
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "ささ(える)"
+          ],
+          "strokes": 4,
+          "mnemonic": "Bàn tay 又 cầm cành cây 十 chống đỡ: CHỐNG ĐỠ; cành nhánh → CHI nhánh.",
+          "vocabulary": [
+            {
+              "word": "支払う",
+              "hanViet": "CHI PHẤT",
+              "hiragana": "しはらう",
+              "meaning": "thanh toán, chi trả",
+              "examples": [
+                {
+                  "jp": "カードで支払ってもいいですか。",
+                  "vi": "Tôi có thể thanh toán bằng thẻ được không?"
+                }
+              ]
+            },
+            {
+              "word": "支社",
+              "hanViet": "CHI XÃ",
+              "hiragana": "ししゃ",
+              "meaning": "chi nhánh công ty",
+              "examples": [
+                {
+                  "jp": "来月、大阪の支社に行く。",
+                  "vi": "Tháng sau tôi sẽ đến chi nhánh ở Osaka."
+                }
+              ]
+            },
+            {
+              "word": "支店",
+              "hanViet": "CHI ĐIẾM",
+              "hiragana": "してん",
+              "meaning": "chi nhánh, cửa hàng chi nhánh",
+              "examples": [
+                {
+                  "jp": "銀行の支店で口座を作る。",
+                  "vi": "Tôi mở tài khoản tại chi nhánh ngân hàng."
+                }
+              ]
+            },
+            {
+              "word": "支出",
+              "hanViet": "CHI XUẤT",
+              "hiragana": "ししゅつ",
+              "meaning": "chi tiêu, khoản chi",
+              "examples": [
+                {
+                  "jp": "今月は支出が多かった。",
+                  "vi": "Tháng này tôi có nhiều khoản chi."
+                }
+              ]
+            },
+            {
+              "word": "支度",
+              "hanViet": "CHI ĐỘ",
+              "hiragana": "したく",
+              "meaning": "chuẩn bị, sửa soạn",
+              "examples": [
+                {
+                  "jp": "出かける支度をする。",
+                  "vi": "Tôi chuẩn bị ra ngoài."
+                }
+              ]
+            },
+            {
+              "word": "支給",
+              "hanViet": "CHI CẤP",
+              "hiragana": "しきゅう",
+              "meaning": "cấp phát, chi trả",
+              "examples": [
+                {
+                  "jp": "交通費が支給される。",
+                  "vi": "Chi phí đi lại được chi trả."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "単",
+          "order": 2,
+          "page": 3,
+          "hanViet": [
+            "ĐƠN"
+          ],
+          "meanings": [
+            "đơn lẻ, đơn giản"
+          ],
+          "onyomi": [
+            "タン"
+          ],
+          "kunyomi": [
+            "ひとえ*"
+          ],
+          "strokes": 9,
+          "mnemonic": "Cây cột 十 chỉ đỡ một chiếc hộp 田: ĐƠN lẻ.",
+          "vocabulary": [
+            {
+              "word": "単語",
+              "hanViet": "ĐƠN NGỮ",
+              "hiragana": "たんご",
+              "meaning": "từ vựng, từ đơn",
+              "examples": [
+                {
+                  "jp": "毎日、単語を十個覚える。",
+                  "vi": "Mỗi ngày tôi học thuộc mười từ vựng."
+                }
+              ]
+            },
+            {
+              "word": "簡単",
+              "hanViet": "GIẢN ĐƠN",
+              "hiragana": "かんたん",
+              "meaning": "đơn giản, dễ",
+              "examples": [
+                {
+                  "jp": "この問題は簡単だ。",
+                  "vi": "Vấn đề này đơn giản."
+                }
+              ]
+            },
+            {
+              "word": "単純",
+              "hanViet": "ĐƠN THUẦN",
+              "hiragana": "たんじゅん",
+              "meaning": "đơn giản, đơn thuần",
+              "examples": [
+                {
+                  "jp": "彼は単純な人だ。",
+                  "vi": "Anh ấy là một người đơn giản."
+                }
+              ]
+            },
+            {
+              "word": "単身",
+              "hanViet": "ĐƠN THÂN",
+              "hiragana": "たんしん",
+              "meaning": "một mình, không cùng gia đình",
+              "examples": [
+                {
+                  "jp": "父は単身で東京にいる。",
+                  "vi": "Bố tôi ở Tokyo một mình."
+                }
+              ]
+            },
+            {
+              "word": "単に",
+              "hanViet": "ĐƠN",
+              "hiragana": "たんに",
+              "meaning": "chỉ đơn giản là, chỉ",
+              "examples": [
+                {
+                  "jp": "単に忘れていただけだ。",
+                  "vi": "Tôi chỉ đơn giản là đã quên thôi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "卒",
+          "order": 3,
+          "page": 4,
+          "hanViet": [
+            "TỐT"
+          ],
+          "meanings": [
+            "kết thúc, tốt nghiệp; lính"
+          ],
+          "onyomi": [
+            "ソツ",
+            "シュツ*"
+          ],
+          "kunyomi": [
+            "お(わる)*",
+            "お(える)*",
+            "つい(に)*"
+          ],
+          "strokes": 8,
+          "mnemonic": "Hai người 人人 dưới mái 亠 đứng trên vạch đích 十: học xong, TỐT nghiệp.",
+          "vocabulary": [
+            {
+              "word": "卒業",
+              "hanViet": "TỐT NGHIỆP",
+              "hiragana": "そつぎょう",
+              "meaning": "tốt nghiệp",
+              "examples": [
+                {
+                  "jp": "来年、大学を卒業する。",
+                  "vi": "Năm sau tôi sẽ tốt nghiệp đại học."
+                }
+              ]
+            },
+            {
+              "word": "卒業式",
+              "hanViet": "TỐT NGHIỆP THỨC",
+              "hiragana": "そつぎょうしき",
+              "meaning": "lễ tốt nghiệp",
+              "examples": [
+                {
+                  "jp": "卒業式で泣いてしまった。",
+                  "vi": "Tôi đã bật khóc trong lễ tốt nghiệp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "示",
+      "description": "Cả ba chữ đều có 示 (bàn thờ, chỉ ra)",
+      "kanji": [
+        {
+          "character": "示",
+          "order": 1,
+          "page": 5,
+          "hanViet": [
+            "THỊ"
+          ],
+          "meanings": [
+            "chỉ ra, thể hiện"
+          ],
+          "onyomi": [
+            "ジ",
+            "シ"
+          ],
+          "kunyomi": [
+            "しめ(す)"
+          ],
+          "strokes": 5,
+          "mnemonic": "Bàn thờ 示 bày lễ vật để thần CHỈ RA điềm báo.",
+          "vocabulary": [
+            {
+              "word": "示す",
+              "hanViet": "THỊ",
+              "hiragana": "しめす",
+              "meaning": "chỉ ra, biểu thị",
+              "examples": [
+                {
+                  "jp": "地図で場所を示した。",
+                  "vi": "Tôi đã chỉ vị trí trên bản đồ."
+                }
+              ]
+            },
+            {
+              "word": "指示",
+              "hanViet": "CHỈ THỊ",
+              "hiragana": "しじ",
+              "meaning": "chỉ thị, hướng dẫn",
+              "examples": [
+                {
+                  "jp": "先生の指示に従う。",
+                  "vi": "Tôi làm theo hướng dẫn của thầy/cô."
+                }
+              ]
+            },
+            {
+              "word": "展示会",
+              "hanViet": "TRIỂN THỊ HỘI",
+              "hiragana": "てんじかい",
+              "meaning": "triển lãm",
+              "examples": [
+                {
+                  "jp": "週末に車の展示会がある。",
+                  "vi": "Cuối tuần có triển lãm ô tô."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "禁",
+          "order": 2,
+          "page": 6,
+          "hanViet": [
+            "CẤM"
+          ],
+          "meanings": [
+            "cấm, ngăn cấm"
+          ],
+          "onyomi": [
+            "キン"
+          ],
+          "kunyomi": [
+            "とど(める)*",
+            "い(む)*",
+            "いさ(める)*"
+          ],
+          "strokes": 13,
+          "mnemonic": "Khu rừng 林 trước bàn thờ 示 là nơi linh thiêng: CẤM vào.",
+          "vocabulary": [
+            {
+              "word": "禁止",
+              "hanViet": "CẤM CHỈ",
+              "hiragana": "きんし",
+              "meaning": "cấm, sự cấm đoán",
+              "examples": [
+                {
+                  "jp": "ここで写真は禁止です。",
+                  "vi": "Ở đây cấm chụp ảnh."
+                }
+              ]
+            },
+            {
+              "word": "駐車禁止",
+              "hanViet": "TRÚ XA CẤM CHỈ",
+              "hiragana": "ちゅうしゃきんし",
+              "meaning": "cấm đỗ xe",
+              "examples": [
+                {
+                  "jp": "店の前は駐車禁止だ。",
+                  "vi": "Trước cửa hàng cấm đỗ xe."
+                }
+              ]
+            },
+            {
+              "word": "禁煙",
+              "hanViet": "CẤM YÊN",
+              "hiragana": "きんえん",
+              "meaning": "cấm hút thuốc; cai thuốc lá",
+              "examples": [
+                {
+                  "jp": "この店は全席禁煙だ。",
+                  "vi": "Cửa hàng này cấm hút thuốc ở tất cả chỗ ngồi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "察",
+          "order": 3,
+          "page": 7,
+          "hanViet": [
+            "SÁT"
+          ],
+          "meanings": [
+            "quan sát, xem xét, suy đoán"
+          ],
+          "onyomi": [
+            "サツ"
+          ],
+          "kunyomi": [
+            "み(る)*",
+            "し(る)*"
+          ],
+          "strokes": 14,
+          "mnemonic": "Dưới mái nhà 宀, người ta cúng tế 祭 rồi quan SÁT kỹ mọi thứ.",
+          "vocabulary": [
+            {
+              "word": "観察",
+              "hanViet": "QUAN SÁT",
+              "hiragana": "かんさつ",
+              "meaning": "quan sát",
+              "examples": [
+                {
+                  "jp": "毎日、花を観察する。",
+                  "vi": "Mỗi ngày tôi quan sát hoa."
+                }
+              ]
+            },
+            {
+              "word": "警察",
+              "hanViet": "CẢNH SÁT",
+              "hiragana": "けいさつ",
+              "meaning": "cảnh sát, cơ quan cảnh sát",
+              "examples": [
+                {
+                  "jp": "財布を落として警察に行った。",
+                  "vi": "Tôi làm rơi ví nên đã đến đồn cảnh sát."
+                }
+              ]
+            },
+            {
+              "word": "診察",
+              "hanViet": "CHẨN SÁT",
+              "hiragana": "しんさつ",
+              "meaning": "khám bệnh, thăm khám",
+              "examples": [
+                {
+                  "jp": "病院で診察を受けた。",
+                  "vi": "Tôi đã được khám bệnh tại bệnh viện."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "龶",
+      "description": "Hai chữ có phần trên giống nhau (龶)",
+      "kanji": [
+        {
+          "character": "表",
+          "order": 1,
+          "page": 8,
+          "hanViet": [
+            "BIỂU"
+          ],
+          "meanings": [
+            "bề mặt; biểu hiện; bảng"
+          ],
+          "onyomi": [
+            "ヒョウ"
+          ],
+          "kunyomi": [
+            "おもて",
+            "あらわ(す)",
+            "あらわ(れる)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Chiếc áo 衣 có lớp lông 龶 phủ bên ngoài: BỀ MẶT; lộ ra là BIỂU hiện.",
+          "vocabulary": [
+            {
+              "word": "表す",
+              "hanViet": "BIỂU",
+              "hiragana": "あらわす",
+              "meaning": "biểu đạt, thể hiện",
+              "examples": [
+                {
+                  "jp": "気持ちを言葉で表す。",
+                  "vi": "Tôi biểu đạt cảm xúc bằng lời nói."
+                }
+              ]
+            },
+            {
+              "word": "表れる",
+              "hanViet": "BIỂU",
+              "hiragana": "あらわれる",
+              "meaning": "biểu hiện, hiện ra",
+              "examples": [
+                {
+                  "jp": "うれしさが顔に表れている。",
+                  "vi": "Niềm vui hiện rõ trên khuôn mặt."
+                }
+              ]
+            },
+            {
+              "word": "代表",
+              "hanViet": "ĐẠI BIỂU",
+              "hiragana": "だいひょう",
+              "meaning": "đại diện",
+              "examples": [
+                {
+                  "jp": "クラスの代表に選ばれた。",
+                  "vi": "Tôi được chọn làm đại diện của lớp."
+                }
+              ]
+            },
+            {
+              "word": "発表",
+              "hanViet": "PHÁT BIỂU",
+              "hiragana": "はっぴょう",
+              "meaning": "trình bày, công bố",
+              "examples": [
+                {
+                  "jp": "明日、研究を発表する。",
+                  "vi": "Ngày mai tôi sẽ trình bày nghiên cứu."
+                }
+              ]
+            },
+            {
+              "word": "表情",
+              "hanViet": "BIỂU TÌNH",
+              "hiragana": "ひょうじょう",
+              "meaning": "biểu cảm, nét mặt",
+              "examples": [
+                {
+                  "jp": "彼女は表情が明るい。",
+                  "vi": "Nét mặt cô ấy rất rạng rỡ."
+                }
+              ]
+            },
+            {
+              "word": "表面",
+              "hanViet": "BIỂU DIỆN",
+              "hiragana": "ひょうめん",
+              "meaning": "bề mặt",
+              "examples": [
+                {
+                  "jp": "月の表面を写真で見た。",
+                  "vi": "Tôi đã nhìn thấy bề mặt Mặt Trăng qua ảnh."
+                }
+              ]
+            },
+            {
+              "word": "時刻表",
+              "hanViet": "THỜI KHẮC BIỂU",
+              "hiragana": "じこくひょう",
+              "meaning": "bảng giờ tàu xe",
+              "examples": [
+                {
+                  "jp": "時刻表でバスの時間を見る。",
+                  "vi": "Tôi xem giờ xe buýt trên bảng giờ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "麦",
+          "order": 2,
+          "page": 9,
+          "hanViet": [
+            "MẠCH"
+          ],
+          "meanings": [
+            "lúa mì, lúa mạch"
+          ],
+          "onyomi": [
+            "バク"
+          ],
+          "kunyomi": [
+            "むぎ"
+          ],
+          "strokes": 7,
+          "mnemonic": "Cây lúa 龶 và đôi chân 夂 bước trên đồng: cánh đồng LÚA MÌ.",
+          "vocabulary": [
+            {
+              "word": "小麦粉",
+              "hanViet": "TIỂU MẠCH PHẤN",
+              "hiragana": "こむぎこ",
+              "meaning": "bột mì",
+              "examples": [
+                {
+                  "jp": "小麦粉でパンを作る。",
+                  "vi": "Tôi làm bánh mì bằng bột mì."
+                }
+              ]
+            },
+            {
+              "word": "麦茶",
+              "hanViet": "MẠCH TRÀ",
+              "hiragana": "むぎちゃ",
+              "meaning": "trà lúa mạch",
+              "examples": [
+                {
+                  "jp": "夏は冷たい麦茶を飲む。",
+                  "vi": "Mùa hè tôi uống trà lúa mạch lạnh."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "責",
+      "description": "Cả ba chữ đều có 責, âm On đều là セキ",
+      "kanji": [
+        {
+          "character": "責",
+          "order": 1,
+          "page": 10,
+          "hanViet": [
+            "TRÁCH"
+          ],
+          "meanings": [
+            "trách nhiệm; trách móc"
+          ],
+          "onyomi": [
+            "セキ"
+          ],
+          "kunyomi": [
+            "せ(める)"
+          ],
+          "strokes": 11,
+          "mnemonic": "Gai nhọn 龶 cắm trên vỏ sò 貝 (tiền): mắc nợ thì bị TRÁCH.",
+          "vocabulary": [
+            {
+              "word": "責任",
+              "hanViet": "TRÁCH NHIỆM",
+              "hiragana": "せきにん",
+              "meaning": "trách nhiệm",
+              "examples": [
+                {
+                  "jp": "自分の仕事に責任を持つ。",
+                  "vi": "Tôi chịu trách nhiệm về công việc của mình."
+                }
+              ]
+            },
+            {
+              "word": "無責任",
+              "hanViet": "VÔ TRÁCH NHIỆM",
+              "hiragana": "むせきにん",
+              "meaning": "vô trách nhiệm",
+              "examples": [
+                {
+                  "jp": "約束を守らないのは無責任だ。",
+                  "vi": "Không giữ lời hứa là vô trách nhiệm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "積",
+          "order": 2,
+          "page": 11,
+          "hanViet": [
+            "TÍCH"
+          ],
+          "meanings": [
+            "chất đống, tích lũy"
+          ],
+          "onyomi": [
+            "セキ"
+          ],
+          "kunyomi": [
+            "つ(む)",
+            "つ(もる)"
+          ],
+          "strokes": 16,
+          "mnemonic": "Lúa 禾 chất đống là trách nhiệm 責 phải giữ: TÍCH lũy.",
+          "vocabulary": [
+            {
+              "word": "積む",
+              "hanViet": "TÍCH",
+              "hiragana": "つむ",
+              "meaning": "chất lên, xếp lên; tích lũy",
+              "examples": [
+                {
+                  "jp": "車に荷物を積む。",
+                  "vi": "Tôi chất hành lý lên xe."
+                }
+              ]
+            },
+            {
+              "word": "積もる",
+              "hanViet": "TÍCH",
+              "hiragana": "つもる",
+              "meaning": "tích tụ, chất đống",
+              "examples": [
+                {
+                  "jp": "雪が１０センチ積もった。",
+                  "vi": "Tuyết đã phủ dày 10 cm."
+                }
+              ]
+            },
+            {
+              "word": "積極的",
+              "hanViet": "TÍCH CỰC ĐÍCH",
+              "hiragana": "せっきょくてき",
+              "meaning": "tích cực, chủ động",
+              "examples": [
+                {
+                  "jp": "授業で積極的に話す。",
+                  "vi": "Tôi chủ động phát biểu trong giờ học."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "績",
+          "order": 3,
+          "page": 12,
+          "hanViet": [
+            "TÍCH"
+          ],
+          "meanings": [
+            "thành quả, thành tích"
+          ],
+          "onyomi": [
+            "セキ"
+          ],
+          "kunyomi": [
+            "つむ(ぐ)*",
+            "いさお*"
+          ],
+          "strokes": 17,
+          "mnemonic": "Kéo từng sợi tơ 糸 với trách nhiệm 責: đạt THÀNH TÍCH.",
+          "vocabulary": [
+            {
+              "word": "成績",
+              "hanViet": "THÀNH TÍCH",
+              "hiragana": "せいせき",
+              "meaning": "thành tích, kết quả học tập",
+              "examples": [
+                {
+                  "jp": "今学期は成績が上がった。",
+                  "vi": "Điểm số của tôi đã tăng trong học kỳ này."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "component": "貝",
+      "description": "Cả ba chữ đều có 貝 (vỏ sò – tiền bạc)",
+      "kanji": [
+        {
+          "character": "負",
+          "order": 1,
+          "page": 13,
+          "hanViet": [
+            "PHỤ"
+          ],
+          "meanings": [
+            "thua, gánh chịu, mang"
+          ],
+          "onyomi": [
+            "フ"
+          ],
+          "kunyomi": [
+            "ま(ける)",
+            "ま(かす)",
+            "お(う)"
+          ],
+          "strokes": 9,
+          "mnemonic": "Người 𠂊ôm khư khư tiền 貝 vì sợ THUA mất.",
+          "vocabulary": [
+            {
+              "word": "負ける",
+              "hanViet": "PHỤ",
+              "hiragana": "まける",
+              "meaning": "thua, thất bại",
+              "examples": [
+                {
+                  "jp": "昨日の試合に負けた。",
+                  "vi": "Tôi đã thua trận đấu hôm qua."
+                }
+              ]
+            },
+            {
+              "word": "負け",
+              "hanViet": "PHỤ",
+              "hiragana": "まけ",
+              "meaning": "sự thua cuộc, thất bại",
+              "examples": [
+                {
+                  "jp": "今回は私の負けだ。",
+                  "vi": "Lần này tôi thua."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "敗",
+          "order": 2,
+          "page": 14,
+          "hanViet": [
+            "BẠI"
+          ],
+          "meanings": [
+            "thất bại, thua"
+          ],
+          "onyomi": [
+            "ハイ"
+          ],
+          "kunyomi": [
+            "やぶ(れる)",
+            "やぶ(る)*"
+          ],
+          "strokes": 11,
+          "mnemonic": "Tay cầm gậy 攵 đập vỡ của cải 貝: THẤT BẠI.",
+          "vocabulary": [
+            {
+              "word": "失敗",
+              "hanViet": "THẤT BẠI",
+              "hiragana": "しっぱい",
+              "meaning": "thất bại, sai sót",
+              "examples": [
+                {
+                  "jp": "失敗しても、あきらめない。",
+                  "vi": "Dù thất bại, tôi cũng không bỏ cuộc."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "貯",
+          "order": 3,
+          "page": 15,
+          "hanViet": [
+            "TRỮ"
+          ],
+          "meanings": [
+            "tích trữ, dành dụm"
+          ],
+          "onyomi": [
+            "チョ"
+          ],
+          "kunyomi": [
+            "た(める)*",
+            "た(まる)*",
+            "たくわ(える)*"
+          ],
+          "strokes": 12,
+          "mnemonic": "Cất tiền 貝 dưới mái nhà 宀 cho chắc chắn 丁: TÍCH TRỮ.",
+          "vocabulary": [
+            {
+              "word": "貯める",
+              "hanViet": "TRỮ",
+              "hiragana": "ためる",
+              "meaning": "tích trữ, tiết kiệm",
+              "examples": [
+                {
+                  "jp": "旅行のためにお金を貯める。",
+                  "vi": "Tôi tiết kiệm tiền để đi du lịch."
+                }
+              ]
+            },
+            {
+              "word": "貯まる",
+              "hanViet": "TRỮ",
+              "hiragana": "たまる",
+              "meaning": "được tích lũy, để dành được",
+              "examples": [
+                {
+                  "jp": "ポイントがたくさん貯まった。",
+                  "vi": "Tôi đã tích lũy được rất nhiều điểm thưởng."
+                }
+              ]
+            },
+            {
+              "word": "貯金",
+              "hanViet": "TRỮ KIM",
+              "hiragana": "ちょきん",
+              "meaning": "tiết kiệm tiền; tiền tiết kiệm",
+              "examples": [
+                {
+                  "jp": "毎月一万円を貯金する。",
+                  "vi": "Mỗi tháng tôi tiết kiệm 10.000 yên."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

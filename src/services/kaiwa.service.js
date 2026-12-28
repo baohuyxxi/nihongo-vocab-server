@@ -1,6 +1,7 @@
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import mongoose from "mongoose";
 import { BSON } from "mongodb";
+import { localRewrite, rewriteVersion } from "../config/kaiwaLocal.js";
 import KaiwaDialogue from "../models/KaiwaDialogue.js";
 import KaiwaQuestion from "../models/KaiwaQuestion.js";
 import KaiwaPracticeSession, { practiceSessionTtlSeconds } from "../models/KaiwaPracticeSession.js";
@@ -43,19 +44,19 @@ function questionSource(source) {
   return choice(source, [...sources, "all"], "source");
 }
 
-const questionFields = "textbook lesson source dialogueId sourceLineId question suggestedAnswers grammarTags vocabularyTags difficulty explanation order audioUrl";
+const questionFields = "textbook lesson source dialogueId sourceLineId topic version followUps question suggestedAnswers grammarTags vocabularyTags difficulty explanation order audioUrl";
 
 export function listDialogues(input) {
   pickFields(input, ["textbook", "lesson", "level"]);
   const filter = scope(input);
   if (input.level !== undefined) filter.level = choice(input.level, levels, "level");
-  return KaiwaDialogue.find(filter)
+  return KaiwaDialogue.find({ ...filter, isActive: { $ne: false } })
     .select("textbook lesson title description level source")
     .sort({ textbook: 1, lesson: 1 }).lean();
 }
 
 export async function getDialogue(id) {
-  const dialogue = await KaiwaDialogue.findById(objectId(id)).select("-__v").lean();
+  const dialogue = await KaiwaDialogue.findOne({ _id: objectId(id), isActive: { $ne: false } }).select("-__v").lean();
   if (!dialogue) fail(404, "Dialogue not found");
   dialogue.lines.sort((a, b) => a.order - b.order);
   return dialogue;
@@ -65,6 +66,12 @@ const questionSort = { textbook: 1, lesson: 1, order: 1, source: 1, _id: 1 };
 const questionProjection = Object.fromEntries(questionFields.split(" ").map((field) => [field, 1]));
 
 function activeQuestions(filter, source) {
+  if (localRewrite && source !== "custom") {
+    return { ...filter, isActive: true, $and: [
+      { textbook: "minna_1", source: "minna", version: rewriteVersion, lesson: { $gte: 1, $lte: 25 } },
+      ...(source === "all" ? [] : [{ source }]),
+    ] };
+  }
   return { ...filter, ...(source === "all" ? {} : { source }), isActive: true };
 }
 
@@ -81,26 +88,41 @@ function parseLessons(values) {
 }
 
 export function listQuestions(input) {
-  pickFields(input, ["textbook", "lesson", "lessons", "source", "difficulty", "limit"]);
+  pickFields(input, ["q", "version", "topic", "from", "to", "textbook", "lesson", "lessons", "source", "difficulty", "limit"]);
   const filter = scope(input);
   if (input.lessons !== undefined) {
     if (input.lesson !== undefined || typeof input.lessons !== "string") fail(400, "Invalid lessons");
     filter.lesson = { $in: parseLessons(input.lessons.split(",")) };
+  }
+  if (input.from !== undefined || input.to !== undefined) {
+    const min = integer(input.from, "from"), max = integer(input.to, "to");
+    if (filter.lesson || max < min || max-min >= 50) fail(400, "Invalid range");
+    filter.lesson = { $gte: min, $lte: max };
+  }
+  if (input.version !== undefined) filter.version = integer(input.version, "version");
+  for (const k of ["q", "topic"]) {
+    if (input[k] === undefined) continue;
+    if (typeof input[k] !== "string" || !input[k].trim() || input[k].length > 100) fail(400, "Invalid " + k);
+    if (k === "topic") filter.topic = input[k].trim();
+    else {
+      const pattern = new RegExp(input.q.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i");
+      filter.$or = ["question.jp", "question.reading", "question.vi", "topic"].map(field => ({ [field]: pattern }));
+    }
   }
   if (input.difficulty !== undefined) filter.difficulty = choice(input.difficulty, difficulties, "difficulty");
   const source = questionSource(input.source ?? "all");
   return findQuestions(activeQuestions(filter, source), integer(input.limit ?? maxQuestions, "limit", maxQuestions));
 }
 
-export async function questionStats(input) {
+export async function getQuestionStats(input) {
   pickFields(input, ["textbook"]);
   const textbook = choice(input.textbook, textbooks, "textbook");
   const lessons = await KaiwaQuestion.aggregate([
-    { $match: { textbook, isActive: true } },
+    { $match: activeQuestions({ textbook }, "all") },
     { $group: {
       _id: "$lesson",
       total: { $sum: 1 },
-      textbookCount: { $sum: { $cond: [{ $eq: ["$source", "textbook"] }, 1, 0] } },
+      textbookCount: { $sum: { $cond: [{ $in: ["$source", ["textbook", "minna"]] }, 1, 0] } },
       customCount: { $sum: { $cond: [{ $eq: ["$source", "custom"] }, 1, 0] } },
     } },
     { $sort: { _id: 1 } },
@@ -110,21 +132,9 @@ export async function questionStats(input) {
 }
 
 export async function getQuestion(id) {
-  const question = await KaiwaQuestion.findOne({ _id: objectId(id), isActive: true }).select(questionFields).lean();
+  const question = await KaiwaQuestion.findOne(activeQuestions({ _id: objectId(id) }, "all")).select(questionFields).lean();
   if (!question) fail(404, "Question not found");
   return question;
-}
-
-export async function getQuestionStats(input) {
-  pickFields(input, ["textbook"]);
-  const textbook = choice(input.textbook, textbooks, "textbook");
-  const lessons = await KaiwaQuestion.aggregate([
-    { $match: { textbook, isActive: true } },
-    { $group: { _id: "$lesson", total: { $sum: 1 } } },
-    { $sort: { _id: 1 } },
-    { $project: { _id: 0, lesson: "$_id", total: 1 } },
-  ]);
-  return { textbook, lessons };
 }
 
 function keyHash(key) {
@@ -146,17 +156,29 @@ export async function createSession(input) {
   const allLessons = input.lessons === "all";
   const selectedLessons = allLessons ? [] : parseLessons(input.lessons);
   const source = questionSource(input.source === undefined ? "all" : input.source);
-  const limit = input.limit === "all" ? maxQuestions : integer(input.limit ?? maxQuestions, "limit", maxQuestions);
-  const filter = { textbook, lesson: { $in: lessons } };
-  const questions = input.shuffle
+  const limit = input.limit === "all" ? "all" : integer(input.limit ?? maxQuestions, "limit", maxQuestions);
+  const shuffle = input.shuffle ?? false;
+  const filter = activeQuestions({ textbook }, source);
+  if (!allLessons) filter.lesson = { $in: selectedLessons };
+  const lessons = allLessons
+    ? await KaiwaQuestion.distinct("lesson", filter)
+    : selectedLessons;
+  if (lessons.some(n => !Number.isSafeInteger(n) || n < 1)) fail(422, "Invalid lesson data");
+  if (allLessons) lessons.sort((a, b) => a - b);
+  const size = limit === "all" ? 1001 : limit;
+  const questions = shuffle
     ? await KaiwaQuestion.aggregate([
-      { $match: { ...filter, isActive: true, ...(source !== "all" && { source }) } },
-      { $sample: { size: limit } },
-      { $project: Object.fromEntries(questionFields.split(" ").map((field) => [field, 1])) },
+      { $match: filter }, { $sample: { size } }, { $project: questionProjection },
     ])
-    : await findQuestions(filter, source, limit);
+    : await findQuestions(filter, size);
   if (!questions.length) fail(404, "No active questions in the selected lessons");
-  const lessons = allLessons ? [...availableLessons].sort((a, b) => a - b) : selectedLessons;
+  if (questions.length > 1000 || BSON.calculateObjectSize({ questions }) > 3500000) {
+    fail(413, "Select fewer questions");
+  }
+  if (questions.some(q => typeof q.question?.jp !== "string" || !q.question.jp.trim() ||
+      !mongoose.isObjectIdOrHexString(q._id) || !Number.isSafeInteger(q.lesson) || q.lesson < 1)) {
+    fail(422, "Incomplete question in selection");
+  }
   return persistSession(textbook, lessons, questions, {
     source, limit, shuffle, lessonSelection: allLessons ? "all" : "selected",
   });
@@ -171,15 +193,24 @@ async function persistSession(textbook, lessons, questions, config) {
   return { ...sessionData(session), accessToken };
 }
 
-async function findSession(id, authorization) {
+async function findSession(id, authorization, readOnly = false) {
   if (!/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id)) fail(400, "Invalid session ID");
   const token = /^Bearer ([0-9a-f]{64})$/i.exec(authorization ?? "")?.[1];
   if (!token) fail(401, "Session access token required");
 
   const cutoff = new Date(Date.now() - practiceSessionTtlSeconds * 1000);
-  const session = await KaiwaPracticeSession.findOne({
+  const lookup = {
     sessionId: id, accessKeyHash: keyHash(token), startedAt: { $gt: cutoff },
-  });
+  };
+  const session = await KaiwaPracticeSession.findOne(lookup);
+  if (!session && localRewrite) {
+    // An old browser bookmark may still point to a pre-switch snapshot.
+    // Never write to the original database or reissue old questions as a new retry.
+    const original = await mongoose.connection.db.collection(KaiwaPracticeSession.collection.name)
+      .findOne(lookup, { projection: readOnly ? { accessKeyHash: 0 } : { _id: 1 } });
+    if (original && !readOnly) fail(409, "Previous bank session is read-only locally");
+    if (original) return original;
+  }
   if (!session) fail(404, "Session not found");
   return session;
 }
@@ -197,7 +228,7 @@ export async function retrySession(id, authorization, input) {
 }
 
 export async function getSession(id, authorization) {
-  return sessionData(await findSession(id, authorization));
+  return sessionData(await findSession(id, authorization, true));
 }
 
 async function updateSession(id, authorization, apply) {
@@ -231,7 +262,7 @@ export function saveAnswer(id, authorization, input) {
       if (previous.selfAssessment === selfAssessment && previous.userAnswer === userAnswer) return false;
       fail(409, "An assessment already exists for this question");
     }
-    if (session.status !== "in_progress") fail(409, "Session is already completed");
+    if (session.status !== "in_progress") fail(409, "Session is closed");
     session.answers.push({ questionId, userAnswer, selfAssessment, answeredAt: new Date() });
     const answered = new Set(session.answers.map((answer) => String(answer.questionId)));
     const nextIndex = session.questionIds.findIndex((item) => !answered.has(String(item)));
@@ -244,9 +275,20 @@ export function completeSession(id, authorization, input) {
   pickFields(input ?? {}, []);
   return updateSession(id, authorization, (session) => {
     if (session.status === "completed") return false;
+    if (session.status === "cancelled") fail(409, "Session cancelled");
     if (session.currentIndex !== session.questionIds.length) fail(409, "Assess every question before completing");
     session.status = "completed";
     session.completedAt = new Date();
+    return true;
+  });
+}
+
+export function cancelSession(id, authorization, body) {
+  pickFields(body ?? {}, []);
+  return updateSession(id, authorization, session => {
+    if (session.status === "cancelled") return false;
+    if (session.status === "completed") fail(409, "Session completed");
+    session.status = "cancelled";
     return true;
   });
 }

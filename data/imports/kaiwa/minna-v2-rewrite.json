@@ -1,0 +1,4881 @@
+[
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 1,
+    "topic": "Giới thiệu nhóm",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "お名前は"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "はじめまして。お名前は？",
+      "reading": "はじめまして。おなまえは？",
+      "vi": "Chào bạn, bạn tên gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "レ・ミンです。",
+        "reading": "れ・みんです。",
+        "vi": "Tôi là Lê Minh."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "トムです。よろしくお願いします。",
+        "reading": "とむです。よろしくおねがいします。",
+        "vi": "Mình là Tom. Rất vui được làm quen."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 1,
+    "topic": "Nghề nghiệp",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何ですか"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "お仕事は何ですか？",
+      "reading": "おしごとはなんですか？",
+      "vi": "Bạn làm nghề gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "エンジニアです。",
+        "reading": "えんじにあです。",
+        "vi": "Tôi là kỹ sư."
+      },
+      {
+        "id": "b",
+        "answerType": "short",
+        "jp": "大学の教師です。",
+        "reading": "だいがくのきょうしです。",
+        "vi": "Tôi dạy ở trường đại học."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 1,
+    "topic": "Tuổi của con",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "おいくつ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "お子さんはおいくつですか？",
+      "reading": "おこさんはおいくつですか？",
+      "vi": "Con bạn bao nhiêu tuổi?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "二歳です。",
+        "reading": "にさいです。",
+        "vi": "Cháu hai tuổi."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "娘は六歳です。息子は四歳です。",
+        "reading": "むすめはろくさいです。むすこはよんさいです。",
+        "vi": "Con gái tôi sáu tuổi. Con trai tôi bốn tuổi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 1,
+    "topic": "Bạn cùng lớp",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "だれ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "クラスの先生はだれですか？",
+      "reading": "くらすのせんせいはだれですか？",
+      "vi": "Ai dạy lớp các bạn?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "山本先生です。",
+        "reading": "やまもとせんせいです。",
+        "vi": "Thầy Yamamoto."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "日本語の先生は林先生です。英語の先生はスミス先生です。",
+        "reading": "にほんごのせんせいははやしせんせいです。えいごのせんせいはすみすせんせいです。",
+        "vi": "Cô Hayashi dạy tiếng Nhật. Thầy Smith dạy tiếng Anh."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 1,
+    "topic": "Quê quán",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "から来ました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "アンさん、お国は？",
+      "reading": "あんさん、おくには？",
+      "vi": "Bạn An đến từ đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "ベトナムです。ハノイから来ました。",
+        "reading": "べとなむです。はのいからきました。",
+        "vi": "Tôi đến từ Hà Nội, Việt Nam."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "タイのバンコクから来ました。",
+        "reading": "たいのばんこくからきました。",
+        "vi": "Tôi đến từ Bangkok, Thái Lan."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 2,
+    "topic": "Quầy đồ thất lạc",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何の"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "このかぎは何のかぎですか？",
+      "reading": "このかぎはなんのかぎですか？",
+      "vi": "Chìa này mở cái gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "車のです。",
+        "reading": "くるまのです。",
+        "vi": "Chìa khóa ô tô."
+      },
+      {
+        "id": "b",
+        "answerType": "short",
+        "jp": "それはうちのかぎです。",
+        "reading": "それはうちのかぎです。",
+        "vi": "Đó là chìa khóa nhà tôi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 2,
+    "topic": "Danh thiếp",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "だれの"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "その名刺はだれのですか？",
+      "reading": "そのめいしはだれのですか？",
+      "vi": "Tấm danh thiếp đó của ai?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "わたしのです。どうぞ。",
+        "reading": "わたしのです。どうぞ。",
+        "vi": "Của tôi. Mời bạn nhận."
+      },
+      {
+        "id": "b",
+        "answerType": "short",
+        "jp": "会社の人のです。",
+        "reading": "かいしゃのひとのです。",
+        "vi": "Của một đồng nghiệp."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "その人のお名前は？",
+        "reading": "そのひとのおなまえは？",
+        "vi": "Người đó tên gì?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 2,
+    "topic": "Học ngoại ngữ",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何語"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "これは何語の辞書ですか？",
+      "reading": "これはなにごのじしょですか？",
+      "vi": "Đây là từ điển tiếng gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "中国語の辞書です。",
+        "reading": "ちゅうごくごのじしょです。",
+        "vi": "Từ điển tiếng Trung."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "それはフランス語のです。これは英語のです。",
+        "reading": "それはふらんすごのです。これはえいごのです。",
+        "vi": "Cuốn đó là từ điển tiếng Pháp. Cuốn này là từ điển tiếng Anh."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 2,
+    "topic": "Nhận hành lý",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "ですか、～ですか"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "田中さんの荷物は、この箱ですか、あのかばんですか？",
+      "reading": "たなかさんのにもつは、このはこですか、あのかばんですか？",
+      "vi": "Hành lý của anh Tanaka là hộp này hay túi đằng kia?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "あのかばんです。",
+        "reading": "あのかばんです。",
+        "vi": "Cái túi đằng kia."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "この箱です。かばんはわたしのです。",
+        "reading": "このはこです。かばんはわたしのです。",
+        "vi": "Hộp này. Cái túi là của tôi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 2,
+    "topic": "Quà gặp mặt",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "その"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "そのお土産は何ですか？",
+      "reading": "そのおみやげはなんですか？",
+      "vi": "Món quà bạn mang về là gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "京都のお菓子です。どうぞ。",
+        "reading": "きょうとのおかしです。どうぞ。",
+        "vi": "Bánh kẹo Kyoto đấy. Mời bạn."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "これは日本のお茶です。先生のお土産です。",
+        "reading": "これはにほんのおちゃです。せんせいのおみやげです。",
+        "vi": "Đây là trà Nhật. Quà của thầy đấy."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 3,
+    "topic": "Đón khách",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どちら"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "すみません、受付はどちらですか？",
+      "reading": "すみません、うけつけはどちらですか？",
+      "vi": "Xin hỏi quầy lễ tân ở đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "こちらです。どうぞ。",
+        "reading": "こちらです。どうぞ。",
+        "vi": "Ở đây ạ. Mời anh."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "受付は一階です。ここは二階です。",
+        "reading": "うけつけはいっかいです。ここはにかいです。",
+        "vi": "Lễ tân ở tầng một. Đây là tầng hai."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "エレベーターはどこですか？",
+        "reading": "えれべーたーはどこですか？",
+        "vi": "Thang máy ở đâu?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 3,
+    "topic": "Đặt mua",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "いくら"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "このネクタイはおいくらですか？",
+      "reading": "このねくたいはおいくらですか？",
+      "vi": "Chiếc cà vạt này giá bao nhiêu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "千五百円です。",
+        "reading": "せんごひゃくえんです。",
+        "vi": "Một nghìn năm trăm yên."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "そのネクタイは三千円です。こちらは二千円です。",
+        "reading": "そのねくたいはさんぜんえんです。こちらはにせんえんです。",
+        "vi": "Chiếc đó ba nghìn yên. Chiếc này hai nghìn yên."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "二千円のネクタイはどこのですか？",
+        "reading": "にせんえんのねくたいはどこのですか？",
+        "vi": "Chiếc hai nghìn yên là hàng nước nào?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 3,
+    "topic": "Nơi làm việc",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どこ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "会社はどこですか？",
+      "reading": "かいしゃはどこですか？",
+      "vi": "Công ty bạn ở đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "大阪です。",
+        "reading": "おおさかです。",
+        "vi": "Ở Osaka."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "東京です。事務所は新宿です。",
+        "reading": "とうきょうです。じむしょはしんじゅくです。",
+        "vi": "Ở Tokyo. Văn phòng ở Shinjuku."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 3,
+    "topic": "Chọn sản phẩm",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どこの"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "これはどこのカメラですか？",
+      "reading": "これはどこのかめらですか？",
+      "vi": "Máy ảnh này của nước nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "ドイツのです。",
+        "reading": "どいつのです。",
+        "vi": "Của Đức."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "日本のです。あのカメラはアメリカのです。",
+        "reading": "にほんのです。あのかめらはあめりかのです。",
+        "vi": "Đó là máy ảnh Nhật. Cái kia là của Mỹ."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 3,
+    "topic": "Tòa nhà",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "ここ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ここは何の部屋ですか？",
+      "reading": "ここはなんのへやですか？",
+      "vi": "Đây là phòng gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "会議室です。",
+        "reading": "かいぎしつです。",
+        "vi": "Phòng họp."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "ここは教室です。先生の部屋はあちらです。",
+        "reading": "ここはきょうしつです。せんせいのへやはあちらです。",
+        "vi": "Đây là phòng học. Phòng giáo viên ở đằng kia."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 4,
+    "topic": "Ca làm",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "から～まで"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "土曜日は何時から何時まで働きますか？",
+      "reading": "どようびはなんじからなんじまではたらきますか？",
+      "vi": "Thứ bảy bạn làm từ mấy giờ đến mấy giờ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "朝九時から昼までです。",
+        "reading": "あさくじからひるまでです。",
+        "vi": "Từ chín giờ sáng đến trưa."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "土曜日は働きません。日曜日に働きます。",
+        "reading": "どようびははたらきません。にちようびにはたらきます。",
+        "vi": "Tôi không làm thứ bảy. Tôi làm chủ nhật."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "日曜日は何時に終わりますか？",
+        "reading": "にちようびはなんじにおわりますか？",
+        "vi": "Chủ nhật bạn làm đến mấy giờ?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 4,
+    "topic": "Giờ ngủ",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "ました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ゆうべは何時に寝ましたか？",
+      "reading": "ゆうべはなんじにねましたか？",
+      "vi": "Đêm qua bạn đi ngủ lúc mấy giờ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "十時ごろです。",
+        "reading": "じゅうじごろです。",
+        "vi": "Khoảng mười giờ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "一時に寝ました。十二時まで勉強しました。",
+        "reading": "いちじにねました。じゅうにじまでべんきょうしました。",
+        "vi": "Tôi ngủ lúc một giờ. Tôi học đến mười hai giờ."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 4,
+    "topic": "Liên hệ",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何番"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "図書館の電話番号は何番ですか？",
+      "reading": "としょかんのでんわばんごうはなんばんですか？",
+      "vi": "Số điện thoại thư viện là bao nhiêu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "三一二の四五六七です。",
+        "reading": "さんいちにのよんごろくななです。",
+        "vi": "Số 312-4567."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "すみません。これは学校の番号です。図書館は四〇五の八六二一です。",
+        "reading": "すみません。これはがっこうのばんごうです。としょかんはよんぜろごのはちろくにいちです。",
+        "vi": "Xin lỗi, đây là số của trường. Số thư viện là 405-8621."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 4,
+    "topic": "Lịch nghỉ",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何曜日"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "美術館の休みは何曜日ですか？",
+      "reading": "びじゅつかんのやすみはなんようびですか？",
+      "vi": "Bảo tàng mỹ thuật nghỉ thứ mấy?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "月曜日です。",
+        "reading": "げつようびです。",
+        "vi": "Thứ hai."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "火曜日と水曜日です。",
+        "reading": "かようびとすいようびです。",
+        "vi": "Bảo tàng nghỉ thứ ba và thứ tư."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 4,
+    "topic": "Học buổi tối",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "に"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "夜は何時から勉強しますか？",
+      "reading": "よるはなんじからべんきょうしますか？",
+      "vi": "Buổi tối bạn bắt đầu học lúc mấy giờ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "七時半からです。",
+        "reading": "しちじはんからです。",
+        "vi": "Từ bảy giờ rưỡi."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "夜は勉強しません。朝、勉強します。",
+        "reading": "よるはべんきょうしません。あさ、べんきょうします。",
+        "vi": "Tôi không học tối. Tôi học buổi sáng."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "朝は何時に勉強しますか？",
+        "reading": "あさはなんじにべんきょうしますか？",
+        "vi": "Buổi sáng bạn học đến mấy giờ?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 5,
+    "topic": "Kỳ nghỉ",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "へ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "来月の休みにどこへ行きますか？",
+      "reading": "らいげつのやすみにどこへいきますか？",
+      "vi": "Kỳ nghỉ tháng sau bạn đi đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "北海道へ行きます。",
+        "reading": "ほっかいどうへいきます。",
+        "vi": "Tôi đi Hokkaido."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "どこへも行きません。月曜日まで休みです。",
+        "reading": "どこへもいきません。げつようびまでやすみです。",
+        "vi": "Tôi không đi đâu cả. Tôi được nghỉ đến thứ hai."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "だれと行きますか？",
+        "reading": "だれといきますか？",
+        "vi": "Bạn đi với ai?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 5,
+    "topic": "Về muộn",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "で"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ゆうべ、何でうちへ帰りましたか？",
+      "reading": "ゆうべ、なにでうちへかえりましたか？",
+      "vi": "Tối qua bạn về nhà bằng gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "タクシーで帰りました。",
+        "reading": "たくしーでかえりました。",
+        "vi": "Tôi về bằng taxi."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "駅まで電車で行きました。駅から歩いて帰りました。",
+        "reading": "えきまででんしゃでいきました。えきからあるいてかえりました。",
+        "vi": "Tôi đi tàu đến ga rồi đi bộ từ ga về nhà."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 5,
+    "topic": "Đón người thân",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "いつ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ご家族はいつ日本へ来ますか？",
+      "reading": "ごかぞくはいつにほんへきますか？",
+      "vi": "Khi nào gia đình bạn đến Nhật?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "来週の金曜日です。",
+        "reading": "らいしゅうのきんようびです。",
+        "vi": "Thứ sáu tuần sau."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "母は五月三日に来ます。父は六月に来ます。",
+        "reading": "はははごがつみっかにきます。ちちはろくがつにきます。",
+        "vi": "Mẹ tôi đến ngày ba tháng năm. Bố tôi đến vào tháng sáu."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "お母さんは何時に空港へ来ますか？",
+        "reading": "おかあさんはなんじにくうこうへきますか？",
+        "vi": "Mẹ bạn đến sân bay lúc mấy giờ?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 5,
+    "topic": "Bạn đồng hành",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "と"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "先週、だれと美術館へ行きましたか？",
+      "reading": "せんしゅう、だれとびじゅつかんへいきましたか？",
+      "vi": "Tuần trước bạn đi bảo tàng mỹ thuật cùng ai?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "一人で行きました。",
+        "reading": "ひとりでいきました。",
+        "vi": "Tôi đi một mình."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "学校の先生とクラスのみんなで行きました。",
+        "reading": "がっこうのせんせいとくらすのみんなでいきました。",
+        "vi": "Tôi đi cùng thầy và cả lớp."
+      },
+      {
+        "id": "c",
+        "answerType": "short",
+        "jp": "家族と行きました。",
+        "reading": "かぞくといきました。",
+        "vi": "Tôi đi với gia đình."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 5,
+    "topic": "Chọn tàu",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "まで"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "すみません、この電車はどこまで行きますか？",
+      "reading": "すみません、このでんしゃはどこまでいきますか？",
+      "vi": "Xin hỏi tàu này đi đến đâu là hết tuyến?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "横浜までです。",
+        "reading": "よこはままでです。",
+        "vi": "Đến Yokohama."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "東京までです。大阪へは行きません。",
+        "reading": "とうきょうまでです。おおさかへはいきません。",
+        "vi": "Đến Tokyo. Tàu này không đi Osaka."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 6,
+    "topic": "Hẹn bạn",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "ましょう"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "土曜日、みんなで何をしますか？",
+      "reading": "どようび、みんなでなにをしますか？",
+      "vi": "Thứ bảy chúng ta làm gì cùng nhau?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "サッカーをしましょう。",
+        "reading": "さっかーをしましょう。",
+        "vi": "Cùng chơi bóng đá nhé."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "駅で会いましょう。それから、映画を見ましょう。",
+        "reading": "えきであいましょう。それから、えいがをみましょう。",
+        "vi": "Gặp nhau ở ga nhé. Sau đó mình xem phim."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "公園で昼ご飯を食べましょう。",
+        "reading": "こうえんでひるごはんをたべましょう。",
+        "vi": "Cùng ăn trưa ở công viên nhé."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "何時に会いますか？",
+        "reading": "なんじにあいますか？",
+        "vi": "Mình gặp lúc mấy giờ?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 6,
+    "topic": "Giờ ăn",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "と"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "昼ご飯はいつもだれと食べますか？",
+      "reading": "ひるごはんはいつもだれとたべますか？",
+      "vi": "Bạn thường ăn trưa với ai?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "一人で食べます。",
+        "reading": "ひとりでたべます。",
+        "vi": "Tôi ăn một mình."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "会社の人と食べます。時々、お客さんとも食べます。",
+        "reading": "かいしゃのひととたべます。ときどき、おきゃくさんともたべます。",
+        "vi": "Tôi ăn với đồng nghiệp. Thỉnh thoảng tôi cũng ăn cùng khách."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 6,
+    "topic": "Đi chợ",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "で"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "パンはいつもどこで買いますか？",
+      "reading": "ぱんはいつもどこでかいますか？",
+      "vi": "Bạn thường mua bánh mì ở đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "駅の店で買います。",
+        "reading": "えきのみせでかいます。",
+        "vi": "Tôi mua ở cửa hàng trong ga."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "スーパーで買います。牛乳もそこで買います。",
+        "reading": "すーぱーでかいます。ぎゅうにゅうもそこでかいます。",
+        "vi": "Tôi mua ở siêu thị. Tôi cũng mua sữa ở đó."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "ほかに何を買いますか？",
+        "reading": "ほかになにをかいますか？",
+        "vi": "Bạn còn mua gì nữa?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 6,
+    "topic": "Giải trí",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何も～ませんでした"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "きのうの夜、何を見ましたか？",
+      "reading": "きのうのよる、なにをみましたか？",
+      "vi": "Tối qua bạn xem gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "テレビで野球を見ました。",
+        "reading": "てれびでやきゅうをみました。",
+        "vi": "Tôi xem bóng chày trên tivi."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "何も見ませんでした。音楽を聞きました。",
+        "reading": "なにもみませんでした。おんがくをききました。",
+        "vi": "Tôi không xem gì. Tôi nghe nhạc."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 6,
+    "topic": "Bữa sáng",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "を"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "朝はいつも何を飲みますか？",
+      "reading": "あさはいつもなにをのみますか？",
+      "vi": "Buổi sáng bạn thường uống gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "水を飲みます。",
+        "reading": "みずをのみます。",
+        "vi": "Tôi uống nước lọc."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "朝は紅茶を飲みます。コーヒーは昼に飲みます。",
+        "reading": "あさはこうちゃをのみます。こーひーはひるにのみます。",
+        "vi": "Buổi sáng tôi uống trà đen. Đến trưa tôi mới uống cà phê."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 7,
+    "topic": "Quà sinh nhật",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "あげました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "友達の誕生日に何をあげましたか？",
+      "reading": "ともだちのたんじょうびになにをあげましたか？",
+      "vi": "Bạn đã tặng bạn mình gì vào sinh nhật?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "花をあげました。",
+        "reading": "はなをあげました。",
+        "vi": "Tôi tặng hoa."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "日本語の本とノートをあげました。",
+        "reading": "にほんごのほんとのーとをあげました。",
+        "vi": "Tôi tặng sách tiếng Nhật và vở."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "友達は何歳ですか？",
+        "reading": "ともだちはなんさいですか？",
+        "vi": "Người bạn ấy mấy tuổi?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 7,
+    "topic": "Liên lạc",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "で"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "国の家族に何で写真を送りますか？",
+      "reading": "くにのかぞくになにでしゃしんをおくりますか？",
+      "vi": "Bạn gửi ảnh cho gia đình ở quê bằng cách nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "メールで送ります。",
+        "reading": "めーるでおくります。",
+        "vi": "Tôi gửi qua email."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "手紙といっしょに郵便で送ります。",
+        "reading": "てがみといっしょにゆうびんでおくります。",
+        "vi": "Tôi gửi qua bưu điện cùng với thư."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 7,
+    "topic": "Học cách nói",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "何ですか"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "あなたの国のことばで「ありがとう」は何ですか？",
+      "reading": "あなたのくにのことばでありがとうはなんですか？",
+      "vi": "Trong tiếng nước bạn, cảm ơn nói thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "「カムオン」です。",
+        "reading": "かむおんです。",
+        "vi": "Là “cảm ơn”."
+      },
+      {
+        "id": "b",
+        "answerType": "short",
+        "jp": "英語で「サンキュー」です。",
+        "reading": "えいごでさんきゅーです。",
+        "vi": "Trong tiếng Anh là “thank you”."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 7,
+    "topic": "Mượn đồ",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "借りました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "旅行のかばんをだれに借りましたか？",
+      "reading": "りょこうのかばんをだれにかりましたか？",
+      "vi": "Bạn đã mượn túi đi du lịch của ai?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "姉に借りました。",
+        "reading": "あねにかりました。",
+        "vi": "Tôi mượn chị gái."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "借りませんでした。デパートで買いました。",
+        "reading": "かりませんでした。でぱーとでかいました。",
+        "vi": "Tôi không mượn. Tôi mua ở trung tâm thương mại."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "デパートはどこですか？",
+        "reading": "でぱーとはどこですか？",
+        "vi": "Trung tâm thương mại ở đâu vậy?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 7,
+    "topic": "Chia sẻ kỹ năng",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "教えます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "弟さんに何を教えますか？",
+      "reading": "おとうとさんになにをおしえますか？",
+      "vi": "Bạn dạy em trai điều gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "英語を教えます。",
+        "reading": "えいごをおしえます。",
+        "vi": "Tôi dạy tiếng Anh."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "日曜日にテニスを教えます。",
+        "reading": "にちようびにてにすをおしえます。",
+        "vi": "Tôi dạy em chơi quần vợt vào chủ nhật."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 8,
+    "topic": "Khu phố",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どんな"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "うちの近くはどんな所ですか？",
+      "reading": "うちのちかくはどんなところですか？",
+      "vi": "Khu gần nhà bạn là nơi thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "静かな所です。",
+        "reading": "しずかなところです。",
+        "vi": "Một nơi yên tĩnh."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "にぎやかです。とても便利です。",
+        "reading": "にぎやかです。とてもべんりです。",
+        "vi": "Nhộn nhịp và rất tiện."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "駅は近いですか、遠いですか？",
+        "reading": "えきはちかいですか、とおいですか？",
+        "vi": "Ga gần hay xa?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 8,
+    "topic": "Lớp học",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どう"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "日本語の授業はどうですか？",
+      "reading": "にほんごのじゅぎょうはどうですか？",
+      "vi": "Giờ học tiếng Nhật thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "とてもおもしろいです。",
+        "reading": "とてもおもしろいです。",
+        "vi": "Rất thú vị."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "漢字は難しいです。でも、会話は楽しいです。",
+        "reading": "かんじはむずかしいです。でも、かいわはたのしいです。",
+        "vi": "Chữ Hán khó. Nhưng giờ hội thoại rất vui."
+      },
+      {
+        "id": "c",
+        "answerType": "extended",
+        "jp": "先生は親切です。でも、宿題は多いです。",
+        "reading": "せんせいはしんせつです。でも、しゅくだいはおおいです。",
+        "vi": "Thầy rất nhiệt tình. Nhưng bài tập về nhà thì nhiều."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 8,
+    "topic": "Mua áo",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "い形容詞"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "どんなシャツを買いますか？",
+      "reading": "どんなしゃつをかいますか？",
+      "vi": "Bạn định mua áo sơ mi thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "白いシャツです。",
+        "reading": "しろいしゃつです。",
+        "vi": "Áo sơ mi trắng."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "安いシャツを買います。色は青です。",
+        "reading": "やすいしゃつをかいます。いろはあおです。",
+        "vi": "Tôi sẽ mua áo giá rẻ. Tôi chọn màu xanh dương."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 8,
+    "topic": "Ẩm thực",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "あまり～ない"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "お国の料理はどうですか？",
+      "reading": "おくにのりょうりはどうですか？",
+      "vi": "Món ăn nước bạn thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "とても辛いです。",
+        "reading": "とてもからいです。",
+        "vi": "Rất cay."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "あまり辛くないです。魚料理はおいしいです。",
+        "reading": "あまりからくないです。さかなりょうりはおいしいです。",
+        "vi": "Không cay lắm. Cá rất ngon."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どんな魚をよく食べますか？",
+        "reading": "どんなさかなをよくたべますか？",
+        "vi": "Bạn hay ăn loại cá nào?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 8,
+    "topic": "Nhận người quen",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どの"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "この写真、妹さんはどの人ですか？",
+      "reading": "このしゃしん、いもうとさんはどのひとですか？",
+      "vi": "Trong ảnh, em gái bạn là người nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "あの小さい子です。",
+        "reading": "あのちいさいこです。",
+        "vi": "Là em bé nhỏ kia."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "赤い服の人です。隣は母です。",
+        "reading": "あかいふくのひとです。となりはははです。",
+        "vi": "Người mặc đồ đỏ. Bên cạnh là mẹ tôi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 9,
+    "topic": "Chọn phim",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "が好きです"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "友達とどんな映画をよく見ますか？",
+      "reading": "ともだちとどんなえいがをよくみますか？",
+      "vi": "Bạn hay xem loại phim gì với bạn bè?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "スポーツの映画です。",
+        "reading": "すぽーつのえいがです。",
+        "vi": "Phim về thể thao."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "おもしろい映画が好きですから、よくコメディーを見ます。",
+        "reading": "おもしろいえいががすきですから、よくこめでぃーをみます。",
+        "vi": "Tôi thích phim vui nên hay xem hài."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこで見ますか？",
+        "reading": "どこでみますか？",
+        "vi": "Bạn xem ở đâu?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 9,
+    "topic": "Vắng mặt",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "どうして"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "どうしてきのうのコンサートに行きませんでしたか？",
+      "reading": "どうしてきのうのこんさーとにいきませんでしたか？",
+      "vi": "Sao hôm qua bạn không đi xem hòa nhạc?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "仕事がありましたから。",
+        "reading": "しごとがありましたから。",
+        "vi": "Vì tôi có việc."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "チケットがありませんでした。うちで音楽を聞きました。",
+        "reading": "ちけっとがありませんでした。うちでおんがくをききました。",
+        "vi": "Tôi không có vé. Tôi nghe nhạc ở nhà."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 9,
+    "topic": "Năng khiếu",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "が上手です"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ご家族は何が上手ですか？",
+      "reading": "ごかぞくはなにがじょうずですか？",
+      "vi": "Người nhà bạn giỏi việc gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "父は歌が上手です。",
+        "reading": "ちちはうたがじょうずです。",
+        "vi": "Bố tôi hát hay."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "姉は料理が上手です。特にカレーがおいしいです。",
+        "reading": "あねはりょうりがじょうずです。とくにかれーがおいしいです。",
+        "vi": "Chị tôi nấu ăn giỏi. Món cà ri đặc biệt ngon."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "お父さんはどんな歌が好きですか？",
+        "reading": "おとうさんはどんなうたがすきですか？",
+        "vi": "Bố bạn thích loại bài hát nào?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 9,
+    "topic": "Sắp xếp lịch",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "時間があります"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今週はいつ時間がありますか？",
+      "reading": "こんしゅうはいつじかんがありますか？",
+      "vi": "Tuần này lúc nào bạn rảnh?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "水曜日の午後です。",
+        "reading": "すいようびのごごです。",
+        "vi": "Chiều thứ tư."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "今週は忙しいですから、日曜日の朝がいいです。",
+        "reading": "こんしゅうはいそがしいですから、にちようびのあさがいいです。",
+        "vi": "Tuần này tôi bận nên sáng chủ nhật là tiện nhất."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 9,
+    "topic": "Học tiếng",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "から"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "どうして日本語を勉強しますか？",
+      "reading": "どうしてにほんごをべんきょうしますか？",
+      "vi": "Vì sao bạn học tiếng Nhật?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "日本の歌が好きですから。",
+        "reading": "にほんのうたがすきですから。",
+        "vi": "Vì tôi thích nhạc Nhật."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "仕事で日本語を使いますから。",
+        "reading": "しごとでにほんごをつかいますから。",
+        "vi": "Vì tôi dùng tiếng Nhật trong công việc."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "来年、日本へ行きますから。",
+        "reading": "らいねん、にほんへいきますから。",
+        "vi": "Vì năm sau tôi sẽ đi Nhật."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 10,
+    "topic": "Gặp nhau",
+    "order": 1,
+    "difficulty": "easy",
+    "grammarTags": [
+      "います"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "駅のどこにいますか？",
+      "reading": "えきのどこにいますか？",
+      "vi": "Bạn đang ở chỗ nào trong ga?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "切符売り場の前です。",
+        "reading": "きっぷうりばのまえです。",
+        "vi": "Trước quầy vé."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "東口の近くにいます。隣に花屋があります。",
+        "reading": "ひがしぐちのちかくにいます。となりにはなやがあります。",
+        "vi": "Tôi ở gần cửa đông. Bên cạnh có tiệm hoa."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "近くに何がありますか？",
+        "reading": "ちかくになにがありますか？",
+        "vi": "Gần đó có gì?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 10,
+    "topic": "Chỗ ở",
+    "order": 2,
+    "difficulty": "easy",
+    "grammarTags": [
+      "があります"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "部屋にはどんな家具がありますか？",
+      "reading": "へやにはどんなかぐがありますか？",
+      "vi": "Phòng bạn có những đồ nội thất gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "ベッドと机があります。",
+        "reading": "べっどとつくえがあります。",
+        "vi": "Có giường và bàn."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "小さいテーブルや本棚があります。いすはありません。",
+        "reading": "ちいさいてーぶるやほんだながあります。いすはありません。",
+        "vi": "Có bàn nhỏ, giá sách và vài thứ khác. Không có ghế."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 10,
+    "topic": "Công viên",
+    "order": 3,
+    "difficulty": "easy",
+    "grammarTags": [
+      "います"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "公園にはどんな動物がいますか？",
+      "reading": "こうえんにはどんなどうぶつがいますか？",
+      "vi": "Công viên có những con vật nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "池に魚がいます。",
+        "reading": "いけにさかながいます。",
+        "vi": "Trong hồ có cá."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "木の上に鳥がいます。木の下には猫もいます。",
+        "reading": "きのうえにとりがいます。きのしたにはねこもいます。",
+        "vi": "Trên cây có chim. Dưới gốc cây còn có mèo."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 10,
+    "topic": "Tìm đồ",
+    "order": 4,
+    "difficulty": "easy",
+    "grammarTags": [
+      "にあります"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "リモコンはどこにありますか？",
+      "reading": "りもこんはどこにありますか？",
+      "vi": "Điều khiển ở đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "テレビの横です。",
+        "reading": "てれびのよこです。",
+        "vi": "Bên cạnh tivi."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "ソファーと壁の間にありますよ。",
+        "reading": "そふぁーとかべのあいだにありますよ。",
+        "vi": "Nó ở giữa ghế sofa và tường đấy."
+      },
+      {
+        "id": "c",
+        "answerType": "extended",
+        "jp": "ごめんなさい。わたしのかばんの中です。",
+        "reading": "ごめんなさい。わたしのかばんのなかです。",
+        "vi": "Xin lỗi, nó ở trong túi của tôi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 10,
+    "topic": "Khu dân cư",
+    "order": 5,
+    "difficulty": "easy",
+    "grammarTags": [
+      "や"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "学校と駅の間に何がありますか？",
+      "reading": "がっこうとえきのあいだになにがありますか？",
+      "vi": "Giữa trường và ga có gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "大きい公園があります。",
+        "reading": "おおきいこうえんがあります。",
+        "vi": "Có công viên lớn."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "パン屋や喫茶店があります。",
+        "reading": "ぱんややきっさてんがあります。",
+        "vi": "Có tiệm bánh mì, quán cà phê và vài cửa hàng khác."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "喫茶店はどんな店ですか？",
+        "reading": "きっさてんはどんなみせですか？",
+        "vi": "Quán cà phê đó thế nào?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 11,
+    "topic": "Gọi món",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "助数詞"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "サンドイッチはいくつですか？",
+      "reading": "さんどいっちはいくつですか？",
+      "vi": "Bạn lấy mấy phần bánh mì kẹp?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "一つお願いします。",
+        "reading": "ひとつおねがいします。",
+        "vi": "Cho tôi một phần."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "三つください。ジュースも二つお願いします。",
+        "reading": "みっつください。じゅーすもふたつおねがいします。",
+        "vi": "Cho tôi ba phần và hai ly nước ép."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "何のジュースがいいですか？",
+        "reading": "なんのじゅーすがいいですか？",
+        "vi": "Nước ép loại gì vậy?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 11,
+    "topic": "Tự học",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "だけ"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "毎日どのくらい漢字を勉強しますか？",
+      "reading": "まいにちどのくらいかんじをべんきょうしますか？",
+      "vi": "Mỗi ngày bạn học chữ Hán bao lâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "十五分ぐらいです。",
+        "reading": "じゅうごふんぐらいです。",
+        "vi": "Khoảng mười lăm phút."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "平日は十分だけです。日曜日は一時間勉強します。",
+        "reading": "へいじつはじゅっぷんだけです。にちようびはいちじかんべんきょうします。",
+        "vi": "Ngày thường tôi chỉ học mười phút. Chủ nhật tôi học một giờ."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 11,
+    "topic": "Gửi hàng",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "かかります"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "国まで船便で何日ぐらいかかりますか？",
+      "reading": "くにまでふなびんでなんにちぐらいかかりますか？",
+      "vi": "Gửi về nước bạn bằng đường biển mất khoảng bao nhiêu ngày?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "十日ぐらいです。",
+        "reading": "とおかぐらいです。",
+        "vi": "Khoảng mười ngày."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "一か月ぐらいかかります。航空便は三日です。",
+        "reading": "いっかげつぐらいかかります。こうくうびんはみっかです。",
+        "vi": "Khoảng một tháng. Đường hàng không thì ba ngày."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 11,
+    "topic": "Gia đình",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "何人"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "きょうだいは何人いますか？",
+      "reading": "きょうだいはなんにんいますか？",
+      "vi": "Bạn có bao nhiêu anh chị em?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "兄が一人います。",
+        "reading": "あにがひとりいます。",
+        "vi": "Tôi có một anh trai."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "姉が二人と弟が一人います。",
+        "reading": "あねがふたりとおとうとがひとりいます。",
+        "vi": "Tôi có hai chị gái và một em trai."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "弟さんは何歳ですか？",
+        "reading": "おとうとさんはなんさいですか？",
+        "vi": "Em trai bạn mấy tuổi?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 11,
+    "topic": "Ăn ngoài",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "に～回"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "一か月に何回ぐらいレストランで食事をしますか？",
+      "reading": "いっかげつになんかいぐらいれすとらんでしょくじをしますか？",
+      "vi": "Mỗi tháng bạn ăn ở nhà hàng khoảng mấy lần?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "一回ぐらいです。",
+        "reading": "いっかいぐらいです。",
+        "vi": "Khoảng một lần."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "毎週土曜日に行きますから、四回ぐらいです。",
+        "reading": "まいしゅうどようびにいきますから、よんかいぐらいです。",
+        "vi": "Tôi đi mỗi thứ bảy nên khoảng bốn lần."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 12,
+    "topic": "Thời tiết",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "でした"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "旅行中の天気はどうでしたか？",
+      "reading": "りょこうちゅうのてんきはどうでしたか？",
+      "vi": "Thời tiết trong chuyến đi thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "毎日晴れでした。",
+        "reading": "まいにちはれでした。",
+        "vi": "Ngày nào cũng nắng."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "最初の日は雨でした。でも、次の日は涼しかったです。",
+        "reading": "さいしょのひはあめでした。でも、つぎのひはすずしかったです。",
+        "vi": "Ngày đầu có mưa. Nhưng hôm sau trời mát."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "雨の日は何をしましたか？",
+        "reading": "あめのひはなにをしましたか？",
+        "vi": "Ngày mưa bạn đã làm gì?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 12,
+    "topic": "Chọn nơi ở",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "どちら"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "町と田舎と、どちらが静かでしたか？",
+      "reading": "まちといなかと、どちらがしずかでしたか？",
+      "vi": "Thành phố và vùng quê, nơi nào yên tĩnh hơn?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "田舎のほうが静かでした。",
+        "reading": "いなかのほうがしずかでした。",
+        "vi": "Vùng quê yên tĩnh hơn."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "町のほうです。田舎はお祭りでにぎやかでした。",
+        "reading": "まちのほうです。いなかはおまつりでにぎやかでした。",
+        "vi": "Thành phố yên tĩnh hơn. Ở quê có lễ hội nên nhộn nhịp."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 12,
+    "topic": "Thể thao",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "一番"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "クラスでだれが一番足が速いですか？",
+      "reading": "くらすでだれがいちばんあしがはやいですか？",
+      "vi": "Ai chạy nhanh nhất lớp?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "リサさんです。",
+        "reading": "りささんです。",
+        "vi": "Bạn Lisa."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "ケンさんです。去年はミンさんが一番でした。",
+        "reading": "けんさんです。きょねんはみんさんがいちばんでした。",
+        "vi": "Bạn Ken. Năm ngoái Minh đứng đầu."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 12,
+    "topic": "Đi chợ",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ほうが"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "スーパーと市場と、どちらが安いですか？",
+      "reading": "すーぱーといちばと、どちらがやすいですか？",
+      "vi": "Siêu thị và chợ, chỗ nào rẻ hơn?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "市場のほうが安いです。",
+        "reading": "いちばのほうがやすいです。",
+        "vi": "Chợ rẻ hơn."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "肉はスーパーのほうが安いです。野菜は同じです。",
+        "reading": "にくはすーぱーのほうがやすいです。やさいはおなじです。",
+        "vi": "Thịt ở siêu thị rẻ hơn. Rau thì giá như nhau."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "どちらも同じぐらいです。",
+        "reading": "どちらもおなじぐらいです。",
+        "vi": "Hai nơi giá cũng ngang nhau."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "いつもどちらで買い物しますか？",
+        "reading": "いつもどちらでかいものしますか？",
+        "vi": "Bạn thường mua sắm ở đâu trong hai chỗ đó?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 12,
+    "topic": "Hành trình",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "一番"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今までの旅行でどこが一番よかったですか？",
+      "reading": "いままでのりょこうでどこがいちばんよかったですか？",
+      "vi": "Trong các chuyến đi đến nay, nơi nào bạn thích nhất?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "沖縄です。海がきれいでした。",
+        "reading": "おきなわです。うみがきれいでした。",
+        "vi": "Okinawa. Biển rất đẹp."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "京都が一番よかったです。古いお寺がたくさんありました。",
+        "reading": "きょうとがいちばんよかったです。ふるいおてらがたくさんありました。",
+        "vi": "Tôi thích Kyoto nhất. Có rất nhiều chùa cổ."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 13,
+    "topic": "Cuối tuần",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今度の休みは何をしたいですか？",
+      "reading": "こんどのやすみはなにをしたいですか？",
+      "vi": "Kỳ nghỉ tới bạn muốn làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "うちでゆっくり休みたいです。",
+        "reading": "うちでゆっくりやすみたいです。",
+        "vi": "Tôi muốn nghỉ ngơi thư thả ở nhà."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "友達と海へ泳ぎに行きたいです。",
+        "reading": "ともだちとうみへおよぎにいきたいです。",
+        "vi": "Tôi muốn đi biển bơi cùng bạn."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこの海へ行きたいですか？",
+        "reading": "どこのうみへいきたいですか？",
+        "vi": "Bạn muốn đi biển ở đâu?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 13,
+    "topic": "Dọn nhà",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ほしい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "新しい部屋に何がほしいですか？",
+      "reading": "あたらしいへやになにがほしいですか？",
+      "vi": "Bạn muốn có gì trong phòng mới?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "大きい鏡がほしいです。",
+        "reading": "おおきいかがみがほしいです。",
+        "vi": "Tôi muốn có gương lớn."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "机がほしいです。今は食堂で勉強します。",
+        "reading": "つくえがほしいです。いまはしょくどうでべんきょうします。",
+        "vi": "Tôi muốn có bàn học. Hiện tôi học ở phòng ăn."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 13,
+    "topic": "Lên phố",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "に行きます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "町へ何をしに行きますか？",
+      "reading": "まちへなにをしにいきますか？",
+      "vi": "Bạn lên phố làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "映画を見に行きます。",
+        "reading": "えいがをみにいきます。",
+        "vi": "Tôi đi xem phim."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "母の誕生日のプレゼントを探しに行きます。",
+        "reading": "ははのたんじょうびのぷれぜんとをさがしにいきます。",
+        "vi": "Tôi đi tìm quà sinh nhật cho mẹ."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "何をあげたいですか？",
+        "reading": "なにをあげたいですか？",
+        "vi": "Bạn muốn tặng gì?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 13,
+    "topic": "Chọn lớp",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "これから何を習いたいですか？",
+      "reading": "これからなにをならいたいですか？",
+      "vi": "Sắp tới bạn muốn học gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "ピアノを習いたいです。",
+        "reading": "ぴあのをならいたいです。",
+        "vi": "Tôi muốn học đàn piano."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "日本料理を習いたいです。特にすしが好きです。",
+        "reading": "にほんりょうりをならいたいです。とくにすしがすきです。",
+        "vi": "Tôi muốn học nấu món Nhật. Tôi đặc biệt thích sushi."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "車の運転を習いたいです。",
+        "reading": "くるまのうんてんをならいたいです。",
+        "vi": "Tôi muốn học lái xe."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 13,
+    "topic": "Nghỉ trưa",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "のどが渇きましたね。何が飲みたいですか？",
+      "reading": "のどがかわきましたね。なにがのみたいですか？",
+      "vi": "Khát nước rồi nhỉ. Bạn muốn uống gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "冷たいお茶がいいです。",
+        "reading": "つめたいおちゃがいいです。",
+        "vi": "Tôi muốn trà lạnh."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "水を飲みたいです。甘い飲み物はちょっと。",
+        "reading": "みずをのみたいです。あまいのみものはちょっと。",
+        "vi": "Tôi muốn uống nước lọc. Đồ uống ngọt thì xin thôi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 14,
+    "topic": "Sắp xếp phòng",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ましょうか"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "このいすはどこに置きましょうか？",
+      "reading": "このいすはどこにおきましょうか？",
+      "vi": "Tôi đặt ghế này ở đâu nhé?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "窓のそばにお願いします。",
+        "reading": "まどのそばにおねがいします。",
+        "vi": "Nhờ bạn để gần cửa sổ."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "隣の部屋に持って行ってください。",
+        "reading": "となりのへやにもっていってください。",
+        "vi": "Hãy mang sang phòng bên cạnh."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "机はどこに置きますか？",
+        "reading": "つくえはどこにおきますか？",
+        "vi": "Còn bàn thì đặt ở đâu?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 14,
+    "topic": "Gặp ở ga",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ています"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今、駅の前で何をしていますか？",
+      "reading": "いま、えきのまえでなにをしていますか？",
+      "vi": "Bạn đang làm gì trước ga vậy?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "バスを待っています。",
+        "reading": "ばすをまっています。",
+        "vi": "Tôi đang đợi xe buýt."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "友達と地図を見ています。ホテルはどこですか？",
+        "reading": "ともだちとちずをみています。ほてるはどこですか？",
+        "vi": "Tôi đang xem bản đồ cùng bạn. Khách sạn ở đâu vậy?"
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 14,
+    "topic": "Gọi lại",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てください"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "では、何時にもう一度電話をかけましょうか？",
+      "reading": "では、なんじにもういちどでんわをかけましょうか？",
+      "vi": "Vậy tôi nên gọi lại lúc mấy giờ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "三時にお願いします。",
+        "reading": "さんじにおねがいします。",
+        "vi": "Xin gọi lúc ba giờ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "ちょっと待ってください。今、会議が終わりましたよ。",
+        "reading": "ちょっとまってください。いま、かいぎがおわりましたよ。",
+        "vi": "Xin chờ một chút. Cuộc họp vừa kết thúc rồi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 14,
+    "topic": "Hiệu ảnh",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ましょうか"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "みんなで写真を撮ります。どこに立ちましょうか？",
+      "reading": "みんなでしゃしんをとります。どこにたちましょうか？",
+      "vi": "Cả nhóm sẽ chụp ảnh. Chúng ta đứng ở đâu nhỉ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "木の下にお願いします。",
+        "reading": "きのしたにおねがいします。",
+        "vi": "Mời mọi người đứng dưới gốc cây."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "みんなで橋の上に立ちましょう。",
+        "reading": "みんなではしのうえにたちましょう。",
+        "vi": "Cả nhóm cùng đứng trên cầu nhé."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 14,
+    "topic": "Nhờ mua đồ",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ましょうか"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "買い物に行きます。何を買いましょうか？",
+      "reading": "かいものにいきます。なにをかいましょうか？",
+      "vi": "Tôi đi mua đồ đây. Tôi mua gì giúp bạn nhé?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "牛乳をお願いします。",
+        "reading": "ぎゅうにゅうをおねがいします。",
+        "vi": "Nhờ bạn mua sữa."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "りんごを四つ買ってください。",
+        "reading": "りんごをよっつかってください。",
+        "vi": "Hãy mua giúp tôi bốn quả táo."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "りんごはどの店で買いましょうか？",
+        "reading": "りんごはどのみせでかいましょうか？",
+        "vi": "Tôi mua táo ở cửa hàng nào nhé?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 15,
+    "topic": "Học chung",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てもいい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "この部屋では何を使ってもいいですか？",
+      "reading": "このへやではなにをつかってもいいですか？",
+      "vi": "Trong phòng này tôi được dùng những gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "パソコンをどうぞ。",
+        "reading": "ぱそこんをどうぞ。",
+        "vi": "Mời bạn dùng máy tính."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "辞書と本は自由に使ってもいいですよ。",
+        "reading": "じしょとほんはじゆうにつかってもいいですよ。",
+        "vi": "Bạn cứ tự nhiên dùng từ điển và sách nhé."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "パソコンは何時まで使ってもいいですか？",
+        "reading": "ぱそこんはなんじまでつかってもいいですか？",
+        "vi": "Tôi được dùng máy tính đến mấy giờ?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 15,
+    "topic": "Thăm bệnh",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てはいけません"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "病院ではどこで電話をかけてもいいですか？",
+      "reading": "びょういんではどこででんわをかけてもいいですか？",
+      "vi": "Trong bệnh viện tôi được gọi điện ở đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "外でお願いします。",
+        "reading": "そとでおねがいします。",
+        "vi": "Xin ra ngoài gọi."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "一階のロビーでかけてもいいです。病室ではかけてはいけません。",
+        "reading": "いっかいのろびーでかけてもいいです。びょうしつではかけてはいけません。",
+        "vi": "Bạn có thể gọi ở sảnh tầng một. Trong phòng bệnh thì không được."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 15,
+    "topic": "Nghề nghiệp",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ています"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "お姉さんは今、どんな仕事をしていますか？",
+      "reading": "おねえさんはいま、どんなしごとをしていますか？",
+      "vi": "Hiện chị bạn làm công việc gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "服を作っています。",
+        "reading": "ふくをつくっています。",
+        "vi": "Chị tôi may quần áo."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "高校で数学を教えています。",
+        "reading": "こうこうですうがくをおしえています。",
+        "vi": "Chị tôi dạy toán ở trường cấp ba."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこの高校ですか？",
+        "reading": "どこのこうこうですか？",
+        "vi": "Trường cấp ba nào vậy?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 15,
+    "topic": "Tài sản",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "持っています"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "どんな自転車を持っていますか？",
+      "reading": "どんなじてんしゃをもっていますか？",
+      "vi": "Bạn có xe đạp loại nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "小さい自転車です。",
+        "reading": "ちいさいじてんしゃです。",
+        "vi": "Một chiếc xe đạp nhỏ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "今は持っていません。駅で借りています。",
+        "reading": "いまはもっていません。えきでかりています。",
+        "vi": "Hiện tôi không có xe. Tôi thuê ở ga."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 15,
+    "topic": "Quy định ký túc xá",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てはいけません"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "寮では何をしてはいけませんか？",
+      "reading": "りょうではなにをしてはいけませんか？",
+      "vi": "Ở ký túc xá thì cấm làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "動物を飼ってはいけません。",
+        "reading": "どうぶつをかってはいけません。",
+        "vi": "Không được nuôi thú."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "夜十時からは大きい音で音楽を聞いてはいけません。",
+        "reading": "よるじゅうじからはおおきいおとでおんがくをきいてはいけません。",
+        "vi": "Từ mười giờ tối không được mở nhạc lớn."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 16,
+    "topic": "Cách nấu",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てから"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "このサラダはどうやって作りますか？",
+      "reading": "このさらだはどうやってつくりますか？",
+      "vi": "Món salad này làm thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "野菜を切って、塩をかけます。",
+        "reading": "やさいをきって、しおをかけます。",
+        "vi": "Cắt rau rồi rắc muối."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "じゃがいもをゆでてから、卵と混ぜます。",
+        "reading": "じゃがいもをゆでてから、たまごとまぜます。",
+        "vi": "Luộc khoai tây xong thì trộn với trứng."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "トマトを切って、チーズをのせます。",
+        "reading": "とまとをきって、ちーずをのせます。",
+        "vi": "Cắt cà chua rồi đặt phô mai lên trên."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "ほかに何を入れますか？",
+        "reading": "ほかになにをいれますか？",
+        "vi": "Bạn còn cho thêm gì vào?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 16,
+    "topic": "Một ngày tham quan",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てから"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "京都でお寺を見てから、何をしましたか？",
+      "reading": "きょうとでおてらをみてから、なにをしましたか？",
+      "vi": "Sau khi tham quan chùa ở Kyoto bạn làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "駅に戻りました。",
+        "reading": "えきにもどりました。",
+        "vi": "Tôi quay lại ga."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "川のそばで写真を撮って、喫茶店で休みました。",
+        "reading": "かわのそばでしゃしんをとって、きっさてんでやすみました。",
+        "vi": "Tôi chụp ảnh bên sông rồi nghỉ ở quán cà phê."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 16,
+    "topic": "Đổi tàu",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "乗り換えます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "大学までどうやって通っていますか？",
+      "reading": "だいがくまでどうやってかよっていますか？",
+      "vi": "Bạn đi học đại học bằng cách nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "自転車で通っています。",
+        "reading": "じてんしゃでかよっています。",
+        "vi": "Tôi đi xe đạp."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "地下鉄に乗って、本町でバスに乗り換えます。",
+        "reading": "ちかてつにのって、ほんまちでばすにのりかえます。",
+        "vi": "Tôi đi tàu điện ngầm rồi chuyển sang xe buýt ở Honmachi."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "大学までどのくらいかかりますか？",
+        "reading": "だいがくまでどのくらいかかりますか？",
+        "vi": "Đến trường mất khoảng bao lâu?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 16,
+    "topic": "Chọn quán",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "くて"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "駅前のレストランはどんな店ですか？",
+      "reading": "えきまえのれすとらんはどんなみせですか？",
+      "vi": "Nhà hàng trước ga là quán thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "安くておいしいです。",
+        "reading": "やすくておいしいです。",
+        "vi": "Rẻ và ngon."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "店は小さいですが、明るくてきれいです。",
+        "reading": "みせはちいさいですが、あかるくてきれいです。",
+        "vi": "Quán nhỏ nhưng sáng sủa và sạch sẽ."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 16,
+    "topic": "Nhận diện",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "は～が"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "チームのリーダーはどの人ですか？",
+      "reading": "ちーむのりーだーはどのひとですか？",
+      "vi": "Đội trưởng là người nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "あの人です。背が高くて、髪が短いです。",
+        "reading": "あのひとです。せがたかくて、かみがみじかいです。",
+        "vi": "Người cao, tóc ngắn."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "右から二人目です。眼鏡をかけています。",
+        "reading": "みぎからふたりめです。めがねをかけています。",
+        "vi": "Người thứ hai từ bên phải. Người ấy đeo kính."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 17,
+    "topic": "Hạn nộp",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "までに"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "レポートはいつまでに出さなければなりませんか？",
+      "reading": "れぽーとはいつまでにださなければなりませんか？",
+      "vi": "Hạn nộp báo cáo là khi nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "今週中にお願いします。",
+        "reading": "こんしゅうちゅうにおねがいします。",
+        "vi": "Xin nộp trong tuần này."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "来週の月曜日までです。今日は出さなくてもいいです。",
+        "reading": "らいしゅうのげつようびまでです。きょうはださなくてもいいです。",
+        "vi": "Hạn là thứ hai tuần tới. Hôm nay chưa cần nộp."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこに出しますか？",
+        "reading": "どこにだしますか？",
+        "vi": "Nộp ở đâu?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 17,
+    "topic": "Phòng đọc",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ないでください"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "図書館で何に気をつけなければなりませんか？",
+      "reading": "としょかんでなににきをつけなければなりませんか？",
+      "vi": "Ở thư viện tôi cần chú ý điều gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "大きい声で話さないでください。",
+        "reading": "おおきいこえではなさないでください。",
+        "vi": "Xin đừng nói to."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "ここで食べないでください。飲み物も持って来ないでください。",
+        "reading": "ここでたべないでください。のみものももってこないでください。",
+        "vi": "Xin đừng ăn ở đây và đừng mang đồ uống vào."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 17,
+    "topic": "Chuẩn bị chuyến đi",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "なければなりません"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "明日は出張です。今日、何をしなければなりませんか？",
+      "reading": "あしたはしゅっちょうです。きょう、なにをしなければなりませんか？",
+      "vi": "Ngày mai bạn đi công tác. Hôm nay bạn phải làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "切符を買わなければなりません。",
+        "reading": "きっぷをかわなければなりません。",
+        "vi": "Tôi phải mua vé."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "ホテルを予約して、会社に電話しなければなりません。",
+        "reading": "ほてるをよやくして、かいしゃにでんわしなければなりません。",
+        "vi": "Tôi phải đặt khách sạn rồi gọi về công ty."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 17,
+    "topic": "Phân công",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "なくてもいい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "そうじはどこまでしなければなりませんか？",
+      "reading": "そうじはどこまでしなければなりませんか？",
+      "vi": "Tôi phải dọn vệ sinh đến đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "教室だけでいいです。",
+        "reading": "きょうしつだけでいいです。",
+        "vi": "Chỉ phòng học là đủ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "廊下もお願いします。階段はそうじしなくてもいいです。",
+        "reading": "ろうかもおねがいします。かいだんはそうじしなくてもいいです。",
+        "vi": "Nhờ bạn dọn cả hành lang. Không cần dọn cầu thang."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 17,
+    "topic": "Hoạt động ngoài trời",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "なくてもいい"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "明日の遠足に何を持って行かなくてもいいですか？",
+      "reading": "あしたのえんそくになにをもっていかなくてもいいですか？",
+      "vi": "Ngày mai đi dã ngoại không cần mang gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "お弁当は要りません。",
+        "reading": "おべんとうはいりません。",
+        "vi": "Không cần cơm hộp."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "飲み物は持って行かなくてもいいです。学校で用意します。",
+        "reading": "のみものはもっていかなくてもいいです。がっこうでよういします。",
+        "vi": "Không cần mang đồ uống. Trường sẽ chuẩn bị."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "昼ご飯はどこで食べますか？",
+        "reading": "ひるごはんはどこでたべますか？",
+        "vi": "Sẽ ăn trưa ở đâu?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 18,
+    "topic": "Ngoại ngữ",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ことができます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "何語で道を教えることができますか？",
+      "reading": "なにごでみちをおしえることができますか？",
+      "vi": "Bạn có thể chỉ đường bằng tiếng gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "英語で教えることができます。",
+        "reading": "えいごでおしえることができます。",
+        "vi": "Tôi làm được bằng tiếng Anh."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "ベトナム語と簡単な日本語で説明できます。",
+        "reading": "べとなむごとかんたんなにほんごでせつめいできます。",
+        "vi": "Tôi có thể giải thích bằng tiếng Việt và tiếng Nhật đơn giản."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 18,
+    "topic": "Khu thể thao",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ことができます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ここのプールでは何時まで泳ぐことができますか？",
+      "reading": "ここのぷーるではなんじまでおよぐことができますか？",
+      "vi": "Ở hồ bơi này có thể bơi đến mấy giờ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "午後六時までです。",
+        "reading": "ごごろくじまでです。",
+        "vi": "Đến sáu giờ chiều."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "平日は九時まで泳ぐことができますが、今日は五時までです。",
+        "reading": "へいじつはくじまでおよぐことができますが、きょうはごじまでです。",
+        "vi": "Ngày thường có thể bơi đến chín giờ nhưng hôm nay chỉ đến năm giờ."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "朝は何時からですか？",
+        "reading": "あさはなんじからですか？",
+        "vi": "Buổi sáng mở cửa lúc mấy giờ?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 18,
+    "topic": "Thói quen ra ngoài",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "前に"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "出かける前に、いつも何をしますか？",
+      "reading": "でかけるまえに、いつもなにをしますか？",
+      "vi": "Trước khi ra ngoài bạn thường làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "天気を調べます。",
+        "reading": "てんきをしらべます。",
+        "vi": "Tôi xem thời tiết."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "窓を閉めて、電気を消します。",
+        "reading": "まどをしめて、でんきをけします。",
+        "vi": "Tôi đóng cửa sổ rồi tắt điện."
+      },
+      {
+        "id": "c",
+        "answerType": "short",
+        "jp": "犬に水をあげます。",
+        "reading": "いぬにみずをあげます。",
+        "vi": "Tôi cho chó uống nước."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 18,
+    "topic": "Âm nhạc",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ことができます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "どんな楽器を弾くことができますか？",
+      "reading": "どんながっきをひくことができますか？",
+      "vi": "Bạn chơi được nhạc cụ nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "ギターを少し弾くことができます。",
+        "reading": "ぎたーをすこしひくことができます。",
+        "vi": "Tôi chơi được một chút ghi-ta."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "楽器はできません。でも、歌うことが大好きです。",
+        "reading": "がっきはできません。でも、うたうことがだいすきです。",
+        "vi": "Tôi không chơi được nhạc cụ. Nhưng tôi rất thích hát."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "だれに習いましたか？",
+        "reading": "だれにならいましたか？",
+        "vi": "Bạn học với ai?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 18,
+    "topic": "Mượn thiết bị",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ことができます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ここで何を借りることができますか？",
+      "reading": "ここでなにをかりることができますか？",
+      "vi": "Ở đây có thể mượn những gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "自転車を借りることができます。",
+        "reading": "じてんしゃをかりることができます。",
+        "vi": "Bạn có thể mượn xe đạp."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "カメラと三脚があります。三脚は無料です。",
+        "reading": "かめらとさんきゃくがあります。さんきゃくはむりょうです。",
+        "vi": "Có máy ảnh và chân máy. Chân máy được mượn miễn phí."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 19,
+    "topic": "Du lịch",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たことがあります"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "旅行でどんな乗り物に乗ったことがありますか？",
+      "reading": "りょこうでどんなのりものにのったことがありますか？",
+      "vi": "Khi đi du lịch bạn từng đi phương tiện nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "船に乗ったことがあります。",
+        "reading": "ふねにのったことがあります。",
+        "vi": "Tôi từng đi tàu thủy."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "山で馬に乗りました。少し怖かったです。",
+        "reading": "やまでうまにのりました。すこしこわかったです。",
+        "vi": "Tôi từng cưỡi ngựa trên núi. Hơi sợ một chút."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "一度、ロープウェーに乗りました。",
+        "reading": "いちど、ろーぷうぇーにのりました。",
+        "vi": "Tôi từng đi cáp treo một lần."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこからどこまで船で行きましたか？",
+        "reading": "どこからどこまでふねでいきましたか？",
+        "vi": "Bạn đi tàu thủy từ đâu đến đâu?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 19,
+    "topic": "Chuyển mùa",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "なりました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "春になりましたね。町はどうなりましたか？",
+      "reading": "はるになりましたね。まちはどうなりましたか？",
+      "vi": "Xuân đến rồi nhỉ. Thành phố thay đổi thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "町の緑が多くなりました。",
+        "reading": "まちのみどりがおおくなりました。",
+        "vi": "Phố phường đã xanh hơn."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "花が咲いて、公園がにぎやかになりました。",
+        "reading": "はながさいて、こうえんがにぎやかになりました。",
+        "vi": "Hoa nở và công viên trở nên nhộn nhịp."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 19,
+    "topic": "Đón khách",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たり"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "友達がうちに来ました。いっしょに何をしましたか？",
+      "reading": "ともだちがうちにきました。いっしょになにをしましたか？",
+      "vi": "Bạn đến nhà chơi. Hai người đã làm gì cùng nhau?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "ゲームをしました。",
+        "reading": "げーむをしました。",
+        "vi": "Chúng tôi chơi trò chơi."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "料理を作ったり、昔の写真を見たりしました。",
+        "reading": "りょうりをつくったり、むかしのしゃしんをみたりしました。",
+        "vi": "Chúng tôi nấu ăn, xem ảnh cũ và làm vài việc khác."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 19,
+    "topic": "Luyện tập",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "上手になりました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "日本へ来てから、何が上手になりましたか？",
+      "reading": "にほんへきてから、なにがじょうずになりましたか？",
+      "vi": "Sau khi đến Nhật bạn tiến bộ ở việc gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "料理が上手になりました。",
+        "reading": "りょうりがじょうずになりました。",
+        "vi": "Tôi nấu ăn giỏi hơn."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "前より漢字を速く書くことができます。",
+        "reading": "まえよりかんじをはやくかくことができます。",
+        "vi": "Tôi có thể viết chữ Hán nhanh hơn trước."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どんな料理をよく作りますか？",
+        "reading": "どんなりょうりをよくつくりますか？",
+        "vi": "Bạn thường nấu món gì?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 19,
+    "topic": "Trải nghiệm văn hóa",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たことがあります"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "日本のお祭りで何をしたことがありますか？",
+      "reading": "にほんのおまつりでなにをしたことがありますか？",
+      "vi": "Bạn từng làm gì ở lễ hội Nhật?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "浴衣を着たことがあります。",
+        "reading": "ゆかたをきたことがあります。",
+        "vi": "Tôi từng mặc yukata."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "友達と踊ったり、屋台で食べたりしました。",
+        "reading": "ともだちとおどったり、やたいでたべたりしました。",
+        "vi": "Tôi đã nhảy cùng bạn và ăn ở các quầy hàng."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 20,
+    "topic": "Kế hoạch sau giờ học",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "授業のあと、どうする？",
+      "reading": "じゅぎょうのあと、どうする？",
+      "vi": "Học xong cậu tính làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "すぐ帰るよ。",
+        "reading": "すぐかえるよ。",
+        "vi": "Tớ về ngay."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "駅で姉と会うよ。それから買い物に行く。",
+        "reading": "えきであねとあうよ。それからかいものにいく。",
+        "vi": "Tớ gặp chị ở ga. Hai chị em đi mua sắm."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "図書館で宿題をする。",
+        "reading": "としょかんでしゅくだいをする。",
+        "vi": "Tớ làm bài tập ở thư viện."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "何を買う？",
+        "reading": "なにをかう？",
+        "vi": "Cậu mua gì?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 20,
+    "topic": "Chia đồ ăn",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "おにぎり、どれがいい？",
+      "reading": "おにぎり、どれがいい？",
+      "vi": "Cậu muốn cơm nắm nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "この小さいのがいい。",
+        "reading": "このちいさいのがいい。",
+        "vi": "Tớ chọn cái nhỏ này."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "魚は苦手だから、梅のがいいな。",
+        "reading": "さかなはにがてだから、うめのがいいな。",
+        "vi": "Tớ không thích cá lắm nên chọn nhân mơ nhé."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 20,
+    "topic": "Trò chuyện cuối ngày",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今日、学校で何があった？",
+      "reading": "きょう、がっこうでなにがあった？",
+      "vi": "Hôm nay ở trường có chuyện gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "テストがあったよ。",
+        "reading": "てすとがあったよ。",
+        "vi": "Có bài kiểm tra đấy."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "新しい先生が来たよ。とてもおもしろい人だった。",
+        "reading": "あたらしいせんせいがきたよ。とてもおもしろいひとだった。",
+        "vi": "Có thầy mới đến. Thầy thú vị lắm."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "テスト、どうだった？",
+        "reading": "てすと、どうだった？",
+        "vi": "Bài kiểm tra thế nào?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 20,
+    "topic": "Chọn quà chung",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "ユキのプレゼント、何にする？",
+      "reading": "ゆきのぷれぜんと、なににする？",
+      "vi": "Mình chọn gì làm quà cho Yuki nhỉ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "花はどう？",
+        "reading": "はなはどう？",
+        "vi": "Hoa được không?"
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "本が好きだから、図書カードがいいよ。",
+        "reading": "ほんがすきだから、としょかーどがいいよ。",
+        "vi": "Yuki thích sách nên thẻ mua sách là hợp đấy."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 20,
+    "topic": "Đến muộn",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "昨日、どうして遅れた？",
+      "reading": "きのう、どうしておくれた？",
+      "vi": "Sao hôm qua cậu đến muộn vậy?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "extended",
+        "jp": "寝坊した。ごめん。",
+        "reading": "ねぼうした。ごめん。",
+        "vi": "Tớ ngủ quên. Xin lỗi nhé."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "バスが来なかったから、歩いて来たよ。",
+        "reading": "ばすがこなかったから、あるいてきたよ。",
+        "vi": "Xe buýt không đến nên tớ đi bộ tới."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 21,
+    "topic": "Lớp học trực tuyến",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "と思います"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "オンラインの授業についてどう思いますか？",
+      "reading": "おんらいんのじゅぎょうについてどうおもいますか？",
+      "vi": "Bạn nghĩ sao về giờ học trực tuyến?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "うちで勉強することができますから、便利だと思います。",
+        "reading": "うちでべんきょうすることができますから、べんりだとおもいます。",
+        "vi": "Tôi thấy tiện vì có thể học ở nhà."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "友達とあまり話すことができませんから、少し寂しいと思います。",
+        "reading": "ともだちとあまりはなすことができませんから、すこしさびしいとおもいます。",
+        "vi": "Tôi thấy hơi buồn vì ít có dịp nói chuyện với bạn bè."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "長い授業はちょっと疲れると思います。",
+        "reading": "ながいじゅぎょうはちょっとつかれるとおもいます。",
+        "vi": "Tôi thấy học những buổi dài hơi mệt."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこで授業を受けていますか？",
+        "reading": "どこでじゅぎょうをうけていますか？",
+        "vi": "Bạn học trực tuyến ở đâu?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 21,
+    "topic": "Chuyển lời",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "と言いました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "会議の時間について、部長は何と言いましたか？",
+      "reading": "かいぎのじかんについて、ぶちょうはなんといいましたか？",
+      "vi": "Trưởng phòng nói gì về giờ họp?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "「十時からです」と言いました。",
+        "reading": "じゅうじからですといいました。",
+        "vi": "Trưởng phòng nói bắt đầu lúc mười giờ."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "会議は明日の午後に変わったと言いました。",
+        "reading": "かいぎはあしたのごごにかわったといいました。",
+        "vi": "Trưởng phòng nói cuộc họp được chuyển sang chiều mai."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 21,
+    "topic": "Dự đoán",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "と思います"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今度の試合はどうなると思いますか？",
+      "reading": "こんどのしあいはどうなるとおもいますか？",
+      "vi": "Bạn nghĩ trận tới sẽ ra sao?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "うちのチームが勝つと思います。",
+        "reading": "うちのちーむがかつとおもいます。",
+        "vi": "Tôi nghĩ đội mình sẽ thắng."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "どちらも強いですから、いい試合になると思います。",
+        "reading": "どちらもつよいですから、いいしあいになるとおもいます。",
+        "vi": "Hai đội đều mạnh nên tôi nghĩ trận đấu sẽ hay."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 21,
+    "topic": "Lời nhắn",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "と言います"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "友達が国へ帰ります。何と言いますか？",
+      "reading": "ともだちがくにへかえります。なんといいますか？",
+      "vi": "Bạn sẽ nói gì với người bạn sắp về nước?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "「元気でね」と言います。",
+        "reading": "げんきでねといいます。",
+        "vi": "Tôi nói “Giữ gìn sức khỏe nhé”."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "「また日本に来てください」と言います。",
+        "reading": "またにほんにきてくださいといいます。",
+        "vi": "Tôi nói “Hãy lại đến Nhật nhé”."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 21,
+    "topic": "Giờ cao điểm",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "と思います"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "朝の電車はどうしてこんなに込むと思いますか？",
+      "reading": "あさのでんしゃはどうしてこんなにこむとおもいますか？",
+      "vi": "Bạn nghĩ vì sao tàu buổi sáng đông thế này?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "電車が少ないからだと思います。",
+        "reading": "でんしゃがすくないからだとおもいます。",
+        "vi": "Tôi nghĩ vì ít chuyến tàu."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "学校も会社も同じ時間に始まりますから、みんな早く出ると思います。",
+        "reading": "がっこうもかいしゃもおなじじかんにはじまりますから、みんなはやくでるとおもいます。",
+        "vi": "Trường học và công ty bắt đầu cùng giờ nên tôi nghĩ mọi người đều ra khỏi nhà sớm."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "何時ごろが一番込みますか？",
+        "reading": "なんじごろがいちばんこみますか？",
+        "vi": "Khoảng mấy giờ đông nhất?",
+        "relatedAnswers": []
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 22,
+    "topic": "Kỷ vật",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形＋名詞"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今も使っている古い物は何ですか？",
+      "reading": "いまもつかっているふるいものはなんですか？",
+      "vi": "Món đồ cũ bạn vẫn đang dùng là gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "祖母にもらった時計です。",
+        "reading": "そぼにもらったとけいです。",
+        "vi": "Chiếc đồng hồ bà tặng."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "父が作った机です。今もそこで勉強しています。",
+        "reading": "ちちがつくったつくえです。いまもそこでべんきょうしています。",
+        "vi": "Chiếc bàn bố đóng. Giờ tôi vẫn ngồi học ở đó."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "いつその時計をもらいましたか？",
+        "reading": "いつそのとけいをもらいましたか？",
+        "vi": "Bạn được tặng chiếc đồng hồ ấy khi nào?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 22,
+    "topic": "Gợi ý sách",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形＋名詞"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "最近読んだ本はどんな本ですか？",
+      "reading": "さいきんよんだほんはどんなほんですか？",
+      "vi": "Cuốn sách bạn đọc gần đây là sách thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "日本の歴史の本です。",
+        "reading": "にほんのれきしのほんです。",
+        "vi": "Sách lịch sử Nhật."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "犬と旅行する人の話です。写真もきれいでした。",
+        "reading": "いぬとりょこうするひとのはなしです。しゃしんもきれいでした。",
+        "vi": "Câu chuyện về một người đi du lịch cùng chó. Ảnh cũng đẹp."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 22,
+    "topic": "Chuẩn bị tiệc",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形＋名詞"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "パーティーで使うお皿はどれですか？",
+      "reading": "ぱーてぃーでつかうおさらはどれですか？",
+      "vi": "Đĩa dùng cho bữa tiệc là những chiếc nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "棚の上にある白いお皿です。",
+        "reading": "たなのうえにあるしろいおさらです。",
+        "vi": "Những chiếc đĩa trắng trên kệ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "きのう買った紙のお皿です。箱の中にあります。",
+        "reading": "きのうかったかみのおさらです。はこのなかにあります。",
+        "vi": "Đĩa giấy mua hôm qua. Chúng ở trong hộp."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 22,
+    "topic": "Nơi gặp gỡ",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "普通形＋名詞"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "初めて友達に会った場所はどこですか？",
+      "reading": "はじめてともだちにあったばしょはどこですか？",
+      "vi": "Bạn gặp người bạn ấy lần đầu ở đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "日本語を習った教室です。",
+        "reading": "にほんごをならったきょうしつです。",
+        "vi": "Phòng học nơi tôi học tiếng Nhật."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "アルバイトをしていた店です。二人ともそこで働いていました。",
+        "reading": "あるばいとをしていたみせです。ふたりともそこではたらいていました。",
+        "vi": "Quán tôi từng làm thêm. Cả hai chúng tôi đều làm ở đó."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "何の店でしたか？",
+        "reading": "なんのみせでしたか？",
+        "vi": "Quán đó thế nào?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 22,
+    "topic": "Thời gian riêng",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "辞書形＋時間"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "今、何をする時間が足りませんか？",
+      "reading": "いま、なにをするじかんがたりませんか？",
+      "vi": "Hiện bạn thiếu thời gian làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "ゆっくり新聞を読む時間がありません。",
+        "reading": "ゆっくりしんぶんをよむじかんがありません。",
+        "vi": "Tôi không có thời gian thong thả đọc báo."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "子どもと遊ぶ時間があまりありません。土曜日も仕事です。",
+        "reading": "こどもとあそぶじかんがあまりありません。どようびもしごとです。",
+        "vi": "Tôi ít có thời gian chơi cùng con. Thứ bảy tôi cũng đi làm."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 23,
+    "topic": "Quên từ",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "とき"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "日本語のことばが出てこないとき、どうしますか？",
+      "reading": "にほんごのことばがでてこないとき、どうしますか？",
+      "vi": "Khi không nghĩ ra từ tiếng Nhật, bạn làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "絵を描きます。",
+        "reading": "えをかきます。",
+        "vi": "Tôi vẽ hình."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "簡単なことばで説明します。それから、先生に聞きます。",
+        "reading": "かんたんなことばでせつめいします。それから、せんせいにききます。",
+        "vi": "Tôi giải thích bằng từ đơn giản rồi hỏi giáo viên."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "スマホで写真を見せます。",
+        "reading": "すまほでしゃしんをみせます。",
+        "vi": "Tôi cho người đối diện xem ảnh trên điện thoại."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "最近、どんなことばを先生に聞きましたか？",
+        "reading": "さいきん、どんなことばをせんせいにききましたか？",
+        "vi": "Gần đây bạn đã hỏi thầy cô từ gì?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 23,
+    "topic": "Đường đi",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "と"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "この橋を渡ると、右に何がありますか？",
+      "reading": "このはしをわたると、みぎになにがありますか？",
+      "vi": "Qua cầu này thì bên phải có gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "小さい神社があります。",
+        "reading": "ちいさいじんじゃがあります。",
+        "vi": "Có một đền Thần đạo nhỏ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "駅の入口があります。左はバス乗り場です。",
+        "reading": "えきのいりぐちがあります。ひだりはばすのりばです。",
+        "vi": "Có lối vào ga. Bên trái là bến xe buýt."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 23,
+    "topic": "Dùng máy",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "とき"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "この機械で切符を買うとき、まず何をしますか？",
+      "reading": "このきかいできっぷをかうとき、まずなにをしますか？",
+      "vi": "Khi mua vé ở máy này, trước tiên làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "お金を入れます。",
+        "reading": "おかねをいれます。",
+        "vi": "Cho tiền vào."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "行き先を選びます。それから、人数のボタンを押します。",
+        "reading": "いきさきをえらびます。それから、にんずうのぼたんをおします。",
+        "vi": "Chọn điểm đến rồi bấm nút chọn số người."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "お釣りはどこから出ますか？",
+        "reading": "おつりはどこからでますか？",
+        "vi": "Tiền thừa ra từ đâu?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 23,
+    "topic": "Kỷ niệm",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "とき"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "初めて雪を見たとき、どう思いましたか？",
+      "reading": "はじめてゆきをみたとき、どうおもいましたか？",
+      "vi": "Lần đầu thấy tuyết bạn nghĩ gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "白くてきれいだと思いました。",
+        "reading": "しろくてきれいだとおもいました。",
+        "vi": "Tôi thấy trắng và đẹp."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "外へ出て、雪で遊びたいと思いました。",
+        "reading": "そとへでて、ゆきであそびたいとおもいました。",
+        "vi": "Tôi muốn ra ngoài chơi tuyết."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 23,
+    "topic": "Báo tin",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "とき"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "旅行から帰ったとき、まず何をしますか？",
+      "reading": "りょこうからかえったとき、まずなにをしますか？",
+      "vi": "Khi đi du lịch về bạn làm gì trước tiên?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "家族に電話します。",
+        "reading": "かぞくにでんわします。",
+        "vi": "Tôi gọi cho gia đình."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "荷物を開けて、お土産を出します。",
+        "reading": "にもつをあけて、おみやげをだします。",
+        "vi": "Tôi mở hành lý và lấy quà ra."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 24,
+    "topic": "Ngày đầu đi làm",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てくれました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "会社に入った日、先輩は何をしてくれましたか？",
+      "reading": "かいしゃにはいったひ、せんぱいはなにをしてくれましたか？",
+      "vi": "Ngày đầu vào công ty, anh chị đi trước đã giúp bạn gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "事務所を案内してくれました。",
+        "reading": "じむしょをあんないしてくれました。",
+        "vi": "Họ dẫn tôi đi xem văn phòng."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "みんなにわたしを紹介してくれました。昼ご飯にも誘ってくれました。",
+        "reading": "みんなにわたしをしょうかいしてくれました。ひるごはんにもさそってくれました。",
+        "vi": "Họ giới thiệu tôi với mọi người và còn rủ tôi đi ăn trưa."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どこへ食べに行きましたか？",
+        "reading": "どこへたべにいきましたか？",
+        "vi": "Mọi người đi ăn ở đâu?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 24,
+    "topic": "Sửa đồ",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てもらいました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "パソコンが動かなくなったとき、だれに見てもらいましたか？",
+      "reading": "ぱそこんがうごかなくなったとき、だれにみてもらいましたか？",
+      "vi": "Khi máy tính ngừng hoạt động bạn nhờ ai xem giúp?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "弟に見てもらいました。",
+        "reading": "おとうとにみてもらいました。",
+        "vi": "Tôi nhờ em trai xem."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "店に持って行って、店の人に調べてもらいました。",
+        "reading": "みせにもっていって、みせのひとにしらべてもらいました。",
+        "vi": "Tôi mang ra cửa hàng và nhờ nhân viên kiểm tra."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 24,
+    "topic": "Giúp người thân",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てあげます"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "お母さんが忙しいとき、何をしてあげますか？",
+      "reading": "おかあさんがいそがしいとき、なにをしてあげますか？",
+      "vi": "Khi mẹ bận bạn làm gì giúp mẹ?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "買い物に行ってあげます。",
+        "reading": "かいものにいってあげます。",
+        "vi": "Tôi đi mua đồ giúp mẹ."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "妹を学校まで迎えに行きます。それから、晩ご飯を作ります。",
+        "reading": "いもうとをがっこうまでむかえにいきます。それから、ばんごはんをつくります。",
+        "vi": "Tôi đi đón em gái ở trường rồi nấu bữa tối."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "洗濯物を干してあげます。",
+        "reading": "せんたくものをほしてあげます。",
+        "vi": "Tôi phơi đồ giúp mẹ."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 24,
+    "topic": "Chuyến thăm",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "てもらいました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "友達に町のどこを案内してもらいましたか？",
+      "reading": "ともだちにまちのどこをあんないしてもらいましたか？",
+      "vi": "Bạn được bạn mình dẫn đi thăm chỗ nào trong thành phố?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "古いお寺を案内してもらいました。",
+        "reading": "ふるいおてらをあんないしてもらいました。",
+        "vi": "Bạn dẫn tôi đi thăm ngôi chùa cổ."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "友達がよく行く市場に連れて行ってくれました。",
+        "reading": "ともだちがよくいくいちばにつれていってくれました。",
+        "vi": "Bạn dẫn tôi tới khu chợ bạn ấy thường đi."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "市場で何を買いましたか？",
+        "reading": "いちばでなにをかいましたか？",
+        "vi": "Bạn đã mua gì ở chợ?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 24,
+    "topic": "Món quà",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "くれました"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "卒業のとき、だれが何をくれましたか？",
+      "reading": "そつぎょうのとき、だれがなにをくれましたか？",
+      "vi": "Khi tốt nghiệp, ai đã tặng bạn món gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "兄がペンをくれました。",
+        "reading": "あにがぺんをくれました。",
+        "vi": "Anh trai tặng tôi bút."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "クラスのみんなが写真を集めて、アルバムを作ってくれました。",
+        "reading": "くらすのみんながしゃしんをあつめて、あるばむをつくってくれました。",
+        "vi": "Các bạn trong lớp gom ảnh lại và làm cho tôi một cuốn album."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 25,
+    "topic": "Lỡ tàu",
+    "order": 1,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たら"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "終電に間に合わなかったら、どうしますか？",
+      "reading": "しゅうでんにまにあわなかったら、どうしますか？",
+      "vi": "Nếu lỡ chuyến tàu cuối bạn sẽ làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "タクシーで帰ります。",
+        "reading": "たくしーでかえります。",
+        "vi": "Tôi về bằng taxi."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "近くに住んでいる友達に電話して、泊めてもらいます。",
+        "reading": "ちかくにすんでいるともだちにでんわして、とめてもらいます。",
+        "vi": "Tôi gọi cho bạn sống gần đó và xin ngủ nhờ."
+      },
+      {
+        "id": "c",
+        "answerType": "natural",
+        "jp": "駅の近くのホテルを探します。",
+        "reading": "えきのちかくのほてるをさがします。",
+        "vi": "Tôi tìm khách sạn gần ga."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "タクシーでうちまでいくらぐらいかかりますか？",
+        "reading": "たくしーでうちまでいくらぐらいかかりますか？",
+        "vi": "Đi taxi về nhà bạn tốn khoảng bao nhiêu?",
+        "relatedAnswers": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 25,
+    "topic": "Chọn chỗ ở",
+    "order": 2,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ても"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "家賃が少し高くても、どんな所に住みたいですか？",
+      "reading": "やちんがすこしたかくても、どんなところにすみたいですか？",
+      "vi": "Dù tiền thuê hơi cao, bạn muốn sống ở nơi thế nào?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "駅の近くがいいです。",
+        "reading": "えきのちかくがいいです。",
+        "vi": "Tôi thích ở gần ga."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "子どもが遊ぶ公園が近くにある所に住みたいです。",
+        "reading": "こどもがあそぶこうえんがちかくにあるところにすみたいです。",
+        "vi": "Tôi muốn sống gần công viên có chỗ cho trẻ chơi."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 25,
+    "topic": "Đón bạn",
+    "order": 3,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たら"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "外国の友達が遊びに来たら、どこへ連れて行きますか？",
+      "reading": "がいこくのともだちがあそびにきたら、どこへつれていきますか？",
+      "vi": "Nếu bạn nước ngoài đến chơi bạn sẽ dẫn đi đâu?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "朝の市場に連れて行きます。",
+        "reading": "あさのいちばにつれていきます。",
+        "vi": "Tôi dẫn đi chợ sáng."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "祖父母の家へ行きます。祖母の料理を食べてもらいたいです。",
+        "reading": "そふぼのいえへいきます。そぼのりょうりをたべてもらいたいです。",
+        "vi": "Tôi đưa bạn về nhà ông bà. Tôi muốn bạn thử món bà nấu."
+      }
+    ],
+    "followUps": [
+      {
+        "jp": "どんな料理を食べてもらいたいですか？",
+        "reading": "どんなりょうりをたべてもらいたいですか？",
+        "vi": "Bạn muốn người bạn ấy thử món gì?",
+        "relatedAnswers": [
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 25,
+    "topic": "Mục tiêu",
+    "order": 4,
+    "difficulty": "medium",
+    "grammarTags": [
+      "たら"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "日本語がもっと上手になったら、何に使いたいですか？",
+      "reading": "にほんごがもっとじょうずになったら、なににつかいたいですか？",
+      "vi": "Nếu tiếng Nhật khá hơn bạn muốn dùng vào việc gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "natural",
+        "jp": "旅行で使いたいです。",
+        "reading": "りょこうでつかいたいです。",
+        "vi": "Tôi muốn dùng khi đi du lịch."
+      },
+      {
+        "id": "b",
+        "answerType": "natural",
+        "jp": "仕事で日本のお客さんと直接話したいです。",
+        "reading": "しごとでにほんのおきゃくさんとちょくせつはなしたいです。",
+        "vi": "Tôi muốn nói chuyện trực tiếp với khách Nhật khi làm việc."
+      }
+    ],
+    "followUps": []
+  },
+  {
+    "textbook": "minna_1",
+    "source": "minna",
+    "version": 2,
+    "lesson": 25,
+    "topic": "Cùng giải quyết",
+    "order": 5,
+    "difficulty": "medium",
+    "grammarTags": [
+      "ても"
+    ],
+    "isActive": false,
+    "question": {
+      "jp": "約束の時間になっても友達が来ません。どうしますか？",
+      "reading": "やくそくのじかんになってもともだちがきません。どうしますか？",
+      "vi": "Đã đến giờ hẹn mà bạn vẫn chưa tới. Bạn làm gì?"
+    },
+    "suggestedAnswers": [
+      {
+        "id": "a",
+        "answerType": "short",
+        "jp": "あと十分待ちます。",
+        "reading": "あとじゅっぷんまちます。",
+        "vi": "Tôi chờ thêm mười phút."
+      },
+      {
+        "id": "b",
+        "answerType": "extended",
+        "jp": "友達に電話します。電話に出なかったら、先に行きます。",
+        "reading": "ともだちにでんわします。でんわにでなかったら、さきにいきます。",
+        "vi": "Tôi gọi cho bạn. Nếu bạn không nghe máy thì tôi đi trước."
+      }
+    ],
+    "followUps": []
+  }
+]

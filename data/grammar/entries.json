@@ -982,5 +982,257 @@
     "node": "50",
     "grammar": "humble.go",
     "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.ba-hodo",
+    "order": 1
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.you-nara",
+    "order": 2
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.you-ni.purpose",
+    "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.you-ni.effort",
+    "order": 4
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.you-ni.habit",
+    "order": 5
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.tokoro.before",
+    "order": 6
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.tokoro.during",
+    "order": 7
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.tokoro.after",
+    "order": 8
+  },
+  {
+    "book": "n3-notes",
+    "node": "1",
+    "grammar": "n3-notes.ta-bakari",
+    "order": 9
+  },
+  {
+    "book": "n3-notes",
+    "node": "2",
+    "grammar": "n3-notes.tte.topic",
+    "order": 1
+  },
+  {
+    "book": "n3-notes",
+    "node": "2",
+    "grammar": "n3-notes.tte.hearsay",
+    "order": 2
+  },
+  {
+    "book": "n3-notes",
+    "node": "2",
+    "grammar": "n3-notes.tte.quote",
+    "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "2",
+    "grammar": "n3-notes.to-iu.name",
+    "order": 4
+  },
+  {
+    "book": "n3-notes",
+    "node": "2",
+    "grammar": "n3-notes.rashii.typical",
+    "order": 5
+  },
+  {
+    "book": "n3-notes",
+    "node": "2",
+    "grammar": "n3-notes.wo-chuushin-ni",
+    "order": 6
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-tsuite",
+    "order": 1
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-oite",
+    "order": 2
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-totte",
+    "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-taishite.target",
+    "order": 4
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-taishite.contrast",
+    "order": 5
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-shitagatte.follow",
+    "order": 6
+  },
+  {
+    "book": "n3-notes",
+    "node": "3",
+    "grammar": "n3-notes.ni-shitagatte.change",
+    "order": 7
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.ni-yotte.method",
+    "order": 1
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.ni-yotte.cause",
+    "order": 2
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.ni-yotte.variation",
+    "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.koto-de",
+    "order": 4
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.okage-de",
+    "order": 5
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.sei-de",
+    "order": 6
+  },
+  {
+    "book": "n3-notes",
+    "node": "4",
+    "grammar": "n3-notes.koto-kara",
+    "order": 7
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.sou-ni-nai",
+    "order": 1
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.garu",
+    "order": 2
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.verb-stem.hajimeru",
+    "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.verb-stem.owaru",
+    "order": 4
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.verb-stem.tsuzukeru",
+    "order": 5
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.verb-stem.naosu",
+    "order": 6
+  },
+  {
+    "book": "n3-notes",
+    "node": "5",
+    "grammar": "n3-notes.to-shite",
+    "order": 7
+  },
+  {
+    "book": "n3-notes",
+    "node": "6",
+    "grammar": "n3-notes.te-mo-okashikunai",
+    "order": 1
+  },
+  {
+    "book": "n3-notes",
+    "node": "6",
+    "grammar": "n3-notes.koto-ka",
+    "order": 2
+  },
+  {
+    "book": "n3-notes",
+    "node": "6",
+    "grammar": "n3-notes.darou.prediction",
+    "order": 3
+  },
+  {
+    "book": "n3-notes",
+    "node": "6",
+    "grammar": "n3-notes.darou.question",
+    "order": 4
+  },
+  {
+    "book": "n3-notes",
+    "node": "6",
+    "grammar": "n3-notes.ru-ni-wa",
+    "order": 5
+  },
+  {
+    "book": "n3-notes",
+    "node": "6",
+    "grammar": "n3-notes.to-ikenai-kara",
+    "order": 6
   }
 ]

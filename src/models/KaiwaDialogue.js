@@ -31,9 +31,20 @@ const schema = new mongoose.Schema({
   description: optionalText(1500),
   level: { type: String, enum: levels },
   source: { type: String, enum: sources, default: "textbook", required: true },
+  isActive: { type: Boolean, default: true },
+  rolePlay: new mongoose.Schema({
+    title: requiredText(200), scenario: requiredText(500), description: optionalText(1500),
+    level: { type: String, required: true, enum: levels },
+    roles: boundedArray([requiredText(100)], 2, 30),
+    learningObjectives: boundedArray([requiredText(300)], 1, 30),
+    vocabulary: boundedArray([requiredText(100)], 0, 100),
+    grammar: boundedArray([requiredText(100)], 0, 100),
+    dialogueFlow: boundedArray([requiredText(500)], 1, 200),
+    evaluationCriteria: boundedArray([requiredText(300)], 1, 30),
+  }, embedded),
   speakers: boundedArray([speakerSchema], 1, 30),
   lines: boundedArray([lineSchema], 1, 200),
-}, { timestamps: true, strict: "throw" });
+}, { timestamps: true, optimisticConcurrency: true, strict: "throw" });
 
 schema.pre("validate", function () {
   if (!this.speakers || !this.lines) return;

@@ -30,7 +30,7 @@ const schema = new mongoose.Schema({
   questions: boundedArray([mongoose.Schema.Types.Mixed], 1, Number.MAX_SAFE_INTEGER),
   currentIndex: { type: Number, default: 0, min: 0 },
   answers: boundedArray([answerSchema], 0, Number.MAX_SAFE_INTEGER),
-  status: { type: String, enum: ["in_progress", "completed"], default: "in_progress" },
+  status: { type: String, enum: ["in_progress", "completed", "cancelled"], default: "in_progress" },
   startedAt: { type: Date, default: Date.now },
   completedAt: { type: Date, default: null },
 }, { optimisticConcurrency: true });

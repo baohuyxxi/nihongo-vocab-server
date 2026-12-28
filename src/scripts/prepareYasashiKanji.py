@@ -1,4 +1,5 @@
 """Run from repository root with PyMuPDF. Coordinates are in PDF points."""
+import argparse
 import json
 import re
 import hashlib
@@ -13,7 +14,7 @@ def lines(page):
 def extract(path,pages,pages_raw):
     cover=pages[0]
     c,l,n,w=map(int,re.search(r'Chương (\d+)\.(\d+) · (\d+) chữ Hán · (\d+) từ',str(cover)).groups())
-    components=[t[1:].strip() for x,y,t in cover if x==73 and y>400]
+    components=[t[1:].strip() for x,y,t in cover if x in (73,74) and y>400]
     summary=[(y,t) for x,y,t in cover if x in (134,150) and y>390 and len(t)==1]
     groups=[]
     differences=[]
@@ -27,6 +28,8 @@ def extract(path,pages,pages_raw):
                 desc=rows[i+1][2]
             elif x==104 and '・' in t:
                 head,desc=t.split(maxsplit=1)
+                if c==3:
+                    desc+=cell(105,545,y-1,y+10)
                 members=head[1:].replace('・','')
             else:
                 continue
@@ -45,7 +48,7 @@ def extract(path,pages,pages_raw):
             labels=[yy for xx,yy,s in rows if xx==179 and y<yy<y+86 and s in ('Nghĩa','Âm On','Âm Kun')]
             hv=''.join(s for xx,yy,s in sorted(rows) if 175<=xx<300 and y<=yy<y+17)[1:].strip()
             # Some fonts put accented letters in a separate PDF run.
-            if c==2:
+            if c in (2,3):
                 glyphs=[(ch['bbox'][0],ch['c']) for b in pages_raw[page-1]['blocks']
                         for ln in b['lines'] if y<=round(ln['bbox'][1])<y+17
                         for span in ln['spans'] for ch in span['chars'] if ch['bbox'][0]>190 and not ch['c'].isspace()]
@@ -77,7 +80,12 @@ def extract(path,pages,pages_raw):
                 sha256=hashlib.sha256(path.read_bytes()).hexdigest(),differences=differences,groups=groups)
 
 if __name__=='__main__':
-    paths=sorted(Path('docs/textbooks').glob('N3 Chuong [1-9].[1-9].pdf'))
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--chapter',type=int,choices=range(1,10))
+    chapter=parser.parse_args().chapter
+    paths=sorted(Path('docs/textbooks').glob(f'N3 Chuong {chapter or "[1-9]"}.[1-9].pdf'))
+    if not paths:
+        parser.error("No matching PDFs")
     sources=[(p,[lines(page) for page in pymupdf.open(p)], [page.get_text('rawdict',flags=0) for page in pymupdf.open(p)]) for p in paths]
     lessons=[extract(*source) for source in sources]
     root=Path('data/imports/yasashi-kanji')

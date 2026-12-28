@@ -54,7 +54,7 @@ const KanjiReviewHistorySchema = new Schema(
     },
     mode: {
       type: String,
-      enum: ["flashcard", "quiz", "typing"],
+      enum: ["flashcard", "quiz", "typing", "writing"],
       default: "flashcard",
     },
     directions: {
@@ -65,6 +65,16 @@ const KanjiReviewHistorySchema = new Schema(
       type: Number,
       default: 20,
       min: 1,
+    },
+    kanjiIds: { type: [Schema.Types.ObjectId], default: undefined },
+    revision: Number,
+    results: {
+      type: [new Schema({
+        kanjiId: String, grade: { type: String, enum: ["good", "failed", "improve", "ungraded"] },
+        order: Boolean, direction: Boolean, shape: Boolean,
+        seconds: Number, attempts: Number, completions: Number, needsPractice: Boolean, memory: { type: String, enum: ["known", "retry"] },
+      }, { _id: false })],
+      default: undefined,
     },
     selectedIds: {
       type: [ItemSelectionSchema],
