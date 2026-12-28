@@ -1,7 +1,7 @@
 ﻿export const textbooks = ["minna_1", "minna_2"];
-export const sources = ["textbook", "custom"];
+export const sources = ["textbook", "custom", "minna"];
 export const difficulties = ["easy", "medium", "hard"];
-export const levels = ["N5", "N4", "N3"];
+export const levels = ["N5", "N4", "N3", "N2"];
 export const assessments = ["known", "retry"];
 export const maxQuestions = 50;
 

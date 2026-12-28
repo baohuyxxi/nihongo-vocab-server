@@ -1,0 +1,729 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 3,
+  "lesson": 2,
+  "pages": 13,
+  "source": "N3 Chuong 3.2.pdf",
+  "sha256": "55901147c27f282bf28e31ac3e8e19585f898e3a907bed4e1dd9cc9a86b2ce56",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "口",
+      "description": "Cả ba chữ đều có bộ 口 (miệng) bên trái",
+      "kanji": [
+        {
+          "character": "吹",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "XUY"
+          ],
+          "meanings": [
+            "thổi, phun"
+          ],
+          "onyomi": [
+            "スイ"
+          ],
+          "kunyomi": [
+            "ふ(く)"
+          ],
+          "strokes": 7,
+          "mnemonic": "Miệng 口 há to 欠 rồi thổi phù: THỔI.",
+          "vocabulary": [
+            {
+              "word": "吹く",
+              "hanViet": "XUY",
+              "hiragana": "ふく",
+              "meaning": "thổi (gió, hơi)",
+              "examples": [
+                {
+                  "jp": "強い風が吹いている。",
+                  "vi": "Gió mạnh đang thổi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "吸",
+          "order": 2,
+          "page": 2,
+          "hanViet": [
+            "HẤP"
+          ],
+          "meanings": [
+            "hít, hút, hấp thụ"
+          ],
+          "onyomi": [
+            "キュウ"
+          ],
+          "kunyomi": [
+            "す(う)"
+          ],
+          "strokes": 6,
+          "mnemonic": "Miệng 口 với tới 及 để hít không khí vào: HÚT, HÍT.",
+          "vocabulary": [
+            {
+              "word": "吸う",
+              "hanViet": "HẤP",
+              "hiragana": "すう",
+              "meaning": "hít, hút",
+              "examples": [
+                {
+                  "jp": "深く息を吸ってください。",
+                  "vi": "Hãy hít một hơi thật sâu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "呼",
+          "order": 3,
+          "page": 3,
+          "hanViet": [
+            "HÔ"
+          ],
+          "meanings": [
+            "gọi, kêu; thở"
+          ],
+          "onyomi": [
+            "コ"
+          ],
+          "kunyomi": [
+            "よ(ぶ)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Miệng 口 gọi to, hơi bay ra 乎: GỌI.",
+          "vocabulary": [
+            {
+              "word": "呼ぶ",
+              "hanViet": "HÔ",
+              "hiragana": "よぶ",
+              "meaning": "gọi, mời",
+              "examples": [
+                {
+                  "jp": "先生に名前を呼ばれた。",
+                  "vi": "Thầy/cô đã gọi tên tôi."
+                }
+              ]
+            },
+            {
+              "word": "呼吸",
+              "hanViet": "HÔ HẤP",
+              "hiragana": "こきゅう",
+              "meaning": "hô hấp, sự thở",
+              "examples": [
+                {
+                  "jp": "ゆっくり呼吸してください。",
+                  "vi": "Hãy thở từ từ."
+                }
+              ]
+            },
+            {
+              "word": "呼びかける",
+              "hanViet": "HÔ",
+              "hiragana": "よびかける",
+              "meaning": "kêu gọi, gọi để gây chú ý",
+              "examples": [
+                {
+                  "jp": "駅で募金を呼びかける。",
+                  "vi": "Tôi kêu gọi quyên góp ở nhà ga."
+                }
+              ]
+            },
+            {
+              "word": "呼び出す",
+              "hanViet": "HÔ XUẤT",
+              "hiragana": "よびだす",
+              "meaning": "gọi ra, triệu tập",
+              "examples": [
+                {
+                  "jp": "放課後、先生に呼び出された。",
+                  "vi": "Sau giờ học, tôi bị thầy/cô gọi ra gặp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "口",
+      "description": "Cả ba chữ đều có 口 nằm bên trong",
+      "kanji": [
+        {
+          "character": "向",
+          "order": 1,
+          "page": 4,
+          "hanViet": [
+            "HƯỚNG"
+          ],
+          "meanings": [
+            "hướng về, quay về"
+          ],
+          "onyomi": [
+            "コウ",
+            "キョウ*"
+          ],
+          "kunyomi": [
+            "む(く)",
+            "む(ける)",
+            "む(かう)",
+            "む(こう)"
+          ],
+          "strokes": 6,
+          "mnemonic": "Ngôi nhà 冂 có ô cửa 口 quay về một phía: HƯỚNG.",
+          "vocabulary": [
+            {
+              "word": "向く",
+              "hanViet": "HƯỚNG",
+              "hiragana": "むく",
+              "meaning": "quay về, hướng về",
+              "examples": [
+                {
+                  "jp": "こっちを向いてください。",
+                  "vi": "Hãy quay về phía này."
+                }
+              ]
+            },
+            {
+              "word": "向ける",
+              "hanViet": "HƯỚNG",
+              "hiragana": "むける",
+              "meaning": "hướng, quay (vật) về phía",
+              "examples": [
+                {
+                  "jp": "カメラを子どもに向けた。",
+                  "vi": "Tôi hướng máy ảnh về phía đứa trẻ."
+                }
+              ]
+            },
+            {
+              "word": "向かう",
+              "hanViet": "HƯỚNG",
+              "hiragana": "むかう",
+              "meaning": "đi về phía, hướng tới",
+              "examples": [
+                {
+                  "jp": "今、駅に向かっています。",
+                  "vi": "Bây giờ tôi đang đi về phía nhà ga."
+                }
+              ]
+            },
+            {
+              "word": "向かい",
+              "hanViet": "HƯỚNG",
+              "hiragana": "むかい",
+              "meaning": "phía đối diện",
+              "examples": [
+                {
+                  "jp": "向かいの家に犬がいる。",
+                  "vi": "Nhà đối diện có một con chó."
+                }
+              ]
+            },
+            {
+              "word": "〜向き",
+              "hanViet": "HƯỚNG",
+              "hiragana": "〜むき",
+              "meaning": "hướng về; phù hợp với",
+              "examples": [
+                {
+                  "jp": "この部屋は南向きだ。",
+                  "vi": "Căn phòng này quay về hướng nam."
+                }
+              ]
+            },
+            {
+              "word": "方向",
+              "hanViet": "PHƯƠNG HƯỚNG",
+              "hiragana": "ほうこう",
+              "meaning": "phương hướng",
+              "examples": [
+                {
+                  "jp": "駅はどの方向ですか。",
+                  "vi": "Nhà ga ở hướng nào?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "局",
+          "order": 2,
+          "page": 5,
+          "hanViet": [
+            "CỤC"
+          ],
+          "meanings": [
+            "cơ quan, cục; tình thế"
+          ],
+          "onyomi": [
+            "キョク"
+          ],
+          "kunyomi": [
+            "つぼね*"
+          ],
+          "strokes": 7,
+          "mnemonic": "Dưới mái 尸 có ô cửa 口 làm việc: CƠ QUAN, bưu CỤC.",
+          "vocabulary": [
+            {
+              "word": "薬局",
+              "hanViet": "DƯỢC CỤC",
+              "hiragana": "やっきょく",
+              "meaning": "hiệu thuốc, nhà thuốc",
+              "examples": [
+                {
+                  "jp": "薬局で風邪薬を買った。",
+                  "vi": "Tôi đã mua thuốc cảm ở hiệu thuốc."
+                }
+              ]
+            },
+            {
+              "word": "結局",
+              "hanViet": "KẾT CỤC",
+              "hiragana": "けっきょく",
+              "meaning": "cuối cùng, rốt cuộc",
+              "examples": [
+                {
+                  "jp": "結局、旅行に行かなかった。",
+                  "vi": "Rốt cuộc tôi đã không đi du lịch."
+                }
+              ]
+            },
+            {
+              "word": "郵便局",
+              "hanViet": "BƯU TIỆN CỤC",
+              "hiragana": "ゆうびんきょく",
+              "meaning": "bưu điện",
+              "examples": [
+                {
+                  "jp": "郵便局で切手を買う。",
+                  "vi": "Tôi mua tem ở bưu điện."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "器",
+          "order": 3,
+          "page": 6,
+          "hanViet": [
+            "KHÍ"
+          ],
+          "meanings": [
+            "đồ đựng, dụng cụ"
+          ],
+          "onyomi": [
+            "キ"
+          ],
+          "kunyomi": [
+            "うつわ"
+          ],
+          "strokes": 15,
+          "mnemonic": "Bốn cái bát 口 quanh chú chó 犬 canh giữ: ĐỒ DÙNG.",
+          "vocabulary": [
+            {
+              "word": "楽器",
+              "hanViet": "NHẠC KHÍ",
+              "hiragana": "がっき",
+              "meaning": "nhạc cụ",
+              "examples": [
+                {
+                  "jp": "何か楽器が弾けますか。",
+                  "vi": "Bạn có biết chơi nhạc cụ nào không?"
+                }
+              ]
+            },
+            {
+              "word": "食器",
+              "hanViet": "THỰC KHÍ",
+              "hiragana": "しょっき",
+              "meaning": "bát đĩa, đồ dùng ăn uống",
+              "examples": [
+                {
+                  "jp": "食事の後、食器を洗う。",
+                  "vi": "Sau bữa ăn, tôi rửa bát đĩa."
+                }
+              ]
+            },
+            {
+              "word": "容器",
+              "hanViet": "DUNG KHÍ",
+              "hiragana": "ようき",
+              "meaning": "đồ đựng, hộp chứa",
+              "examples": [
+                {
+                  "jp": "スープを容器に入れる。",
+                  "vi": "Tôi đổ súp vào hộp đựng."
+                }
+              ]
+            },
+            {
+              "word": "充電器",
+              "hanViet": "SUNG ĐIỆN KHÍ",
+              "hiragana": "じゅうでんき",
+              "meaning": "bộ sạc, thiết bị sạc",
+              "examples": [
+                {
+                  "jp": "充電器を家に忘れた。",
+                  "vi": "Tôi đã để quên bộ sạc ở nhà."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "口",
+      "description": "Cả ba chữ đều có 口 ở bên dưới",
+      "kanji": [
+        {
+          "character": "君",
+          "order": 1,
+          "page": 7,
+          "hanViet": [
+            "QUÂN"
+          ],
+          "meanings": [
+            "cậu, bạn; quân vương"
+          ],
+          "onyomi": [
+            "クン"
+          ],
+          "kunyomi": [
+            "きみ"
+          ],
+          "strokes": 7,
+          "mnemonic": "Người cầm quyền 尹 ra lệnh bằng miệng 口: QUÂN vương; nay dùng để gọi “cậu”.",
+          "vocabulary": [
+            {
+              "word": "君",
+              "hanViet": "QUÂN",
+              "hiragana": "きみ",
+              "meaning": "cậu, bạn (cách gọi thân mật)",
+              "examples": [
+                {
+                  "jp": "君の意見を聞かせて。",
+                  "vi": "Hãy cho tôi nghe ý kiến của cậu."
+                }
+              ]
+            },
+            {
+              "word": "〜君",
+              "hanViet": "QUÂN",
+              "hiragana": "〜くん",
+              "meaning": "hậu tố gọi người (thường là nam)",
+              "examples": [
+                {
+                  "jp": "田中君は今日休みだ。",
+                  "vi": "Hôm nay bạn Tanaka nghỉ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "否",
+          "order": 2,
+          "page": 8,
+          "hanViet": [
+            "PHỦ"
+          ],
+          "meanings": [
+            "phủ nhận; không"
+          ],
+          "onyomi": [
+            "ヒ"
+          ],
+          "kunyomi": [
+            "いな"
+          ],
+          "strokes": 7,
+          "mnemonic": "Miệng 口 nói KHÔNG 不: PHỦ nhận.",
+          "vocabulary": [
+            {
+              "word": "否定",
+              "hanViet": "PHỦ ĐỊNH",
+              "hiragana": "ひてい",
+              "meaning": "phủ định, bác bỏ",
+              "examples": [
+                {
+                  "jp": "彼はうわさを否定した。",
+                  "vi": "Anh ấy đã phủ nhận tin đồn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "告",
+          "order": 3,
+          "page": 8,
+          "hanViet": [
+            "CÁO"
+          ],
+          "meanings": [
+            "thông báo, báo cho biết"
+          ],
+          "onyomi": [
+            "コク"
+          ],
+          "kunyomi": [
+            "つ(げる)"
+          ],
+          "strokes": 7,
+          "mnemonic": "Dắt con bò 牛 ra, mở miệng 口 thông BÁO cho cả làng.",
+          "vocabulary": [
+            {
+              "word": "広告",
+              "hanViet": "QUẢNG CÁO",
+              "hiragana": "こうこく",
+              "meaning": "quảng cáo",
+              "examples": [
+                {
+                  "jp": "駅で新しい広告を見た。",
+                  "vi": "Tôi đã thấy một quảng cáo mới ở nhà ga."
+                }
+              ]
+            },
+            {
+              "word": "報告",
+              "hanViet": "BÁO CÁO",
+              "hiragana": "ほうこく",
+              "meaning": "báo cáo",
+              "examples": [
+                {
+                  "jp": "結果を部長に報告する。",
+                  "vi": "Tôi báo cáo kết quả với trưởng phòng."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "豆",
+      "description": "Cả bốn chữ đều có 豆 (hạt đậu)",
+      "kanji": [
+        {
+          "character": "豆",
+          "order": 1,
+          "page": 9,
+          "hanViet": [
+            "ĐẬU"
+          ],
+          "meanings": [
+            "hạt đậu"
+          ],
+          "onyomi": [
+            "トウ",
+            "ズ"
+          ],
+          "kunyomi": [
+            "まめ"
+          ],
+          "strokes": 7,
+          "mnemonic": "Hình chiếc bát cao chân đựng đầy hạt ĐẬU.",
+          "vocabulary": [
+            {
+              "word": "豆",
+              "hanViet": "ĐẬU",
+              "hiragana": "まめ",
+              "meaning": "đậu, hạt đậu",
+              "examples": [
+                {
+                  "jp": "豆のスープを作った。",
+                  "vi": "Tôi đã nấu súp đậu."
+                }
+              ]
+            },
+            {
+              "word": "納豆",
+              "hanViet": "NẠP ĐẬU",
+              "hiragana": "なっとう",
+              "meaning": "đậu nành lên men (natto)",
+              "examples": [
+                {
+                  "jp": "朝ご飯に納豆を食べる。",
+                  "vi": "Tôi ăn natto vào bữa sáng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "頭",
+          "order": 2,
+          "page": 10,
+          "hanViet": [
+            "ĐẦU"
+          ],
+          "meanings": [
+            "đầu; đứng đầu"
+          ],
+          "onyomi": [
+            "トウ",
+            "ズ",
+            "ト"
+          ],
+          "kunyomi": [
+            "あたま",
+            "かしら"
+          ],
+          "strokes": 16,
+          "mnemonic": "Hạt đậu 豆 tròn đặt trên trang 頁: cái ĐẦU.",
+          "vocabulary": [
+            {
+              "word": "頭",
+              "hanViet": "ĐẦU",
+              "hiragana": "あたま",
+              "meaning": "đầu",
+              "examples": [
+                {
+                  "jp": "昨日から頭が痛い。",
+                  "vi": "Tôi bị đau đầu từ hôm qua."
+                }
+              ]
+            },
+            {
+              "word": "頭痛",
+              "hanViet": "ĐẦU THỐNG",
+              "hiragana": "ずつう",
+              "meaning": "đau đầu, chứng đau đầu",
+              "examples": [
+                {
+                  "jp": "朝から頭痛がする。",
+                  "vi": "Tôi bị đau đầu từ sáng."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "登",
+          "order": 3,
+          "page": 11,
+          "hanViet": [
+            "ĐĂNG"
+          ],
+          "meanings": [
+            "leo lên, bước lên"
+          ],
+          "onyomi": [
+            "トウ",
+            "ト"
+          ],
+          "kunyomi": [
+            "のぼ(る)"
+          ],
+          "strokes": 12,
+          "mnemonic": "Hai chân 癶 bước lên bậc cao như chân bát đậu 豆: LEO lên.",
+          "vocabulary": [
+            {
+              "word": "登る",
+              "hanViet": "ĐĂNG",
+              "hiragana": "のぼる",
+              "meaning": "leo, trèo lên",
+              "examples": [
+                {
+                  "jp": "毎年、富士山に登る。",
+                  "vi": "Mỗi năm tôi đều leo núi Phú Sĩ."
+                }
+              ]
+            },
+            {
+              "word": "山登り",
+              "hanViet": "SƠN ĐĂNG",
+              "hiragana": "やまのぼり",
+              "meaning": "leo núi",
+              "examples": [
+                {
+                  "jp": "週末は山登りに行く。",
+                  "vi": "Cuối tuần tôi đi leo núi."
+                }
+              ]
+            },
+            {
+              "word": "登山",
+              "hanViet": "ĐĂNG SƠN",
+              "hiragana": "とざん",
+              "meaning": "sự leo núi",
+              "examples": [
+                {
+                  "jp": "登山の準備をする。",
+                  "vi": "Tôi chuẩn bị cho việc leo núi."
+                }
+              ]
+            },
+            {
+              "word": "登場",
+              "hanViet": "ĐĂNG TRƯỜNG",
+              "hiragana": "とうじょう",
+              "meaning": "xuất hiện, ra mắt",
+              "examples": [
+                {
+                  "jp": "人気の歌手が登場した。",
+                  "vi": "Một ca sĩ nổi tiếng đã xuất hiện."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "喜",
+          "order": 4,
+          "page": 12,
+          "hanViet": [
+            "HỶ"
+          ],
+          "meanings": [
+            "vui mừng, hân hoan"
+          ],
+          "onyomi": [
+            "キ"
+          ],
+          "kunyomi": [
+            "よろこ(ぶ)"
+          ],
+          "strokes": 12,
+          "mnemonic": "Trống 士 vang, miệng 口 cười, bát đậu 豆 đầy: VUI mừng.",
+          "vocabulary": [
+            {
+              "word": "喜ぶ",
+              "hanViet": "HỶ",
+              "hiragana": "よろこぶ",
+              "meaning": "vui mừng",
+              "examples": [
+                {
+                  "jp": "プレゼントに妹が喜んだ。",
+                  "vi": "Em gái tôi rất vui khi nhận được quà."
+                }
+              ]
+            },
+            {
+              "word": "喜び",
+              "hanViet": "HỶ",
+              "hiragana": "よろこび",
+              "meaning": "niềm vui",
+              "examples": [
+                {
+                  "jp": "合格の喜びを家族と話す。",
+                  "vi": "Tôi chia sẻ niềm vui thi đỗ với gia đình."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

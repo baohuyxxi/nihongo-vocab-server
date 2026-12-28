@@ -1,0 +1,867 @@
+{
+  "curriculum": "yasashi-n3-kanji",
+  "chapter": 3,
+  "lesson": 1,
+  "pages": 16,
+  "source": "N3 Chuong 3.1.pdf",
+  "sha256": "d2509ae1c9e6e6c48d2ad19341de22aaabe769e509c7b3d61be29a5ca200917d",
+  "differences": [],
+  "groups": [
+    {
+      "number": 1,
+      "component": "相",
+      "description": "Cả ba chữ đều có 相 (cây 木＋mắt 目)",
+      "kanji": [
+        {
+          "character": "相",
+          "order": 1,
+          "page": 2,
+          "hanViet": [
+            "TƯƠNG"
+          ],
+          "meanings": [
+            "lẫn nhau; tướng, dáng vẻ"
+          ],
+          "onyomi": [
+            "ソウ",
+            "ショウ"
+          ],
+          "kunyomi": [
+            "あい"
+          ],
+          "strokes": 9,
+          "mnemonic": "Mắt 目 nhìn cây 木, cây cũng như nhìn lại: hai bên LẪN NHAU.",
+          "vocabulary": [
+            {
+              "word": "相手",
+              "hanViet": "TƯƠNG THỦ",
+              "hiragana": "あいて",
+              "meaning": "đối phương, người đối diện",
+              "examples": [
+                {
+                  "jp": "今日の試合の相手は強い。",
+                  "vi": "Đối thủ trong trận đấu hôm nay rất mạnh."
+                }
+              ]
+            },
+            {
+              "word": "相談",
+              "hanViet": "TƯƠNG ĐÀM",
+              "hiragana": "そうだん",
+              "meaning": "bàn bạc, trao đổi, hỏi ý kiến",
+              "examples": [
+                {
+                  "jp": "困ったら先生に相談する。",
+                  "vi": "Nếu gặp khó khăn, tôi sẽ hỏi ý kiến thầy/cô."
+                }
+              ]
+            },
+            {
+              "word": "首相",
+              "hanViet": "THỦ TƯỚNG",
+              "hiragana": "しゅしょう",
+              "meaning": "thủ tướng",
+              "examples": [
+                {
+                  "jp": "首相がテレビで話している。",
+                  "vi": "Thủ tướng đang phát biểu trên truyền hình."
+                }
+              ]
+            },
+            {
+              "word": "相変わらず",
+              "hanViet": "TƯƠNG BIẾN",
+              "hiragana": "あいかわらず",
+              "meaning": "vẫn như trước, vẫn như mọi khi",
+              "examples": [
+                {
+                  "jp": "彼は相変わらず元気だ。",
+                  "vi": "Anh ấy vẫn khỏe mạnh như mọi khi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "箱",
+          "order": 2,
+          "page": 3,
+          "hanViet": [
+            "TƯƠNG"
+          ],
+          "meanings": [
+            "hộp, thùng"
+          ],
+          "onyomi": [
+            "ショウ*",
+            "ソウ*"
+          ],
+          "kunyomi": [
+            "はこ"
+          ],
+          "strokes": 15,
+          "mnemonic": "Tre trúc ⺮đan lại cho hai người 相 cùng đựng đồ: cái HỘP.",
+          "vocabulary": [
+            {
+              "word": "箱",
+              "hanViet": "TƯƠNG",
+              "hiragana": "はこ",
+              "meaning": "hộp, thùng",
+              "examples": [
+                {
+                  "jp": "箱の中に古い写真がある。",
+                  "vi": "Trong hộp có những bức ảnh cũ."
+                }
+              ]
+            },
+            {
+              "word": "筆箱",
+              "hanViet": "BÚT TƯƠNG",
+              "hiragana": "ふでばこ",
+              "meaning": "hộp bút",
+              "examples": [
+                {
+                  "jp": "新しい筆箱を買った。",
+                  "vi": "Tôi đã mua một hộp bút mới."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "想",
+          "order": 3,
+          "page": 4,
+          "hanViet": [
+            "TƯỞNG"
+          ],
+          "meanings": [
+            "suy nghĩ, tưởng tượng"
+          ],
+          "onyomi": [
+            "ソウ",
+            "ソ"
+          ],
+          "kunyomi": [
+            "おも(う)*"
+          ],
+          "strokes": 13,
+          "mnemonic": "Mắt nhìn cây 相 rồi giữ trong lòng 心 mà nghĩ: TƯỞNG tượng.",
+          "vocabulary": [
+            {
+              "word": "感想",
+              "hanViet": "CẢM TƯỞNG",
+              "hiragana": "かんそう",
+              "meaning": "cảm tưởng, cảm nhận",
+              "examples": [
+                {
+                  "jp": "映画の感想を書いた。",
+                  "vi": "Tôi đã viết cảm tưởng về bộ phim."
+                }
+              ]
+            },
+            {
+              "word": "想像",
+              "hanViet": "TƯỞNG TƯỢNG",
+              "hiragana": "そうぞう",
+              "meaning": "tưởng tượng",
+              "examples": [
+                {
+                  "jp": "十年後の自分を想像する。",
+                  "vi": "Tôi tưởng tượng về bản thân mình sau mười năm nữa."
+                }
+              ]
+            },
+            {
+              "word": "予想",
+              "hanViet": "DỰ TƯỞNG",
+              "hiragana": "よそう",
+              "meaning": "dự đoán, dự kiến",
+              "examples": [
+                {
+                  "jp": "試験の問題を予想する。",
+                  "vi": "Tôi dự đoán các câu hỏi trong kỳ thi."
+                }
+              ]
+            },
+            {
+              "word": "発想",
+              "hanViet": "PHÁT TƯỞNG",
+              "hiragana": "はっそう",
+              "meaning": "ý tưởng, cách nghĩ",
+              "examples": [
+                {
+                  "jp": "子どもの発想はおもしろい。",
+                  "vi": "Ý tưởng của trẻ em rất thú vị."
+                }
+              ]
+            },
+            {
+              "word": "理想",
+              "hanViet": "LÝ TƯỞNG",
+              "hiragana": "りそう",
+              "meaning": "lý tưởng",
+              "examples": [
+                {
+                  "jp": "これが私の理想の部屋だ。",
+                  "vi": "Đây là căn phòng lý tưởng của tôi."
+                }
+              ]
+            },
+            {
+              "word": "可哀想",
+              "hanViet": "KHẢ AI TƯỞNG",
+              "hiragana": "かわいそう",
+              "meaning": "đáng thương, tội nghiệp",
+              "examples": [
+                {
+                  "jp": "雨にぬれた猫が可哀想だ。",
+                  "vi": "Con mèo bị ướt mưa trông thật tội nghiệp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "component": "一",
+      "description": "未: nét ngang trên NGẮN · 末: nét ngang trên DÀI",
+      "kanji": [
+        {
+          "character": "未",
+          "order": 1,
+          "page": 5,
+          "hanViet": [
+            "VỊ"
+          ],
+          "meanings": [
+            "chưa; chưa đến"
+          ],
+          "onyomi": [
+            "ミ",
+            "ビ*"
+          ],
+          "kunyomi": [
+            "いま(だ)*",
+            "ま(だ)*"
+          ],
+          "strokes": 5,
+          "mnemonic": "Cây 木 có nét ngang trên còn NGẮN: cây CHƯA lớn hết.",
+          "vocabulary": [
+            {
+              "word": "未来",
+              "hanViet": "VỊ LAI",
+              "hiragana": "みらい",
+              "meaning": "tương lai",
+              "examples": [
+                {
+                  "jp": "未来の夢を話そう。",
+                  "vi": "Hãy nói về ước mơ trong tương lai."
+                }
+              ]
+            },
+            {
+              "word": "未〜",
+              "hanViet": "VỊ",
+              "hiragana": "み〜",
+              "meaning": "chưa, chưa từng",
+              "examples": [
+                {
+                  "jp": "この仕事は未経験です。",
+                  "vi": "Tôi chưa có kinh nghiệm trong công việc này."
+                }
+              ]
+            },
+            {
+              "word": "未完成",
+              "hanViet": "VỊ HOÀN THÀNH",
+              "hiragana": "みかんせい",
+              "meaning": "chưa hoàn thành",
+              "examples": [
+                {
+                  "jp": "この絵はまだ未完成だ。",
+                  "vi": "Bức tranh này vẫn chưa hoàn thành."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "末",
+          "order": 2,
+          "page": 6,
+          "hanViet": [
+            "MẠT"
+          ],
+          "meanings": [
+            "cuối, tận cùng; ngọn"
+          ],
+          "onyomi": [
+            "マツ",
+            "バツ"
+          ],
+          "kunyomi": [
+            "すえ"
+          ],
+          "strokes": 5,
+          "mnemonic": "Nét ngang trên DÀI, chạm tới ngọn cây 木: phần CUỐI.",
+          "vocabulary": [
+            {
+              "word": "末っ子",
+              "hanViet": "MẠT TỬ",
+              "hiragana": "すえっこ",
+              "meaning": "con út, em út",
+              "examples": [
+                {
+                  "jp": "私は三人兄弟の末っ子だ。",
+                  "vi": "Tôi là con út trong gia đình có ba anh chị em."
+                }
+              ]
+            },
+            {
+              "word": "月末",
+              "hanViet": "NGUYỆT MẠT",
+              "hiragana": "げつまつ",
+              "meaning": "cuối tháng",
+              "examples": [
+                {
+                  "jp": "家賃は月末に払う。",
+                  "vi": "Tôi trả tiền thuê nhà vào cuối tháng."
+                }
+              ]
+            },
+            {
+              "word": "年末",
+              "hanViet": "NIÊN MẠT",
+              "hiragana": "ねんまつ",
+              "meaning": "cuối năm",
+              "examples": [
+                {
+                  "jp": "年末は仕事が忙しい。",
+                  "vi": "Cuối năm rất bận rộn với công việc."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "component": "木",
+      "description": "Cả ba chữ đều có bộ 木 (cây) bên trái",
+      "kanji": [
+        {
+          "character": "札",
+          "order": 1,
+          "page": 7,
+          "hanViet": [
+            "TRÁT"
+          ],
+          "meanings": [
+            "thẻ, tấm biển; tiền giấy"
+          ],
+          "onyomi": [
+            "サツ"
+          ],
+          "kunyomi": [
+            "ふだ"
+          ],
+          "strokes": 5,
+          "mnemonic": "Miếng gỗ 木 mỏng có nét móc 乚 như tờ giấy: TẤM THẺ, TỜ TIỀN.",
+          "vocabulary": [
+            {
+              "word": "お札",
+              "hanViet": "TRÁT",
+              "hiragana": "おさつ",
+              "meaning": "tiền giấy, tờ tiền",
+              "examples": [
+                {
+                  "jp": "財布にお札が一枚もない。",
+                  "vi": "Trong ví tôi không có một tờ tiền giấy nào."
+                }
+              ]
+            },
+            {
+              "word": "千円札",
+              "hanViet": "THIÊN VIÊN TRÁT",
+              "hiragana": "せんえんさつ",
+              "meaning": "tờ tiền 1.000 yên",
+              "examples": [
+                {
+                  "jp": "千円札で払ってもいいですか。",
+                  "vi": "Tôi có thể trả bằng tờ 1.000 yên được không?"
+                }
+              ]
+            },
+            {
+              "word": "改札",
+              "hanViet": "CẢI TRÁT",
+              "hiragana": "かいさつ",
+              "meaning": "soát vé; cổng soát vé",
+              "examples": [
+                {
+                  "jp": "改札の前で待っています。",
+                  "vi": "Tôi đang đợi trước cổng soát vé."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "杯",
+          "order": 2,
+          "page": 8,
+          "hanViet": [
+            "BÔI"
+          ],
+          "meanings": [
+            "chén, cốc; đơn vị đếm cốc"
+          ],
+          "onyomi": [
+            "ハイ"
+          ],
+          "kunyomi": [
+            "さかずき"
+          ],
+          "strokes": 8,
+          "mnemonic": "Chén làm bằng gỗ 木 thì KHÔNG 不 sợ vỡ: cái CHÉN.",
+          "vocabulary": [
+            {
+              "word": "乾杯",
+              "hanViet": "KIỀN BÔI",
+              "hiragana": "かんぱい",
+              "meaning": "cạn ly, nâng ly",
+              "examples": [
+                {
+                  "jp": "みんなで乾杯しよう！",
+                  "vi": "Mọi người cùng nâng ly nào!"
+                }
+              ]
+            },
+            {
+              "word": "一杯",
+              "hanViet": "NHẤT BÔI",
+              "hiragana": "いっぱい",
+              "meaning": "một cốc, một chén; đầy",
+              "examples": [
+                {
+                  "jp": "コーヒーを一杯ください。",
+                  "vi": "Cho tôi một cốc cà phê."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "検",
+          "order": 3,
+          "page": 9,
+          "hanViet": [
+            "KIỂM"
+          ],
+          "meanings": [
+            "kiểm tra, xem xét"
+          ],
+          "onyomi": [
+            "ケン"
+          ],
+          "kunyomi": [
+            "しら(べる)*",
+            "あらた(める)*"
+          ],
+          "strokes": 12,
+          "mnemonic": "Người kiểm lâm đi xem từng cây 木 trong rừng: KIỂM tra.",
+          "vocabulary": [
+            {
+              "word": "検査",
+              "hanViet": "KIỂM TRA",
+              "hiragana": "けんさ",
+              "meaning": "kiểm tra, xét nghiệm",
+              "examples": [
+                {
+                  "jp": "病院で検査を受けた。",
+                  "vi": "Tôi đã được kiểm tra tại bệnh viện."
+                }
+              ]
+            },
+            {
+              "word": "検索",
+              "hanViet": "KIỂM TÁC",
+              "hiragana": "けんさく",
+              "meaning": "tìm kiếm, tra cứu",
+              "examples": [
+                {
+                  "jp": "ネットで店を検索する。",
+                  "vi": "Tôi tìm kiếm cửa hàng trên mạng."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "component": "木",
+      "description": "Cả ba chữ đều có 木 ở giữa hoặc bên dưới",
+      "kanji": [
+        {
+          "character": "査",
+          "order": 1,
+          "page": 10,
+          "hanViet": [
+            "TRA"
+          ],
+          "meanings": [
+            "điều tra, kiểm tra"
+          ],
+          "onyomi": [
+            "サ"
+          ],
+          "kunyomi": [
+            "しら(べる)*"
+          ],
+          "strokes": 9,
+          "mnemonic": "Dưới gốc cây 木 có tấm bia 且, người ta đến ĐIỀU TRA.",
+          "vocabulary": [
+            {
+              "word": "調査",
+              "hanViet": "ĐIỀU TRA",
+              "hiragana": "ちょうさ",
+              "meaning": "điều tra, khảo sát",
+              "examples": [
+                {
+                  "jp": "町の人口を調査する。",
+                  "vi": "Tôi khảo sát dân số của thị trấn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "果",
+          "order": 2,
+          "page": 11,
+          "hanViet": [
+            "QUẢ"
+          ],
+          "meanings": [
+            "quả; kết quả; hoàn thành"
+          ],
+          "onyomi": [
+            "カ"
+          ],
+          "kunyomi": [
+            "は(たす)",
+            "は(てる)",
+            "は(て)"
+          ],
+          "strokes": 8,
+          "mnemonic": "Trên cây 木 có trái tròn như thửa ruộng 田: QUẢ.",
+          "vocabulary": [
+            {
+              "word": "果物",
+              "hanViet": "QUẢ VẬT",
+              "hiragana": "くだもの",
+              "meaning": "trái cây, hoa quả",
+              "examples": [
+                {
+                  "jp": "毎朝、果物を食べる。",
+                  "vi": "Tôi ăn trái cây mỗi sáng."
+                }
+              ]
+            },
+            {
+              "word": "結果",
+              "hanViet": "KẾT QUẢ",
+              "hiragana": "けっか",
+              "meaning": "kết quả",
+              "examples": [
+                {
+                  "jp": "試験の結果が出た。",
+                  "vi": "Kết quả kỳ thi đã có."
+                }
+              ]
+            },
+            {
+              "word": "効果",
+              "hanViet": "HIỆU QUẢ",
+              "hiragana": "こうか",
+              "meaning": "hiệu quả, tác dụng",
+              "examples": [
+                {
+                  "jp": "この薬はすぐ効果が出る。",
+                  "vi": "Thuốc này có tác dụng ngay."
+                }
+              ]
+            },
+            {
+              "word": "効果的",
+              "hanViet": "HIỆU QUẢ ĐÍCH",
+              "hiragana": "こうかてき",
+              "meaning": "có hiệu quả",
+              "examples": [
+                {
+                  "jp": "効果的な勉強法を知りたい。",
+                  "vi": "Tôi muốn biết phương pháp học hiệu quả."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "葉",
+          "order": 3,
+          "page": 12,
+          "hanViet": [
+            "DIỆP"
+          ],
+          "meanings": [
+            "lá; lời, chữ"
+          ],
+          "onyomi": [
+            "ヨウ"
+          ],
+          "kunyomi": [
+            "は"
+          ],
+          "strokes": 12,
+          "mnemonic": "Cỏ 艹 và cây 木 khắp thế gian 世 đều có LÁ.",
+          "vocabulary": [
+            {
+              "word": "葉",
+              "hanViet": "DIỆP",
+              "hiragana": "は",
+              "meaning": "lá cây",
+              "examples": [
+                {
+                  "jp": "秋になると、葉が赤くなる。",
+                  "vi": "Khi mùa thu đến, lá cây chuyển đỏ."
+                }
+              ]
+            },
+            {
+              "word": "言葉",
+              "hanViet": "NGÔN DIỆP",
+              "hiragana": "ことば",
+              "meaning": "từ ngữ, lời nói",
+              "examples": [
+                {
+                  "jp": "毎日、新しい言葉を覚える。",
+                  "vi": "Mỗi ngày tôi học từ mới."
+                }
+              ]
+            },
+            {
+              "word": "紅葉",
+              "hanViet": "HỒNG DIỆP",
+              "hiragana": "こうよう・もみじ",
+              "meaning": "lá đỏ mùa thu; sự đổi màu lá",
+              "examples": [
+                {
+                  "jp": "京都へ紅葉を見に行く。",
+                  "vi": "Tôi đi Kyoto ngắm lá đỏ."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "component": "—",
+      "description": "Ba chữ khác bộ: nhớ qua từ 花束・常識・独身",
+      "kanji": [
+        {
+          "character": "束",
+          "order": 1,
+          "page": 13,
+          "hanViet": [
+            "THÚC"
+          ],
+          "meanings": [
+            "bó, buộc lại; ràng buộc"
+          ],
+          "onyomi": [
+            "ソク"
+          ],
+          "kunyomi": [
+            "たば"
+          ],
+          "strokes": 7,
+          "mnemonic": "Sợi dây 口 buộc chặt quanh thân cây 木: một BÓ.",
+          "vocabulary": [
+            {
+              "word": "花束",
+              "hanViet": "HOA THÚC",
+              "hiragana": "はなたば",
+              "meaning": "bó hoa",
+              "examples": [
+                {
+                  "jp": "母に花束を贈った。",
+                  "vi": "Tôi đã tặng mẹ một bó hoa."
+                }
+              ]
+            },
+            {
+              "word": "約束",
+              "hanViet": "ƯỚC THÚC",
+              "hiragana": "やくそく",
+              "meaning": "lời hứa, cuộc hẹn",
+              "examples": [
+                {
+                  "jp": "約束の時間に遅れた。",
+                  "vi": "Tôi đã đến muộn giờ hẹn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "常",
+          "order": 2,
+          "page": 14,
+          "hanViet": [
+            "THƯỜNG"
+          ],
+          "meanings": [
+            "thường xuyên, bình thường"
+          ],
+          "onyomi": [
+            "ジョウ"
+          ],
+          "kunyomi": [
+            "つね",
+            "とこ"
+          ],
+          "strokes": 11,
+          "mnemonic": "Tấm khăn 巾 dưới mái nhà lúc nào cũng có sẵn: THƯỜNG ngày.",
+          "vocabulary": [
+            {
+              "word": "常識",
+              "hanViet": "THƯỜNG THỨC",
+              "hiragana": "じょうしき",
+              "meaning": "lẽ thường, kiến thức thông thường",
+              "examples": [
+                {
+                  "jp": "あいさつは常識だ。",
+                  "vi": "Chào hỏi là phép lịch sự thông thường."
+                }
+              ]
+            },
+            {
+              "word": "日常",
+              "hanViet": "NHẬT THƯỜNG",
+              "hiragana": "にちじょう",
+              "meaning": "thường ngày, sinh hoạt thường nhật",
+              "examples": [
+                {
+                  "jp": "旅行から日常に戻った。",
+                  "vi": "Tôi trở lại cuộc sống thường ngày sau chuyến du lịch."
+                }
+              ]
+            },
+            {
+              "word": "正常",
+              "hanViet": "CHÍNH THƯỜNG",
+              "hiragana": "せいじょう",
+              "meaning": "bình thường, đúng trạng thái",
+              "examples": [
+                {
+                  "jp": "検査の結果は正常だった。",
+                  "vi": "Kết quả kiểm tra bình thường."
+                }
+              ]
+            },
+            {
+              "word": "異常",
+              "hanViet": "DỊ THƯỜNG",
+              "hiragana": "いじょう",
+              "meaning": "bất thường, khác thường",
+              "examples": [
+                {
+                  "jp": "今年の夏は異常に暑い。",
+                  "vi": "Mùa hè năm nay nóng bất thường."
+                }
+              ]
+            },
+            {
+              "word": "常に",
+              "hanViet": "THƯỜNG",
+              "hiragana": "つねに",
+              "meaning": "luôn luôn, thường xuyên",
+              "examples": [
+                {
+                  "jp": "常に笑顔でいたい。",
+                  "vi": "Tôi muốn luôn giữ nụ cười trên môi."
+                }
+              ]
+            },
+            {
+              "word": "非常に",
+              "hanViet": "PHI THƯỜNG",
+              "hiragana": "ひじょうに",
+              "meaning": "vô cùng, rất",
+              "examples": [
+                {
+                  "jp": "この問題は非常に難しい。",
+                  "vi": "Vấn đề này rất khó."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "character": "独",
+          "order": 3,
+          "page": 15,
+          "hanViet": [
+            "ĐỘC"
+          ],
+          "meanings": [
+            "một mình, độc lập"
+          ],
+          "onyomi": [
+            "ドク",
+            "トク*"
+          ],
+          "kunyomi": [
+            "ひと(り)"
+          ],
+          "strokes": 9,
+          "mnemonic": "Con chó 犭 và con sâu 虫 mỗi con sống một nơi: ĐỘC thân.",
+          "vocabulary": [
+            {
+              "word": "独身",
+              "hanViet": "ĐỘC THÂN",
+              "hiragana": "どくしん",
+              "meaning": "độc thân",
+              "examples": [
+                {
+                  "jp": "兄はまだ独身だ。",
+                  "vi": "Anh trai tôi vẫn còn độc thân."
+                }
+              ]
+            },
+            {
+              "word": "独立",
+              "hanViet": "ĐỘC LẬP",
+              "hiragana": "どくりつ",
+              "meaning": "độc lập, tự lập",
+              "examples": [
+                {
+                  "jp": "来年、会社から独立する。",
+                  "vi": "Năm sau tôi sẽ tách khỏi công ty để làm việc độc lập."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

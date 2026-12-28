@@ -481,7 +481,79 @@ const ensureVocabularyDocument = async (entry, kanjiId) => {
   return { docs, createdCount, updatedCount };
 };
 
+// A day can share vocabulary with another day or with Yasashi via kanjiIds.
+// Only modify its own links. Shared documents remain available to other books.
+async function saveDayWords({ curriculum, week, day, action, words }) {
+  const unlink = action === "unlinkWords";
+  if (curriculum !== CURRICULUM_ID || !Number.isInteger(week) || week < 1 || week > 6 ||
+      !Number.isInteger(day) || day < 1 || day > 7 || !Array.isArray(words) || !words.length ||
+      words.some(w => !w || typeof w !== "object" || Array.isArray(w) ||
+        ((unlink || w._id != null) && !mongoose.isObjectIdOrHexString(w._id)))) {
+    throwError("Invalid Sou Matome vocabulary selection", 400);
+  }
+  const ids = words.map(w => w._id).filter(Boolean);
+  if (new Set(ids).size !== ids.length) throwError("Duplicate vocabulary ID", 400);
+  const scope = { curriculum, week, day };
+  return mongoose.connection.transaction(async session => {
+    const entries = await KanjiCurriculumEntry.find(scope).sort({ order: 1 }).session(session);
+    const links = new Set(entries.flatMap(e => e.vocabularyIds.map(String)));
+    if (ids.some(id => !links.has(id))) throwError("Vocabulary is not in this day", 409);
+    const outside = await KanjiCurriculumEntry.distinct("vocabularyIds", {
+      vocabularyIds: { $in: ids }, $nor: [scope],
+    }).session(session);
+    const shared = new Set(outside.map(String));
+    const originals = await KanjiVocabulary.find({ _id: { $in: ids } }).session(session);
+    const byId = new Map(originals.map(w => [String(w._id), w]));
+    const result = [];
+    const replacements = new Map();
+    const additions = [];
+    for (const input of words) {
+      const original = byId.get(input._id);
+      if (input._id && !original) throwError("Vocabulary no longer exists", 409);
+      if (unlink) {
+        replacements.set(input._id, null);
+        continue;
+      }
+      const oldReading = original?.hiragana;
+      let word = original || new KanjiVocabulary({ jlpt: ["N3"] });
+      if (original && (original.kanjiIds.length || shared.has(input._id))) {
+        const copy = original.toObject({ versionKey: false });
+        for (const key of ["_id", "createdAt", "updatedAt", "kanjiIds"]) delete copy[key];
+        word = new KanjiVocabulary(copy);
+        replacements.set(input._id, word._id);
+      }
+      for (const key of ["word", "hiragana", "katakana", "meaning", "romaji", "hanViet",
+        "topic", "examples", "notes", "image", "audio", "partOfSpeech"]) {
+        if (Object.hasOwn(input, key)) word.set(key, input[key]);
+      }
+      if (original && oldReading !== word.hiragana) {
+        for (const reading of word.readings) {
+          if (reading.reading === oldReading) reading.reading = word.hiragana;
+        }
+      }
+      await word.save({ session });
+      if (!original) additions.push(word._id);
+      result.push(word.toObject());
+    }
+    for (const entry of entries) {
+      if (!entry.vocabularyIds.some(id => replacements.has(String(id)))) continue;
+      entry.vocabularyIds = entry.vocabularyIds.map(id =>
+        replacements.has(String(id)) ? replacements.get(String(id)) : id).filter(Boolean);
+      await entry.save({ session });
+    }
+    if (additions.length) {
+      const standalone = entries.find(entry => !entry.kanjiId) || new KanjiCurriculumEntry({
+        ...scope, order: (entries.at(-1)?.order || 0) + 1,
+      });
+      standalone.vocabularyIds.push(...additions);
+      await standalone.save({ session });
+    }
+    return result;
+  });
+}
+
 export const importCurriculumEntries = async (payload) => {
+  if (["saveWords", "unlinkWords"].includes(payload?.action)) return saveDayWords(payload);
   const normalizedEntries = normalizeCurriculumImportPayload(payload);
   const results = [];
   let createdKanjiCount = 0;

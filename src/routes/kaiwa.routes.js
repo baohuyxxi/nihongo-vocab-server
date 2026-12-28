@@ -1,14 +1,23 @@
 import { Router } from "express";
+import { localRewrite, rewriteVersion } from "../config/kaiwaLocal.js";
 import KaiwaDialogue from "../models/KaiwaDialogue.js";
 import KaiwaQuestion from "../models/KaiwaQuestion.js";
-import { appendSuggestedAnswer, createKaiwaContent } from "../services/kaiwaAdmin.service.js";
+import { bulkCreateKaiwaQuestions, updateCustom, appendSuggestedAnswer, createKaiwaContent } from "../services/kaiwaAdmin.service.js";
 import { ensureAdminAccess } from "../services/kanjiCurriculum.service.js";
 import { errorResponse, successResponse } from "../utils/response.js";
 import {
-  completeSession, createSession, getDialogue, getQuestion, getQuestionStats, getSession, listDialogues, listQuestions, saveAnswer,
+  retrySession, cancelSession, completeSession, createSession, getDialogue, getQuestion, getQuestionStats, getSession, listDialogues, listQuestions, saveAnswer,
 } from "../services/kaiwa.service.js";
 
 const router = Router();
+
+router.use(["/questions", "/practice-sessions"], (_req, res, next) => {
+  if (localRewrite) {
+    res.set("Cache-Control", "private, no-store");
+    res.set("X-Kaiwa-Bank", "minna-rewrite-v" + rewriteVersion);
+  }
+  next();
+});
 
 const handle = (run, createdMessage) => async (req, res) => {
   try {
@@ -24,7 +33,11 @@ const handle = (run, createdMessage) => async (req, res) => {
     if (["ValidationError", "CastError", "StrictModeError"].includes(error.name)) {
       return errorResponse(res, "Invalid Kaiwa data", 400);
     }
-    console.error("Kaiwa request failed", error.name);
+    if (error.name === "VersionError") return errorResponse(res, "Concurrent edit", 409);
+    const unavailable = /Mongo(Network|ServerSelection|TopologyClosed)|MongooseServerSelection/.test(error.name);
+    console.error(JSON.stringify({ event: "kaiwa.failure", method: req.method,
+      route: req.route.path, type: error.name, status: unavailable ? 503 : 500 }));
+    if (unavailable) return errorResponse(res, "Database unavailable", 503);
     return errorResponse(res);
   }
 };
@@ -64,5 +77,20 @@ router.post("/practice-sessions/:id/retry", handle(
   (req) => retrySession(req.params.id, req.get("Authorization"), req.body), "Session created",
 ));
 router.post("/practice-sessions/:id/complete", handle((req) => completeSession(req.params.id, req.get("Authorization"), req.body)));
+
+router.post("/practice-sessions/:id/cancel", handle(req =>
+  cancelSession(req.params.id, req.get("Authorization"), req.body)));
+
+for (const [resource, model] of [["questions", KaiwaQuestion], ["dialogues", KaiwaDialogue]]) {
+  const path = "/admin/" + resource + "/:id";
+  router.patch(path, handle(req => {
+    ensureAdminAccess(req);
+    return updateCustom(model, req.params.id, req.body);
+  }));
+  router.delete(path, handle(req => {
+    ensureAdminAccess(req);
+    return updateCustom(model, req.params.id, { isActive: false });
+  }));
+}
 
 export default router;

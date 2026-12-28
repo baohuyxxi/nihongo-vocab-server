@@ -1,13 +1,13 @@
 import { randomUUID } from "node:crypto";
-﻿import KaiwaDialogue from "../models/KaiwaDialogue.js";
+import KaiwaDialogue from "../models/KaiwaDialogue.js";
 import KaiwaQuestion from "../models/KaiwaQuestion.js";
 import { fail, objectId } from "./kaiwa.service.js";
 
-const dialogueFields = ["textbook", "lesson", "title", "description", "level", "source", "speakers", "lines"];
+const dialogueFields = ["textbook", "lesson", "title", "description", "level", "source", "speakers", "lines", "rolePlay", "isActive"];
 const questionFields = [
   "textbook", "lesson", "source", "dialogueId", "sourceLineId", "question",
   "suggestedAnswers", "grammarTags", "vocabularyTags", "difficulty", "explanation",
-  "order", "audioUrl", "isActive",
+  "topic", "version", "followUps", "order", "audioUrl", "isActive",
 ];
 
 export function validateKaiwaContent(model, data) {
@@ -23,7 +23,7 @@ export function validateKaiwaContent(model, data) {
     fail(400, "isActive must be boolean");
   }
   if (data.dialogueId != null) objectId(data.dialogueId);
-  for (const key of ["speakers", "lines", "suggestedAnswers", "grammarTags", "vocabularyTags"]) {
+  for (const key of ["followUps", "speakers", "lines", "suggestedAnswers", "grammarTags", "vocabularyTags"]) {
     if (Object.hasOwn(data, key) && !Array.isArray(data[key])) fail(400, "Expected an array for " + key);
   }
   return data;
@@ -65,8 +65,14 @@ export async function appendSuggestedAnswer(questionId, input, requestId) {
   }
 
   const scope = { _id, isActive: true };
+  const minna = await KaiwaQuestion.findOne({ ...scope, source: "minna" }).select("version").lean();
+  const capacity = minna?.version >= 2 ? 3 : 12;
+  if (minna) {
+    if (!answer.vi) fail(400, "Minna answers require a translation");
+    answer.answerType = "natural";
+  }
   const updated = await KaiwaQuestion.findOneAndUpdate({
-    ...scope, "suggestedAnswers.11": { $exists: false }, "suggestedAnswers.id": { $ne: answer.id },
+    ...scope, ["suggestedAnswers." + (capacity - 1)]: { $exists: false }, "suggestedAnswers.id": { $ne: answer.id },
   }, { $push: { suggestedAnswers: answer } }, { new: true, runValidators: true })
     .select("suggestedAnswers").lean();
   if (updated) return { questionId: String(updated._id), answer, suggestedAnswers: updated.suggestedAnswers };
@@ -74,7 +80,7 @@ export async function appendSuggestedAnswer(questionId, input, requestId) {
   const existing = await KaiwaQuestion.findOne(scope).select("suggestedAnswers").lean();
   if (!existing) fail(404, "Question not found");
   const previous = existing.suggestedAnswers.find(({ id }) => id === answer.id);
-  if (!previous) fail(409, "Question already has 12 suggested answers");
+  if (!previous) fail(409, "Question already has " + capacity + " suggested answers");
   if (Object.keys(answerFields).some((field) => previous[field] !== answer[field])) {
     fail(409, "Idempotency key already used for a different answer");
   }
@@ -91,6 +97,7 @@ export async function bulkCreateKaiwaQuestions(input) {
   for (const [index, data] of input.questions.entries()) {
     try {
       const question = new KaiwaQuestion(validateKaiwaContent(KaiwaQuestion, data));
+      if (question.isActive && !question.question?.vi) fail(400, "question.vi required");
       await question.validate();
       question.initializeTimestamps();
       questions.push(question.toObject());
@@ -119,4 +126,22 @@ export async function bulkCreateKaiwaQuestions(input) {
     });
   }
   return { insertedCount: questions.length, questions };
+}
+
+export async function updateCustom(model, id, body) {
+  validateKaiwaContent(model, body);
+  if (["source", "textbook", "lesson", "version"].some(key => Object.hasOwn(body, key))) {
+    fail(400, "Cannot change scope");
+  }
+  const doc = await model.findOne({ _id: objectId(id), source: "custom" });
+  if (!doc) fail(404, "Custom content not found");
+  doc.set(body);
+  await doc.validate();
+  if (model === KaiwaDialogue) {
+    const refs = await KaiwaQuestion.find({ dialogueId: doc._id }).select("sourceLineId").lean();
+    if (refs.some(q => !doc.isActive || (q.sourceLineId && !doc.lines.some(l => l.id === q.sourceLineId)))) {
+      fail(409, "Dialogue is referenced");
+    }
+  }
+  return doc.save();
 }

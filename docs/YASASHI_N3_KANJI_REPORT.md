@@ -1,4 +1,44 @@
-# Yasashi Sensei N3 Kanji — kết quả triển khai 23/12/2026
+# Yasashi Sensei N3 Kanji
+
+## Chương 3 đã nhập ngày 28/12/2026
+
+Đã đọc 45 trang của ba PDF hiện tại, đối chiếu bảng tổng hợp với phần chi tiết và kiểm tra SHA-256 trước khi ghi vào **nihongo_vocab**. Không thấy ô bắt buộc thiếu hoặc khác biệt giữa hai bảng. Giữ nguyên dấu — của nhóm 5 bài 3.1, cách đọc 紅葉 là こうよう・もみじ và các dấu 〜. Không suy ra từ loại, furigana từng chữ hay cách đọc cả câu. Script dùng cách đọc toàn từ và wordType mặc định other cho từ mới.
+
+| Bài | Trang | Nhóm | Kanji | Từ PDF | Review | Ví dụ | Bản dịch | kanjiIds trên từ PDF |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 3.1 | 16 | 5 | 14 | 43 | 48 | 43 | 43 | 85 |
+| 3.2 | 13 | 4 | 13 | 34 | 36 | 34 | 34 | 54 |
+| 3.3 | 16 | 5 | 14 | 43 | 45 | 43 | 43 | 84 |
+| Tổng | 45 | 14 | 41 | 120 | 129 | 120 | 120 | 223 |
+
+Review lấy mọi từ hoạt động liên kết với chữ của bài. Toàn bộ 9 bài Yasashi có 118 mục và 347 lượt từ PDF.
+
+| Collection | Trước | Mới | Cập nhật | Giữ nguyên | Sau |
+|---|---:|---:|---:|---:|---:|
+| kanjis | 266 | 89 | 7 | 259 | 355 |
+| kanjivocabularies | 345 | 110 | 10 | 335 | 455 |
+| kanjicurriculumentries | 127 | 41 | 0 | 127 | 168 |
+| kanjireviewhistories | 57 | 0 | 0 | 57 | 57 |
+
+34 chữ chính mới và 55 chữ bổ sung từ từ ghép. Bổ sung dữ liệu cho 箱, 査, 常, 向, 禁, 表, 責. Với 向 giữ “hướng, hướng về” và các âm cũ, thêm “hướng về, quay về” cùng các cách ghi On/Kun của PDF. Các bản ghi dùng chung có thể hiển thị thêm nội dung khi ôn bài cũ.
+
+10 từ dùng lại chỉ thêm ví dụ. 調査, 方向, 禁止, 責任, 無責任 trùng cả ba trường. Năm cặp sau trùng chữ và cách đọc, đã đối chiếu nghĩa và giữ cách diễn đạt cũ trong DB. JSON vẫn giữ nghĩa PDF.
+
+| Từ | DB | PDF |
+|---|---|---|
+| 箱 | cái hộp | hộp, thùng |
+| 常識 | kiến thức thông thường; lẽ thường | lẽ thường, kiến thức thông thường |
+| 非常に | rất, cực kỳ | vô cùng, rất |
+| 向かう | hướng đến | đi về phía, hướng tới |
+| 表情 | nét mặt, biểu cảm | biểu cảm, nét mặt |
+
+Thêm 204 liên kết từ → chữ và 120 liên kết mục → từ. Lần hai dùng lại 120 từ, không tạo hay sửa document, không thêm liên kết hoặc ví dụ. Đọc lại DB khớp thứ tự chữ, từ, cách đọc và 120 cặp câu/dịch. Không thấy trùng khóa chữ, bộ từ, vị trí entry hoặc liên kết hỏng. So với backup, 77 entry chương 1–2 và 50 entry Sou Matome giữ nguyên.
+
+Kiểm thử HTTP qua Express trên loopback với MongoDB thật đạt overview, entries và vocabulary của 9 bài. Dùng selections gồm ba cặp để lấy cả chương. Số entry / từ Review lần lượt là 14 / 48 (3.1), 41 / 129 (chương 3), 27 / 89 (1.2 + 3.3), 39 / 118 (2.1 + 2.3 + 3.2). Cả bốn phạm vi đạt Flashcard, Quiz, Typing và resume bằng reviewId với 5 từ, hai chiều. Mỗi câu Quiz có 4 lựa chọn khác nhau trong phạm vi. Đã hủy giao dịch chứa 12 phiên thử và so khớp 57 lịch sử cũ.
+
+Backup riêng tại `%LOCALAPPDATA%\VocabularyBackups\kanji-1798457723690`, gồm bốn file BSON và manifest SHA-256. Đã giải mã lại từng document và so với DB trước ghi. Chưa thử mongorestore trên máy chủ riêng cho bản này. Khi chạy lại chỉ dùng `py src/scripts/prepareYasashiKanji.py --chapter 3` và `node src/scripts/importYasashiKanji.js --chapter 3 --database nihongo_vocab --dry-run`. Kiểm tra môi trường và sao lưu mới trước khi thay --dry-run bằng --apply.
+
+## Báo cáo gốc ngày 23/12/2026 cho chương 1–2
 
 ## Dữ liệu đã xác minh
 
